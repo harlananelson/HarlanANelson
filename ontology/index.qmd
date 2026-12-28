@@ -1,9 +1,8 @@
 ---
 title: "How This Site Works"
+description: "How this website is organized with typed pages and explicit relationships."
 node-type: meta
 ---
-
-# How This Site Works
 
 This website is organized using a lightweight ontology -- a system of typed pages and explicit relationships between them. Every page declares what *kind* of content it is, and metadata fields encode how pages relate to each other.
 

@@ -32,9 +32,17 @@ project:
     - "maat-README.md"
     - "languages.html"
     - "fiec/**"
+    - "robots.txt"
+    - "favicon.svg"
+    - "a11y.css"
 
 website:
   title: "Harlan A Nelson"
+  site-url: https://harlananelson.com
+  description: "Harlan A. Nelson — healthcare data science, R, and published research."
+  favicon: favicon.svg
+  open-graph: true
+  twitter-card: true
   navbar:
     left:
       - href: index.qmd
@@ -53,14 +61,6 @@ website:
         text: Writings
       - href: ontology/index.qmd
         text: Ontology
-      - href: maat.html
-        text: Maat
-      - href: languages.html
-        text: Languages
-      - href: maat.html?mode=sermon
-        text: Listen
-      - href: wedding-gallery.html
-        text: Wedding Gallery
     right:
       - icon: linkedin
         href: https://www.linkedin.com/in/harlananelson/
@@ -70,5 +70,11 @@ website:
 format:
   html:
     theme: cosmo
-    css: styles.css
+    css:
+      - styles.css
+      - a11y.css
     toc: true
+    canonical-url: true
+    include-before-body:
+      text: |
+        <a class="skip-link" href="#quarto-content">Skip to content</a>

@@ -9,6 +9,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Languages">
 <meta name="description" content="Speech drills for Spanish, English, Japanese, and Swahili. Remembers your last language.">
+<meta name="robots" content="noindex, nofollow">
 <link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjoiTGFuZ3VhZ2VzIiwic2hvcnRfbmFtZSI6Ikxhbmd1YWdlcyIsImRlc2NyaXB0aW9uIjoiU3BlZWNoIGRyaWxscyBcdTIwMTQgU3BhbmlzaCwgRW5nbGlzaCwgSmFwYW5lc2UsIFN3YWhpbGkiLCJzdGFydF91cmwiOiIuL2xhbmd1YWdlcy5odG1sIiwic2NvcGUiOiIuLyIsImRpc3BsYXkiOiJzdGFuZGFsb25lIiwib3JpZW50YXRpb24iOiJhbnkiLCJiYWNrZ3JvdW5kX2NvbG9yIjoiI2Y3ZjZmMiIsInRoZW1lX2NvbG9yIjoiIzAxNjk2ZiIsImljb25zIjpbeyJzcmMiOiJkYXRhOmltYWdlL3N2Zyt4bWw7YmFzZTY0LFBITjJaeUI0Yld4dWN6MGlhSFIwY0RvdkwzZDNkeTUzTXk1dmNtY3ZNakF3TUM5emRtY2lJSFpwWlhkQ2IzZzlJakFnTUNBMU1USWdOVEV5SWo0OGNtVmpkQ0IzYVdSMGFEMGlOVEV5SWlCb1pXbG5hSFE5SWpVeE1pSWdjbmc5SWpFeE1pSWdabWxzYkQwaUl6QXhOamsyWmlJdlBqeDBaWGgwSUhnOUlqSTFOaUlnZVQwaU16QXdJaUIwWlhoMExXRnVZMmh2Y2owaWJXbGtaR3hsSWlCbWIyNTBMWE5wZW1VOUlqSXdNQ0lnWm1sc2JEMGlJMlptWmlJK1FUd3ZkR1Y0ZEQ0OEwzTjJaejQ9Iiwic2l6ZXMiOiJhbnkiLCJ0eXBlIjoiaW1hZ2Uvc3ZnK3htbCIsInB1cnBvc2UiOiJhbnkgbWFza2FibGUifV19">
 <link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0iIzAxNjk2ZiIvPjx0ZXh0IHg9IjI1NiIgeT0iMzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwMCIgZmlsbD0iI2ZmZiI+QTwvdGV4dD48L3N2Zz4=">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0iIzAxNjk2ZiIvPjx0ZXh0IHg9IjI1NiIgeT0iMzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwMCIgZmlsbD0iI2ZmZiI+QTwvdGV4dD48L3N2Zz4=">
@@ -50,13 +51,18 @@
     padding: 6px 10px; background: #f1efea; border-bottom: 1px solid #e4e0d8;
   }
   #hint.show { display: block; }
+  .skip-link { position: absolute; left: 0.75rem; top: -3rem; z-index: 1000; padding: 0.5rem 0.75rem; background: #01696f; color: #fff; text-decoration: none; }
+  .skip-link:focus { top: 0; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 </style>
 </head>
 <body>
+<a class="skip-link" href="#views">Skip to content</a>
+<h1 class="visually-hidden">Languages — speech drills</h1>
 
 <nav id="tabs" aria-label="Language"></nav>
 <div id="hint">Your last language is remembered on this device.</div>
-<div id="views"></div>
+<main id="views"></main>
 
 <script>
 "use strict";

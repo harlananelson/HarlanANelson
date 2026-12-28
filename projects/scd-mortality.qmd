@@ -9,8 +9,6 @@ categories: [healthcare-ai, sickle-cell-disease]
 date: 2024-01-01
 ---
 
-# SCD Mortality Prediction
-
 ## Summary
 
 Building random forest models to predict 5-year mortality in sickle cell disease patients using electronic health record data from multiple health systems. The project uses multi-site external validation (Cerner training, IU Health external) and SHAP-based interpretation to identify the clinical features most predictive of patient risk.
