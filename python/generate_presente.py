@@ -28,7 +28,7 @@ VERBS = [
     "estudiar", "evitar", "existir", "explicar", "formar", "funcionar", "ganar", "golpear",
     "gritar", "guardar", "gustar", "haber", "hablar", "hacer", "hallar", "huir",
     "imaginar", "importar", "incluir", "informar", "intentar", "interesar", "invitar", "ir",
-    "joder", "jugar", "jurar", "leer", "levantar", "llamar", "llegar", "llevar",
+    "jugar", "jurar", "leer", "levantar", "llamar", "llegar", "llevar",
     "llorar", "lograr", "luchar", "mandar", "manejar", "mantener", "marchar", "matar",
     "mencionar", "mentir", "merecer", "meter", "mirar", "molestar", "morir", "mostrar",
     "mover", "nacer", "necesitar", "negar", "observar", "obtener", "ocupar", "ocurrir",
@@ -377,9 +377,6 @@ CONJUGATIONS["encantar"] = get_regular_ar("encant")
 CONJUGATIONS["importar"] = get_regular_ar("import")
 CONJUGATIONS["interesar"] = get_regular_ar("interes")
 CONJUGATIONS["molestar"] = get_regular_ar("molest")
-
-# joder - regular -er
-CONJUGATIONS["joder"] = get_regular_er("jod")
 
 # leer - regular -er (but yo form is leo, regular)
 CONJUGATIONS["leer"] = get_regular_er("le")
@@ -1139,11 +1136,6 @@ def make_exercises():
             ("yo", "al supermercado", "describing an errand"),
             ("nosotros", "de vacaciones", "talking about travel"),
             ("tú", "a la escuela", "describing a daily routine"),
-        ],
-        "joder": [
-            ("eso", "todo el plan", "expressing frustration about ruined plans"),
-            ("yo", "la situación sin querer", "describing accidental mess-up"),
-            ("ellos", "el proyecto", "narrating project disruption"),
         ],
         "jugar": [
             ("yo", "al fútbol", "describing a sport"),

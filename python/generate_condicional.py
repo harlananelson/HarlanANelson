@@ -27,7 +27,7 @@ VERBS = [
     "escribir", "escuchar", "esperar", "estar", "estudiar", "evitar", "existir",
     "explicar", "formar", "funcionar", "ganar", "golpear", "gritar", "guardar",
     "gustar", "haber", "hablar", "hacer", "hallar", "huir", "imaginar", "importar",
-    "incluir", "informar", "intentar", "interesar", "invitar", "ir", "joder", "jugar",
+    "incluir", "informar", "intentar", "interesar", "invitar", "ir", "jugar",
     "jurar", "leer", "levantar", "llamar", "llegar", "llevar", "llorar", "lograr",
     "luchar", "mandar", "manejar", "mantener", "marchar", "matar", "mencionar",
     "mentir", "merecer", "meter", "mirar", "molestar", "morir", "mostrar", "mover",
@@ -499,7 +499,6 @@ VERB_SPECIFIC = {
     "convertir": ["la idea en realidad", "el obstáculo en oportunidad", "el sueño en meta"],
     "detener": ["el avance", "el tiempo", "la caída"],
     "haber": ["más oportunidades", "menos problemas", "más tiempo"],
-    "joder": ["menos las cosas", "la situación", "el ambiente"],
     "sonar": ["la alarma", "el teléfono", "la campana"],
     "suponer": ["un gran cambio", "un reto", "una mejora"],
 }

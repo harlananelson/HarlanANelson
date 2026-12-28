@@ -105,6 +105,10 @@ def generate_exercises():
                 seen.add(combo)
 
                 verb = conjugate(prefix, marker, stem)
+                # Definite human objects take an object marker.
+                om = {"rafiki": "m", "mama": "m", "mwalimu": "m", "watoto": "wa"}.get(comp)
+                if om:
+                    verb = prefix + marker + om + stem
                 if time:
                     sentence = f"{verb} {comp} {time}."
                     grupos = [[verb], [comp], [time]]

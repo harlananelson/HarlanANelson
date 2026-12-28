@@ -18,7 +18,7 @@ from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).parent
 PROJECT_DIR = SCRIPT_DIR.parent
-HTML_FILE = PROJECT_DIR / "spanish-speech-drill.html"
+HTML_FILE = PROJECT_DIR / "spanish-drill-data.js"
 OUTPUT_DIR = SCRIPT_DIR / "output"
 
 TENSE_ORDER = [
@@ -189,11 +189,13 @@ def export_json_only():
     if not def_match:
         print("ERROR: Could not find definiciones object in HTML")
         return
-    # definiciones is JS object — keys aren't quoted. Parse manually.
     def_text = def_match.group(1)
-    # Add quotes around unquoted keys: word:"value" -> "word":"value"
-    def_text = re.sub(r'(?<=[{,\n])\s*(\w+)\s*:', r'"\1":', def_text)
-    definitions = json.loads(def_text)
+    try:
+        definitions = json.loads(def_text)
+    except json.JSONDecodeError:
+        # Older pages stored definiciones as a JS object with unquoted keys.
+        def_text = re.sub(r'(?<=[{,\n])\s*(\w+)\s*:', r'"\1":', def_text)
+        definitions = json.loads(def_text)
     print(f"Extracted {len(definitions)} definitions")
 
     # Write output

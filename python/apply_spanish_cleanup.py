@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 PROJECT = Path(__file__).parent.parent
-HTML_FILE = PROJECT / "spanish-speech-drill.html"
+HTML_FILE = PROJECT / "spanish-drill-data.js"
 
 
 def fix_accents(t):

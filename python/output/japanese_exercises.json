@@ -2,15 +2,18 @@
   {
     "id": "taberu-masu-0",
     "verbo": "たべる",
-    "contexto": "eat: ringoo taberu → Polite present (–masu)",
+    "contexto": "eat: ringo o taberu → Polite present (–masu)",
     "respuesta": "りんごをたべます",
-    "pista": "Polite present/future: stem + ます. Say: ringoo tabemasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "ringo",
+        "ringo o",
         "りんご",
         "りんごを"
       ],
       [
+        "tabemasu",
         "たべます",
         "食べます"
       ]
@@ -19,15 +22,18 @@
   {
     "id": "taberu-masu-1",
     "verbo": "たべる",
-    "contexto": "eat: pano taberu → Polite present (–masu)",
+    "contexto": "eat: pan o taberu → Polite present (–masu)",
     "respuesta": "パンをたべます",
-    "pista": "Polite present/future: stem + ます. Say: pano tabemasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "pan",
+        "pan o",
         "パン",
         "パンを"
       ],
       [
+        "tabemasu",
         "たべます",
         "食べます"
       ]
@@ -36,15 +42,18 @@
   {
     "id": "taberu-masu-2",
     "verbo": "たべる",
-    "contexto": "eat: keekio taberu → Polite present (–masu)",
+    "contexto": "eat: keeki o taberu → Polite present (–masu)",
     "respuesta": "ケーキをたべます",
-    "pista": "Polite present/future: stem + ます. Say: keekio tabemasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "keeki",
+        "keeki o",
         "ケーキ",
         "ケーキを"
       ],
       [
+        "tabemasu",
         "たべます",
         "食べます"
       ]
@@ -53,15 +62,18 @@
   {
     "id": "taberu-masen-3",
     "verbo": "たべる",
-    "contexto": "eat: pano taberu → Polite negative (–masen)",
+    "contexto": "eat: pan o taberu → Polite negative (–masen)",
     "respuesta": "パンをたべません",
-    "pista": "Polite negative: stem + ません. Say: pano tabemasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "pan",
+        "pan o",
         "パン",
         "パンを"
       ],
       [
+        "tabemasen",
         "たべません",
         "食べません"
       ]
@@ -70,15 +82,18 @@
   {
     "id": "taberu-masen-4",
     "verbo": "たべる",
-    "contexto": "eat: ringoo taberu → Polite negative (–masen)",
+    "contexto": "eat: ringo o taberu → Polite negative (–masen)",
     "respuesta": "りんごをたべません",
-    "pista": "Polite negative: stem + ません. Say: ringoo tabemasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "ringo",
+        "ringo o",
         "りんご",
         "りんごを"
       ],
       [
+        "tabemasen",
         "たべません",
         "食べません"
       ]
@@ -87,15 +102,18 @@
   {
     "id": "taberu-masen-5",
     "verbo": "たべる",
-    "contexto": "eat: keekio taberu → Polite negative (–masen)",
+    "contexto": "eat: keeki o taberu → Polite negative (–masen)",
     "respuesta": "ケーキをたべません",
-    "pista": "Polite negative: stem + ません. Say: keekio tabemasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "keeki",
+        "keeki o",
         "ケーキ",
         "ケーキを"
       ],
       [
+        "tabemasen",
         "たべません",
         "食べません"
       ]
@@ -104,15 +122,18 @@
   {
     "id": "taberu-mashita-6",
     "verbo": "たべる",
-    "contexto": "eat: pano taberu → Polite past (–mashita)",
+    "contexto": "eat: pan o taberu → Polite past (–mashita)",
     "respuesta": "パンをたべました",
-    "pista": "Polite past: stem + ました. Say: pano tabemashita.",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "pan",
+        "pan o",
         "パン",
         "パンを"
       ],
       [
+        "tabemashita",
         "たべました",
         "食べました"
       ]
@@ -121,15 +142,18 @@
   {
     "id": "taberu-mashita-7",
     "verbo": "たべる",
-    "contexto": "eat: ringoo taberu → Polite past (–mashita)",
+    "contexto": "eat: ringo o taberu → Polite past (–mashita)",
     "respuesta": "りんごをたべました",
-    "pista": "Polite past: stem + ました. Say: ringoo tabemashita.",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "ringo",
+        "ringo o",
         "りんご",
         "りんごを"
       ],
       [
+        "tabemashita",
         "たべました",
         "食べました"
       ]
@@ -138,15 +162,18 @@
   {
     "id": "taberu-mashita-8",
     "verbo": "たべる",
-    "contexto": "eat: keekio taberu → Polite past (–mashita)",
+    "contexto": "eat: keeki o taberu → Polite past (–mashita)",
     "respuesta": "ケーキをたべました",
-    "pista": "Polite past: stem + ました. Say: keekio tabemashita.",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "keeki",
+        "keeki o",
         "ケーキ",
         "ケーキを"
       ],
       [
+        "tabemashita",
         "たべました",
         "食べました"
       ]
@@ -155,15 +182,18 @@
   {
     "id": "taberu-masen_deshita-9",
     "verbo": "たべる",
-    "contexto": "eat: pano taberu → Polite past neg. (–masendeshita)",
+    "contexto": "eat: pan o taberu → Polite past neg. (–masendeshita)",
     "respuesta": "パンをたべませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: pano tabemasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "pan",
+        "pan o",
         "パン",
         "パンを"
       ],
       [
+        "tabemasendeshita",
         "たべませんでした",
         "食べませんでした"
       ]
@@ -172,15 +202,18 @@
   {
     "id": "taberu-masen_deshita-10",
     "verbo": "たべる",
-    "contexto": "eat: keekio taberu → Polite past neg. (–masendeshita)",
+    "contexto": "eat: keeki o taberu → Polite past neg. (–masendeshita)",
     "respuesta": "ケーキをたべませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: keekio tabemasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "keeki",
+        "keeki o",
         "ケーキ",
         "ケーキを"
       ],
       [
+        "tabemasendeshita",
         "たべませんでした",
         "食べませんでした"
       ]
@@ -189,15 +222,18 @@
   {
     "id": "taberu-masen_deshita-11",
     "verbo": "たべる",
-    "contexto": "eat: ringoo taberu → Polite past neg. (–masendeshita)",
+    "contexto": "eat: ringo o taberu → Polite past neg. (–masendeshita)",
     "respuesta": "りんごをたべませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: ringoo tabemasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "ringo",
+        "ringo o",
         "りんご",
         "りんごを"
       ],
       [
+        "tabemasendeshita",
         "たべませんでした",
         "食べませんでした"
       ]
@@ -206,15 +242,18 @@
   {
     "id": "taberu-te-12",
     "verbo": "たべる",
-    "contexto": "eat: keekio taberu → Te-form (–te)",
+    "contexto": "eat: keeki o taberu → Te-form (–te)",
     "respuesta": "ケーキをたべて",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: keekio tabete.",
+    "pista": "Te-form: connective / requests. Ichidan verbs drop る and add て.",
     "grupos": [
       [
+        "keeki",
+        "keeki o",
         "ケーキ",
         "ケーキを"
       ],
       [
+        "tabete",
         "たべて",
         "食べて"
       ]
@@ -223,15 +262,18 @@
   {
     "id": "taberu-te-13",
     "verbo": "たべる",
-    "contexto": "eat: pano taberu → Te-form (–te)",
+    "contexto": "eat: pan o taberu → Te-form (–te)",
     "respuesta": "パンをたべて",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: pano tabete.",
+    "pista": "Te-form: connective / requests. Ichidan verbs drop る and add て.",
     "grupos": [
       [
+        "pan",
+        "pan o",
         "パン",
         "パンを"
       ],
       [
+        "tabete",
         "たべて",
         "食べて"
       ]
@@ -240,15 +282,18 @@
   {
     "id": "taberu-te-14",
     "verbo": "たべる",
-    "contexto": "eat: ringoo taberu → Te-form (–te)",
+    "contexto": "eat: ringo o taberu → Te-form (–te)",
     "respuesta": "りんごをたべて",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: ringoo tabete.",
+    "pista": "Te-form: connective / requests. Ichidan verbs drop る and add て.",
     "grupos": [
       [
+        "ringo",
+        "ringo o",
         "りんご",
         "りんごを"
       ],
       [
+        "tabete",
         "たべて",
         "食べて"
       ]
@@ -257,15 +302,18 @@
   {
     "id": "taberu-plain-15",
     "verbo": "たべる",
-    "contexto": "eat: keekio taberu → Plain / dictionary",
+    "contexto": "eat: keeki o taberu → Plain / dictionary",
     "respuesta": "ケーキをたべる",
-    "pista": "Plain (dictionary) form — casual present/future. Say: keekio taberu.",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
+        "keeki",
+        "keeki o",
         "ケーキ",
         "ケーキを"
       ],
       [
+        "taberu",
         "たべる",
         "食べる"
       ]
@@ -274,15 +322,18 @@
   {
     "id": "taberu-plain-16",
     "verbo": "たべる",
-    "contexto": "eat: pano taberu → Plain / dictionary",
+    "contexto": "eat: pan o taberu → Plain / dictionary",
     "respuesta": "パンをたべる",
-    "pista": "Plain (dictionary) form — casual present/future. Say: pano taberu.",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
+        "pan",
+        "pan o",
         "パン",
         "パンを"
       ],
       [
+        "taberu",
         "たべる",
         "食べる"
       ]
@@ -291,15 +342,18 @@
   {
     "id": "taberu-plain-17",
     "verbo": "たべる",
-    "contexto": "eat: ringoo taberu → Plain / dictionary",
+    "contexto": "eat: ringo o taberu → Plain / dictionary",
     "respuesta": "りんごをたべる",
-    "pista": "Plain (dictionary) form — casual present/future. Say: ringoo taberu.",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
+        "ringo",
+        "ringo o",
         "りんご",
         "りんごを"
       ],
       [
+        "taberu",
         "たべる",
         "食べる"
       ]
@@ -308,15 +362,18 @@
   {
     "id": "taberu-nai-18",
     "verbo": "たべる",
-    "contexto": "eat: keekio taberu → Plain negative (–nai)",
+    "contexto": "eat: keeki o taberu → Plain negative (–nai)",
     "respuesta": "ケーキをたべない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: keekio tabenai.",
+    "pista": "Plain negative: drop る and add ない (食べる→食べない).",
     "grupos": [
       [
+        "keeki",
+        "keeki o",
         "ケーキ",
         "ケーキを"
       ],
       [
+        "tabenai",
         "たべない",
         "食べない"
       ]
@@ -325,15 +382,18 @@
   {
     "id": "taberu-nai-19",
     "verbo": "たべる",
-    "contexto": "eat: pano taberu → Plain negative (–nai)",
+    "contexto": "eat: pan o taberu → Plain negative (–nai)",
     "respuesta": "パンをたべない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: pano tabenai.",
+    "pista": "Plain negative: drop る and add ない (食べる→食べない).",
     "grupos": [
       [
+        "pan",
+        "pan o",
         "パン",
         "パンを"
       ],
       [
+        "tabenai",
         "たべない",
         "食べない"
       ]
@@ -342,15 +402,18 @@
   {
     "id": "taberu-nai-20",
     "verbo": "たべる",
-    "contexto": "eat: ringoo taberu → Plain negative (–nai)",
+    "contexto": "eat: ringo o taberu → Plain negative (–nai)",
     "respuesta": "りんごをたべない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: ringoo tabenai.",
+    "pista": "Plain negative: drop る and add ない (食べる→食べない).",
     "grupos": [
       [
+        "ringo",
+        "ringo o",
         "りんご",
         "りんごを"
       ],
       [
+        "tabenai",
         "たべない",
         "食べない"
       ]
@@ -359,15 +422,18 @@
   {
     "id": "taberu-ta-21",
     "verbo": "たべる",
-    "contexto": "eat: keekio taberu → Plain past (–ta)",
+    "contexto": "eat: keeki o taberu → Plain past (–ta)",
     "respuesta": "ケーキをたべた",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: keekio tabeta.",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "keeki",
+        "keeki o",
         "ケーキ",
         "ケーキを"
       ],
       [
+        "tabeta",
         "たべた",
         "食べた"
       ]
@@ -376,15 +442,18 @@
   {
     "id": "taberu-ta-22",
     "verbo": "たべる",
-    "contexto": "eat: ringoo taberu → Plain past (–ta)",
+    "contexto": "eat: ringo o taberu → Plain past (–ta)",
     "respuesta": "りんごをたべた",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: ringoo tabeta.",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "ringo",
+        "ringo o",
         "りんご",
         "りんごを"
       ],
       [
+        "tabeta",
         "たべた",
         "食べた"
       ]
@@ -393,15 +462,18 @@
   {
     "id": "taberu-ta-23",
     "verbo": "たべる",
-    "contexto": "eat: pano taberu → Plain past (–ta)",
+    "contexto": "eat: pan o taberu → Plain past (–ta)",
     "respuesta": "パンをたべた",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: pano tabeta.",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "pan",
+        "pan o",
         "パン",
         "パンを"
       ],
       [
+        "tabeta",
         "たべた",
         "食べた"
       ]
@@ -410,15 +482,18 @@
   {
     "id": "miru-masu-24",
     "verbo": "みる",
-    "contexto": "see / watch: eigao miru → Polite present (–masu)",
+    "contexto": "see / watch: eiga o miru → Polite present (–masu)",
     "respuesta": "えいがをみます",
-    "pista": "Polite present/future: stem + ます. Say: eigao mimasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "eiga",
+        "eiga o",
         "えいが",
         "えいがを"
       ],
       [
+        "mimasu",
         "みます",
         "見ます"
       ]
@@ -427,15 +502,18 @@
   {
     "id": "miru-masu-25",
     "verbo": "みる",
-    "contexto": "see / watch: terebio miru → Polite present (–masu)",
+    "contexto": "see / watch: terebi o miru → Polite present (–masu)",
     "respuesta": "テレビをみます",
-    "pista": "Polite present/future: stem + ます. Say: terebio mimasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "terebi",
+        "terebi o",
         "テレビ",
         "テレビを"
       ],
       [
+        "mimasu",
         "みます",
         "見ます"
       ]
@@ -444,15 +522,18 @@
   {
     "id": "miru-masu-26",
     "verbo": "みる",
-    "contexto": "see / watch: meeruo miru → Polite present (–masu)",
+    "contexto": "see / watch: meeru o miru → Polite present (–masu)",
     "respuesta": "メールをみます",
-    "pista": "Polite present/future: stem + ます. Say: meeruo mimasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "meeru",
+        "meeru o",
         "メール",
         "メールを"
       ],
       [
+        "mimasu",
         "みます",
         "見ます"
       ]
@@ -461,15 +542,18 @@
   {
     "id": "miru-masen-27",
     "verbo": "みる",
-    "contexto": "see / watch: eigao miru → Polite negative (–masen)",
+    "contexto": "see / watch: eiga o miru → Polite negative (–masen)",
     "respuesta": "えいがをみません",
-    "pista": "Polite negative: stem + ません. Say: eigao mimasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "eiga",
+        "eiga o",
         "えいが",
         "えいがを"
       ],
       [
+        "mimasen",
         "みません",
         "見ません"
       ]
@@ -478,15 +562,18 @@
   {
     "id": "miru-masen-28",
     "verbo": "みる",
-    "contexto": "see / watch: meeruo miru → Polite negative (–masen)",
+    "contexto": "see / watch: meeru o miru → Polite negative (–masen)",
     "respuesta": "メールをみません",
-    "pista": "Polite negative: stem + ません. Say: meeruo mimasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "meeru",
+        "meeru o",
         "メール",
         "メールを"
       ],
       [
+        "mimasen",
         "みません",
         "見ません"
       ]
@@ -495,15 +582,18 @@
   {
     "id": "miru-masen-29",
     "verbo": "みる",
-    "contexto": "see / watch: terebio miru → Polite negative (–masen)",
+    "contexto": "see / watch: terebi o miru → Polite negative (–masen)",
     "respuesta": "テレビをみません",
-    "pista": "Polite negative: stem + ません. Say: terebio mimasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "terebi",
+        "terebi o",
         "テレビ",
         "テレビを"
       ],
       [
+        "mimasen",
         "みません",
         "見ません"
       ]
@@ -512,15 +602,18 @@
   {
     "id": "miru-mashita-30",
     "verbo": "みる",
-    "contexto": "see / watch: meeruo miru → Polite past (–mashita)",
+    "contexto": "see / watch: meeru o miru → Polite past (–mashita)",
     "respuesta": "メールをみました",
-    "pista": "Polite past: stem + ました. Say: meeruo mimashita.",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "meeru",
+        "meeru o",
         "メール",
         "メールを"
       ],
       [
+        "mimashita",
         "みました",
         "見ました"
       ]
@@ -529,15 +622,18 @@
   {
     "id": "miru-mashita-31",
     "verbo": "みる",
-    "contexto": "see / watch: terebio miru → Polite past (–mashita)",
+    "contexto": "see / watch: terebi o miru → Polite past (–mashita)",
     "respuesta": "テレビをみました",
-    "pista": "Polite past: stem + ました. Say: terebio mimashita.",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "terebi",
+        "terebi o",
         "テレビ",
         "テレビを"
       ],
       [
+        "mimashita",
         "みました",
         "見ました"
       ]
@@ -546,15 +642,18 @@
   {
     "id": "miru-mashita-32",
     "verbo": "みる",
-    "contexto": "see / watch: eigao miru → Polite past (–mashita)",
+    "contexto": "see / watch: eiga o miru → Polite past (–mashita)",
     "respuesta": "えいがをみました",
-    "pista": "Polite past: stem + ました. Say: eigao mimashita.",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "eiga",
+        "eiga o",
         "えいが",
         "えいがを"
       ],
       [
+        "mimashita",
         "みました",
         "見ました"
       ]
@@ -563,15 +662,18 @@
   {
     "id": "miru-masen_deshita-33",
     "verbo": "みる",
-    "contexto": "see / watch: terebio miru → Polite past neg. (–masendeshita)",
+    "contexto": "see / watch: terebi o miru → Polite past neg. (–masendeshita)",
     "respuesta": "テレビをみませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: terebio mimasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "terebi",
+        "terebi o",
         "テレビ",
         "テレビを"
       ],
       [
+        "mimasendeshita",
         "みませんでした",
         "見ませんでした"
       ]
@@ -580,15 +682,18 @@
   {
     "id": "miru-masen_deshita-34",
     "verbo": "みる",
-    "contexto": "see / watch: eigao miru → Polite past neg. (–masendeshita)",
+    "contexto": "see / watch: eiga o miru → Polite past neg. (–masendeshita)",
     "respuesta": "えいがをみませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: eigao mimasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "eiga",
+        "eiga o",
         "えいが",
         "えいがを"
       ],
       [
+        "mimasendeshita",
         "みませんでした",
         "見ませんでした"
       ]
@@ -597,15 +702,18 @@
   {
     "id": "miru-masen_deshita-35",
     "verbo": "みる",
-    "contexto": "see / watch: meeruo miru → Polite past neg. (–masendeshita)",
+    "contexto": "see / watch: meeru o miru → Polite past neg. (–masendeshita)",
     "respuesta": "メールをみませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: meeruo mimasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "meeru",
+        "meeru o",
         "メール",
         "メールを"
       ],
       [
+        "mimasendeshita",
         "みませんでした",
         "見ませんでした"
       ]
@@ -614,15 +722,18 @@
   {
     "id": "miru-te-36",
     "verbo": "みる",
-    "contexto": "see / watch: eigao miru → Te-form (–te)",
+    "contexto": "see / watch: eiga o miru → Te-form (–te)",
     "respuesta": "えいがをみて",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: eigao mite.",
+    "pista": "Te-form: connective / requests. Ichidan verbs drop る and add て.",
     "grupos": [
       [
+        "eiga",
+        "eiga o",
         "えいが",
         "えいがを"
       ],
       [
+        "mite",
         "みて",
         "見て"
       ]
@@ -631,15 +742,18 @@
   {
     "id": "miru-te-37",
     "verbo": "みる",
-    "contexto": "see / watch: terebio miru → Te-form (–te)",
+    "contexto": "see / watch: terebi o miru → Te-form (–te)",
     "respuesta": "テレビをみて",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: terebio mite.",
+    "pista": "Te-form: connective / requests. Ichidan verbs drop る and add て.",
     "grupos": [
       [
+        "terebi",
+        "terebi o",
         "テレビ",
         "テレビを"
       ],
       [
+        "mite",
         "みて",
         "見て"
       ]
@@ -648,15 +762,18 @@
   {
     "id": "miru-te-38",
     "verbo": "みる",
-    "contexto": "see / watch: meeruo miru → Te-form (–te)",
+    "contexto": "see / watch: meeru o miru → Te-form (–te)",
     "respuesta": "メールをみて",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: meeruo mite.",
+    "pista": "Te-form: connective / requests. Ichidan verbs drop る and add て.",
     "grupos": [
       [
+        "meeru",
+        "meeru o",
         "メール",
         "メールを"
       ],
       [
+        "mite",
         "みて",
         "見て"
       ]
@@ -665,15 +782,18 @@
   {
     "id": "miru-plain-39",
     "verbo": "みる",
-    "contexto": "see / watch: eigao miru → Plain / dictionary",
+    "contexto": "see / watch: eiga o miru → Plain / dictionary",
     "respuesta": "えいがをみる",
-    "pista": "Plain (dictionary) form — casual present/future. Say: eigao miru.",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
+        "eiga",
+        "eiga o",
         "えいが",
         "えいがを"
       ],
       [
+        "miru",
         "みる",
         "見る"
       ]
@@ -682,15 +802,18 @@
   {
     "id": "miru-plain-40",
     "verbo": "みる",
-    "contexto": "see / watch: meeruo miru → Plain / dictionary",
+    "contexto": "see / watch: meeru o miru → Plain / dictionary",
     "respuesta": "メールをみる",
-    "pista": "Plain (dictionary) form — casual present/future. Say: meeruo miru.",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
+        "meeru",
+        "meeru o",
         "メール",
         "メールを"
       ],
       [
+        "miru",
         "みる",
         "見る"
       ]
@@ -699,15 +822,18 @@
   {
     "id": "miru-plain-41",
     "verbo": "みる",
-    "contexto": "see / watch: terebio miru → Plain / dictionary",
+    "contexto": "see / watch: terebi o miru → Plain / dictionary",
     "respuesta": "テレビをみる",
-    "pista": "Plain (dictionary) form — casual present/future. Say: terebio miru.",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
+        "terebi",
+        "terebi o",
         "テレビ",
         "テレビを"
       ],
       [
+        "miru",
         "みる",
         "見る"
       ]
@@ -716,15 +842,18 @@
   {
     "id": "miru-nai-42",
     "verbo": "みる",
-    "contexto": "see / watch: meeruo miru → Plain negative (–nai)",
+    "contexto": "see / watch: meeru o miru → Plain negative (–nai)",
     "respuesta": "メールをみない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: meeruo minai.",
+    "pista": "Plain negative: drop る and add ない (食べる→食べない).",
     "grupos": [
       [
+        "meeru",
+        "meeru o",
         "メール",
         "メールを"
       ],
       [
+        "minai",
         "みない",
         "見ない"
       ]
@@ -733,15 +862,18 @@
   {
     "id": "miru-nai-43",
     "verbo": "みる",
-    "contexto": "see / watch: terebio miru → Plain negative (–nai)",
+    "contexto": "see / watch: terebi o miru → Plain negative (–nai)",
     "respuesta": "テレビをみない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: terebio minai.",
+    "pista": "Plain negative: drop る and add ない (食べる→食べない).",
     "grupos": [
       [
+        "terebi",
+        "terebi o",
         "テレビ",
         "テレビを"
       ],
       [
+        "minai",
         "みない",
         "見ない"
       ]
@@ -750,15 +882,18 @@
   {
     "id": "miru-nai-44",
     "verbo": "みる",
-    "contexto": "see / watch: eigao miru → Plain negative (–nai)",
+    "contexto": "see / watch: eiga o miru → Plain negative (–nai)",
     "respuesta": "えいがをみない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: eigao minai.",
+    "pista": "Plain negative: drop る and add ない (食べる→食べない).",
     "grupos": [
       [
+        "eiga",
+        "eiga o",
         "えいが",
         "えいがを"
       ],
       [
+        "minai",
         "みない",
         "見ない"
       ]
@@ -767,15 +902,18 @@
   {
     "id": "miru-ta-45",
     "verbo": "みる",
-    "contexto": "see / watch: eigao miru → Plain past (–ta)",
+    "contexto": "see / watch: eiga o miru → Plain past (–ta)",
     "respuesta": "えいがをみた",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: eigao mita.",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "eiga",
+        "eiga o",
         "えいが",
         "えいがを"
       ],
       [
+        "mita",
         "みた",
         "見た"
       ]
@@ -784,15 +922,18 @@
   {
     "id": "miru-ta-46",
     "verbo": "みる",
-    "contexto": "see / watch: meeruo miru → Plain past (–ta)",
+    "contexto": "see / watch: meeru o miru → Plain past (–ta)",
     "respuesta": "メールをみた",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: meeruo mita.",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "meeru",
+        "meeru o",
         "メール",
         "メールを"
       ],
       [
+        "mita",
         "みた",
         "見た"
       ]
@@ -801,15 +942,18 @@
   {
     "id": "miru-ta-47",
     "verbo": "みる",
-    "contexto": "see / watch: terebio miru → Plain past (–ta)",
+    "contexto": "see / watch: terebi o miru → Plain past (–ta)",
     "respuesta": "テレビをみた",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: terebio mita.",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "terebi",
+        "terebi o",
         "テレビ",
         "テレビを"
       ],
       [
+        "mita",
         "みた",
         "見た"
       ]
@@ -818,15 +962,18 @@
   {
     "id": "oshieru-masu-48",
     "verbo": "おしえる",
-    "contexto": "teach: suugakuo oshieru → Polite present (–masu)",
+    "contexto": "teach: suugaku o oshieru → Polite present (–masu)",
     "respuesta": "すうがくをおしえます",
-    "pista": "Polite present/future: stem + ます. Say: suugakuo oshiemasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "suugaku",
+        "suugaku o",
         "すうがく",
         "すうがくを"
       ],
       [
+        "oshiemasu",
         "おしえます",
         "教えます"
       ]
@@ -835,15 +982,18 @@
   {
     "id": "oshieru-masu-49",
     "verbo": "おしえる",
-    "contexto": "teach: eigoo oshieru → Polite present (–masu)",
+    "contexto": "teach: eigo o oshieru → Polite present (–masu)",
     "respuesta": "えいごをおしえます",
-    "pista": "Polite present/future: stem + ます. Say: eigoo oshiemasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "eigo",
+        "eigo o",
         "えいご",
         "えいごを"
       ],
       [
+        "oshiemasu",
         "おしえます",
         "教えます"
       ]
@@ -852,15 +1002,18 @@
   {
     "id": "oshieru-masu-50",
     "verbo": "おしえる",
-    "contexto": "teach: nihongoo oshieru → Polite present (–masu)",
+    "contexto": "teach: nihongo o oshieru → Polite present (–masu)",
     "respuesta": "にほんごをおしえます",
-    "pista": "Polite present/future: stem + ます. Say: nihongoo oshiemasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "nihongo",
+        "nihongo o",
         "にほんご",
         "にほんごを"
       ],
       [
+        "oshiemasu",
         "おしえます",
         "教えます"
       ]
@@ -869,15 +1022,18 @@
   {
     "id": "oshieru-masen-51",
     "verbo": "おしえる",
-    "contexto": "teach: nihongoo oshieru → Polite negative (–masen)",
+    "contexto": "teach: nihongo o oshieru → Polite negative (–masen)",
     "respuesta": "にほんごをおしえません",
-    "pista": "Polite negative: stem + ません. Say: nihongoo oshiemasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "nihongo",
+        "nihongo o",
         "にほんご",
         "にほんごを"
       ],
       [
+        "oshiemasen",
         "おしえません",
         "教えません"
       ]
@@ -886,15 +1042,18 @@
   {
     "id": "oshieru-masen-52",
     "verbo": "おしえる",
-    "contexto": "teach: eigoo oshieru → Polite negative (–masen)",
+    "contexto": "teach: eigo o oshieru → Polite negative (–masen)",
     "respuesta": "えいごをおしえません",
-    "pista": "Polite negative: stem + ません. Say: eigoo oshiemasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "eigo",
+        "eigo o",
         "えいご",
         "えいごを"
       ],
       [
+        "oshiemasen",
         "おしえません",
         "教えません"
       ]
@@ -903,15 +1062,18 @@
   {
     "id": "oshieru-masen-53",
     "verbo": "おしえる",
-    "contexto": "teach: suugakuo oshieru → Polite negative (–masen)",
+    "contexto": "teach: suugaku o oshieru → Polite negative (–masen)",
     "respuesta": "すうがくをおしえません",
-    "pista": "Polite negative: stem + ません. Say: suugakuo oshiemasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "suugaku",
+        "suugaku o",
         "すうがく",
         "すうがくを"
       ],
       [
+        "oshiemasen",
         "おしえません",
         "教えません"
       ]
@@ -920,15 +1082,18 @@
   {
     "id": "oshieru-mashita-54",
     "verbo": "おしえる",
-    "contexto": "teach: suugakuo oshieru → Polite past (–mashita)",
+    "contexto": "teach: suugaku o oshieru → Polite past (–mashita)",
     "respuesta": "すうがくをおしえました",
-    "pista": "Polite past: stem + ました. Say: suugakuo oshiemashita.",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "suugaku",
+        "suugaku o",
         "すうがく",
         "すうがくを"
       ],
       [
+        "oshiemashita",
         "おしえました",
         "教えました"
       ]
@@ -937,15 +1102,18 @@
   {
     "id": "oshieru-mashita-55",
     "verbo": "おしえる",
-    "contexto": "teach: eigoo oshieru → Polite past (–mashita)",
+    "contexto": "teach: eigo o oshieru → Polite past (–mashita)",
     "respuesta": "えいごをおしえました",
-    "pista": "Polite past: stem + ました. Say: eigoo oshiemashita.",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "eigo",
+        "eigo o",
         "えいご",
         "えいごを"
       ],
       [
+        "oshiemashita",
         "おしえました",
         "教えました"
       ]
@@ -954,15 +1122,18 @@
   {
     "id": "oshieru-mashita-56",
     "verbo": "おしえる",
-    "contexto": "teach: nihongoo oshieru → Polite past (–mashita)",
+    "contexto": "teach: nihongo o oshieru → Polite past (–mashita)",
     "respuesta": "にほんごをおしえました",
-    "pista": "Polite past: stem + ました. Say: nihongoo oshiemashita.",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "nihongo",
+        "nihongo o",
         "にほんご",
         "にほんごを"
       ],
       [
+        "oshiemashita",
         "おしえました",
         "教えました"
       ]
@@ -971,15 +1142,18 @@
   {
     "id": "oshieru-masen_deshita-57",
     "verbo": "おしえる",
-    "contexto": "teach: suugakuo oshieru → Polite past neg. (–masendeshita)",
+    "contexto": "teach: suugaku o oshieru → Polite past neg. (–masendeshita)",
     "respuesta": "すうがくをおしえませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: suugakuo oshiemasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "suugaku",
+        "suugaku o",
         "すうがく",
         "すうがくを"
       ],
       [
+        "oshiemasendeshita",
         "おしえませんでした",
         "教えませんでした"
       ]
@@ -988,15 +1162,18 @@
   {
     "id": "oshieru-masen_deshita-58",
     "verbo": "おしえる",
-    "contexto": "teach: eigoo oshieru → Polite past neg. (–masendeshita)",
+    "contexto": "teach: eigo o oshieru → Polite past neg. (–masendeshita)",
     "respuesta": "えいごをおしえませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: eigoo oshiemasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "eigo",
+        "eigo o",
         "えいご",
         "えいごを"
       ],
       [
+        "oshiemasendeshita",
         "おしえませんでした",
         "教えませんでした"
       ]
@@ -1005,15 +1182,18 @@
   {
     "id": "oshieru-masen_deshita-59",
     "verbo": "おしえる",
-    "contexto": "teach: nihongoo oshieru → Polite past neg. (–masendeshita)",
+    "contexto": "teach: nihongo o oshieru → Polite past neg. (–masendeshita)",
     "respuesta": "にほんごをおしえませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: nihongoo oshiemasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "nihongo",
+        "nihongo o",
         "にほんご",
         "にほんごを"
       ],
       [
+        "oshiemasendeshita",
         "おしえませんでした",
         "教えませんでした"
       ]
@@ -1022,15 +1202,18 @@
   {
     "id": "oshieru-te-60",
     "verbo": "おしえる",
-    "contexto": "teach: eigoo oshieru → Te-form (–te)",
+    "contexto": "teach: eigo o oshieru → Te-form (–te)",
     "respuesta": "えいごをおしえて",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: eigoo oshiete.",
+    "pista": "Te-form: connective / requests. Ichidan verbs drop る and add て.",
     "grupos": [
       [
+        "eigo",
+        "eigo o",
         "えいご",
         "えいごを"
       ],
       [
+        "oshiete",
         "おしえて",
         "教えて"
       ]
@@ -1039,15 +1222,18 @@
   {
     "id": "oshieru-te-61",
     "verbo": "おしえる",
-    "contexto": "teach: nihongoo oshieru → Te-form (–te)",
+    "contexto": "teach: nihongo o oshieru → Te-form (–te)",
     "respuesta": "にほんごをおしえて",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: nihongoo oshiete.",
+    "pista": "Te-form: connective / requests. Ichidan verbs drop る and add て.",
     "grupos": [
       [
+        "nihongo",
+        "nihongo o",
         "にほんご",
         "にほんごを"
       ],
       [
+        "oshiete",
         "おしえて",
         "教えて"
       ]
@@ -1056,15 +1242,18 @@
   {
     "id": "oshieru-te-62",
     "verbo": "おしえる",
-    "contexto": "teach: suugakuo oshieru → Te-form (–te)",
+    "contexto": "teach: suugaku o oshieru → Te-form (–te)",
     "respuesta": "すうがくをおしえて",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: suugakuo oshiete.",
+    "pista": "Te-form: connective / requests. Ichidan verbs drop る and add て.",
     "grupos": [
       [
+        "suugaku",
+        "suugaku o",
         "すうがく",
         "すうがくを"
       ],
       [
+        "oshiete",
         "おしえて",
         "教えて"
       ]
@@ -1073,15 +1262,18 @@
   {
     "id": "oshieru-plain-63",
     "verbo": "おしえる",
-    "contexto": "teach: suugakuo oshieru → Plain / dictionary",
+    "contexto": "teach: suugaku o oshieru → Plain / dictionary",
     "respuesta": "すうがくをおしえる",
-    "pista": "Plain (dictionary) form — casual present/future. Say: suugakuo oshieru.",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
+        "suugaku",
+        "suugaku o",
         "すうがく",
         "すうがくを"
       ],
       [
+        "oshieru",
         "おしえる",
         "教える"
       ]
@@ -1090,15 +1282,18 @@
   {
     "id": "oshieru-plain-64",
     "verbo": "おしえる",
-    "contexto": "teach: eigoo oshieru → Plain / dictionary",
+    "contexto": "teach: eigo o oshieru → Plain / dictionary",
     "respuesta": "えいごをおしえる",
-    "pista": "Plain (dictionary) form — casual present/future. Say: eigoo oshieru.",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
+        "eigo",
+        "eigo o",
         "えいご",
         "えいごを"
       ],
       [
+        "oshieru",
         "おしえる",
         "教える"
       ]
@@ -1107,15 +1302,18 @@
   {
     "id": "oshieru-plain-65",
     "verbo": "おしえる",
-    "contexto": "teach: nihongoo oshieru → Plain / dictionary",
+    "contexto": "teach: nihongo o oshieru → Plain / dictionary",
     "respuesta": "にほんごをおしえる",
-    "pista": "Plain (dictionary) form — casual present/future. Say: nihongoo oshieru.",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
+        "nihongo",
+        "nihongo o",
         "にほんご",
         "にほんごを"
       ],
       [
+        "oshieru",
         "おしえる",
         "教える"
       ]
@@ -1124,15 +1322,18 @@
   {
     "id": "oshieru-nai-66",
     "verbo": "おしえる",
-    "contexto": "teach: nihongoo oshieru → Plain negative (–nai)",
+    "contexto": "teach: nihongo o oshieru → Plain negative (–nai)",
     "respuesta": "にほんごをおしえない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: nihongoo oshienai.",
+    "pista": "Plain negative: drop る and add ない (食べる→食べない).",
     "grupos": [
       [
+        "nihongo",
+        "nihongo o",
         "にほんご",
         "にほんごを"
       ],
       [
+        "oshienai",
         "おしえない",
         "教えない"
       ]
@@ -1141,15 +1342,18 @@
   {
     "id": "oshieru-nai-67",
     "verbo": "おしえる",
-    "contexto": "teach: suugakuo oshieru → Plain negative (–nai)",
+    "contexto": "teach: suugaku o oshieru → Plain negative (–nai)",
     "respuesta": "すうがくをおしえない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: suugakuo oshienai.",
+    "pista": "Plain negative: drop る and add ない (食べる→食べない).",
     "grupos": [
       [
+        "suugaku",
+        "suugaku o",
         "すうがく",
         "すうがくを"
       ],
       [
+        "oshienai",
         "おしえない",
         "教えない"
       ]
@@ -1158,15 +1362,18 @@
   {
     "id": "oshieru-nai-68",
     "verbo": "おしえる",
-    "contexto": "teach: eigoo oshieru → Plain negative (–nai)",
+    "contexto": "teach: eigo o oshieru → Plain negative (–nai)",
     "respuesta": "えいごをおしえない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: eigoo oshienai.",
+    "pista": "Plain negative: drop る and add ない (食べる→食べない).",
     "grupos": [
       [
+        "eigo",
+        "eigo o",
         "えいご",
         "えいごを"
       ],
       [
+        "oshienai",
         "おしえない",
         "教えない"
       ]
@@ -1175,15 +1382,18 @@
   {
     "id": "oshieru-ta-69",
     "verbo": "おしえる",
-    "contexto": "teach: nihongoo oshieru → Plain past (–ta)",
+    "contexto": "teach: nihongo o oshieru → Plain past (–ta)",
     "respuesta": "にほんごをおしえた",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: nihongoo oshieta.",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "nihongo",
+        "nihongo o",
         "にほんご",
         "にほんごを"
       ],
       [
+        "oshieta",
         "おしえた",
         "教えた"
       ]
@@ -1192,15 +1402,18 @@
   {
     "id": "oshieru-ta-70",
     "verbo": "おしえる",
-    "contexto": "teach: suugakuo oshieru → Plain past (–ta)",
+    "contexto": "teach: suugaku o oshieru → Plain past (–ta)",
     "respuesta": "すうがくをおしえた",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: suugakuo oshieta.",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "suugaku",
+        "suugaku o",
         "すうがく",
         "すうがくを"
       ],
       [
+        "oshieta",
         "おしえた",
         "教えた"
       ]
@@ -1209,15 +1422,18 @@
   {
     "id": "oshieru-ta-71",
     "verbo": "おしえる",
-    "contexto": "teach: eigoo oshieru → Plain past (–ta)",
+    "contexto": "teach: eigo o oshieru → Plain past (–ta)",
     "respuesta": "えいごをおしえた",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: eigoo oshieta.",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "eigo",
+        "eigo o",
         "えいご",
         "えいごを"
       ],
       [
+        "oshieta",
         "おしえた",
         "教えた"
       ]
@@ -1226,11 +1442,12 @@
   {
     "id": "okiru-masu-72",
     "verbo": "おきる",
-    "contexto": "wake up / get up (ima) → Polite present (–masu)",
-    "respuesta": "いまおきます",
-    "pista": "Polite present/future: stem + ます. Say: ima okimasu.",
+    "contexto": "wake up / get up (kyou) → Polite present (–masu)",
+    "respuesta": "きょうおきます",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "okimasu",
         "おきます",
         "起きます"
       ]
@@ -1239,11 +1456,12 @@
   {
     "id": "okiru-masu-73",
     "verbo": "おきる",
-    "contexto": "wake up / get up (kyou) → Polite present (–masu)",
-    "respuesta": "きょうおきます",
-    "pista": "Polite present/future: stem + ます. Say: kyou okimasu.",
+    "contexto": "wake up / get up (ima) → Polite present (–masu)",
+    "respuesta": "いまおきます",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "okimasu",
         "おきます",
         "起きます"
       ]
@@ -1252,11 +1470,12 @@
   {
     "id": "okiru-masen-74",
     "verbo": "おきる",
-    "contexto": "wake up / get up (ashita) → Polite negative (–masen)",
-    "respuesta": "あしたおきません",
-    "pista": "Polite negative: stem + ません. Say: ashita okimasen.",
+    "contexto": "wake up / get up (mainichi) → Polite negative (–masen)",
+    "respuesta": "まいにちおきません",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "okimasen",
         "おきません",
         "起きません"
       ]
@@ -1265,11 +1484,12 @@
   {
     "id": "okiru-masen-75",
     "verbo": "おきる",
-    "contexto": "wake up / get up (ima) → Polite negative (–masen)",
-    "respuesta": "いまおきません",
-    "pista": "Polite negative: stem + ません. Say: ima okimasen.",
+    "contexto": "wake up / get up (ashita) → Polite negative (–masen)",
+    "respuesta": "あしたおきません",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "okimasen",
         "おきません",
         "起きません"
       ]
@@ -1278,11 +1498,12 @@
   {
     "id": "okiru-mashita-76",
     "verbo": "おきる",
-    "contexto": "wake up / get up (ashita) → Polite past (–mashita)",
-    "respuesta": "あしたおきました",
-    "pista": "Polite past: stem + ました. Say: ashita okimashita.",
+    "contexto": "wake up / get up (kinou) → Polite past (–mashita)",
+    "respuesta": "きのうおきました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "okimashita",
         "おきました",
         "起きました"
       ]
@@ -1291,11 +1512,12 @@
   {
     "id": "okiru-mashita-77",
     "verbo": "おきる",
-    "contexto": "wake up / get up (ima) → Polite past (–mashita)",
-    "respuesta": "いまおきました",
-    "pista": "Polite past: stem + ました. Say: ima okimashita.",
+    "contexto": "wake up / get up (kyou) → Polite past (–mashita)",
+    "respuesta": "きょうおきました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "okimashita",
         "おきました",
         "起きました"
       ]
@@ -1304,11 +1526,12 @@
   {
     "id": "okiru-masen_deshita-78",
     "verbo": "おきる",
-    "contexto": "wake up / get up (kinou) → Polite past neg. (–masendeshita)",
-    "respuesta": "きのうおきませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: kinou okimasendeshita.",
+    "contexto": "wake up / get up (kyou) → Polite past neg. (–masendeshita)",
+    "respuesta": "きょうおきませんでした",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "okimasendeshita",
         "おきませんでした",
         "起きませんでした"
       ]
@@ -1317,11 +1540,12 @@
   {
     "id": "okiru-masen_deshita-79",
     "verbo": "おきる",
-    "contexto": "wake up / get up (ima) → Polite past neg. (–masendeshita)",
-    "respuesta": "いまおきませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: ima okimasendeshita.",
+    "contexto": "wake up / get up (kinou) → Polite past neg. (–masendeshita)",
+    "respuesta": "きのうおきませんでした",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "okimasendeshita",
         "おきませんでした",
         "起きませんでした"
       ]
@@ -1330,11 +1554,12 @@
   {
     "id": "okiru-te-80",
     "verbo": "おきる",
-    "contexto": "wake up / get up (kyou) → Te-form (–te)",
-    "respuesta": "きょうおきて",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: kyou okite.",
+    "contexto": "wake up / get up (ima) → Te-form (–te)",
+    "respuesta": "いまおきて",
+    "pista": "Te-form: connective / requests. Ichidan verbs drop る and add て.",
     "grupos": [
       [
+        "okite",
         "おきて",
         "起きて"
       ]
@@ -1343,11 +1568,12 @@
   {
     "id": "okiru-te-81",
     "verbo": "おきる",
-    "contexto": "wake up / get up (ima) → Te-form (–te)",
-    "respuesta": "いまおきて",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: ima okite.",
+    "contexto": "wake up / get up (kyou) → Te-form (–te)",
+    "respuesta": "きょうおきて",
+    "pista": "Te-form: connective / requests. Ichidan verbs drop る and add て.",
     "grupos": [
       [
+        "okite",
         "おきて",
         "起きて"
       ]
@@ -1356,11 +1582,12 @@
   {
     "id": "okiru-plain-82",
     "verbo": "おきる",
-    "contexto": "wake up / get up (kinou) → Plain / dictionary",
-    "respuesta": "きのうおきる",
-    "pista": "Plain (dictionary) form — casual present/future. Say: kinou okiru.",
+    "contexto": "wake up / get up (mainichi) → Plain / dictionary",
+    "respuesta": "まいにちおきる",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
+        "okiru",
         "おきる",
         "起きる"
       ]
@@ -1371,9 +1598,10 @@
     "verbo": "おきる",
     "contexto": "wake up / get up (kyou) → Plain / dictionary",
     "respuesta": "きょうおきる",
-    "pista": "Plain (dictionary) form — casual present/future. Say: kyou okiru.",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
+        "okiru",
         "おきる",
         "起きる"
       ]
@@ -1382,11 +1610,12 @@
   {
     "id": "okiru-nai-84",
     "verbo": "おきる",
-    "contexto": "wake up / get up (kinou) → Plain negative (–nai)",
-    "respuesta": "きのうおきない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: kinou okinai.",
+    "contexto": "wake up / get up (mainichi) → Plain negative (–nai)",
+    "respuesta": "まいにちおきない",
+    "pista": "Plain negative: drop る and add ない (食べる→食べない).",
     "grupos": [
       [
+        "okinai",
         "おきない",
         "起きない"
       ]
@@ -1395,11 +1624,12 @@
   {
     "id": "okiru-nai-85",
     "verbo": "おきる",
-    "contexto": "wake up / get up (ashita) → Plain negative (–nai)",
-    "respuesta": "あしたおきない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: ashita okinai.",
+    "contexto": "wake up / get up (kyou) → Plain negative (–nai)",
+    "respuesta": "きょうおきない",
+    "pista": "Plain negative: drop る and add ない (食べる→食べない).",
     "grupos": [
       [
+        "okinai",
         "おきない",
         "起きない"
       ]
@@ -1408,11 +1638,12 @@
   {
     "id": "okiru-ta-86",
     "verbo": "おきる",
-    "contexto": "wake up / get up (mainichi) → Plain past (–ta)",
-    "respuesta": "まいにちおきた",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: mainichi okita.",
+    "contexto": "wake up / get up (kinou) → Plain past (–ta)",
+    "respuesta": "きのうおきた",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "okita",
         "おきた",
         "起きた"
       ]
@@ -1421,11 +1652,12 @@
   {
     "id": "okiru-ta-87",
     "verbo": "おきる",
-    "contexto": "wake up / get up (ashita) → Plain past (–ta)",
-    "respuesta": "あしたおきた",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: ashita okita.",
+    "contexto": "wake up / get up (kyou) → Plain past (–ta)",
+    "respuesta": "きょうおきた",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "okita",
         "おきた",
         "起きた"
       ]
@@ -1434,15 +1666,18 @@
   {
     "id": "nomu-masu-88",
     "verbo": "のむ",
-    "contexto": "drink: koohiio nomu → Polite present (–masu)",
-    "respuesta": "コーヒーをのみます",
-    "pista": "Polite present/future: stem + ます. Say: koohiio nomimasu.",
+    "contexto": "drink: ocha o nomu → Polite present (–masu)",
+    "respuesta": "おちゃをのみます",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
-        "コーヒー",
-        "コーヒーを"
+        "ocha",
+        "ocha o",
+        "おちゃ",
+        "おちゃを"
       ],
       [
+        "nomimasu",
         "のみます",
         "飲みます"
       ]
@@ -1451,15 +1686,18 @@
   {
     "id": "nomu-masu-89",
     "verbo": "のむ",
-    "contexto": "drink: ochao nomu → Polite present (–masu)",
-    "respuesta": "おちゃをのみます",
-    "pista": "Polite present/future: stem + ます. Say: ochao nomimasu.",
+    "contexto": "drink: koohii o nomu → Polite present (–masu)",
+    "respuesta": "コーヒーをのみます",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
-        "おちゃ",
-        "おちゃを"
+        "koohii",
+        "koohii o",
+        "コーヒー",
+        "コーヒーを"
       ],
       [
+        "nomimasu",
         "のみます",
         "飲みます"
       ]
@@ -1468,15 +1706,18 @@
   {
     "id": "nomu-masu-90",
     "verbo": "のむ",
-    "contexto": "drink: mizuo nomu → Polite present (–masu)",
+    "contexto": "drink: mizu o nomu → Polite present (–masu)",
     "respuesta": "みずをのみます",
-    "pista": "Polite present/future: stem + ます. Say: mizuo nomimasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "mizu",
+        "mizu o",
         "みず",
         "みずを"
       ],
       [
+        "nomimasu",
         "のみます",
         "飲みます"
       ]
@@ -1485,15 +1726,18 @@
   {
     "id": "nomu-masen-91",
     "verbo": "のむ",
-    "contexto": "drink: ochao nomu → Polite negative (–masen)",
+    "contexto": "drink: ocha o nomu → Polite negative (–masen)",
     "respuesta": "おちゃをのみません",
-    "pista": "Polite negative: stem + ません. Say: ochao nomimasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "ocha",
+        "ocha o",
         "おちゃ",
         "おちゃを"
       ],
       [
+        "nomimasen",
         "のみません",
         "飲みません"
       ]
@@ -1502,15 +1746,18 @@
   {
     "id": "nomu-masen-92",
     "verbo": "のむ",
-    "contexto": "drink: koohiio nomu → Polite negative (–masen)",
+    "contexto": "drink: koohii o nomu → Polite negative (–masen)",
     "respuesta": "コーヒーをのみません",
-    "pista": "Polite negative: stem + ません. Say: koohiio nomimasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "koohii",
+        "koohii o",
         "コーヒー",
         "コーヒーを"
       ],
       [
+        "nomimasen",
         "のみません",
         "飲みません"
       ]
@@ -1519,15 +1766,18 @@
   {
     "id": "nomu-masen-93",
     "verbo": "のむ",
-    "contexto": "drink: mizuo nomu → Polite negative (–masen)",
+    "contexto": "drink: mizu o nomu → Polite negative (–masen)",
     "respuesta": "みずをのみません",
-    "pista": "Polite negative: stem + ません. Say: mizuo nomimasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "mizu",
+        "mizu o",
         "みず",
         "みずを"
       ],
       [
+        "nomimasen",
         "のみません",
         "飲みません"
       ]
@@ -1536,15 +1786,18 @@
   {
     "id": "nomu-mashita-94",
     "verbo": "のむ",
-    "contexto": "drink: ochao nomu → Polite past (–mashita)",
-    "respuesta": "おちゃをのみました",
-    "pista": "Polite past: stem + ました. Say: ochao nomimashita.",
+    "contexto": "drink: koohii o nomu → Polite past (–mashita)",
+    "respuesta": "コーヒーをのみました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
-        "おちゃ",
-        "おちゃを"
+        "koohii",
+        "koohii o",
+        "コーヒー",
+        "コーヒーを"
       ],
       [
+        "nomimashita",
         "のみました",
         "飲みました"
       ]
@@ -1553,15 +1806,18 @@
   {
     "id": "nomu-mashita-95",
     "verbo": "のむ",
-    "contexto": "drink: koohiio nomu → Polite past (–mashita)",
-    "respuesta": "コーヒーをのみました",
-    "pista": "Polite past: stem + ました. Say: koohiio nomimashita.",
+    "contexto": "drink: ocha o nomu → Polite past (–mashita)",
+    "respuesta": "おちゃをのみました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
-        "コーヒー",
-        "コーヒーを"
+        "ocha",
+        "ocha o",
+        "おちゃ",
+        "おちゃを"
       ],
       [
+        "nomimashita",
         "のみました",
         "飲みました"
       ]
@@ -1570,15 +1826,18 @@
   {
     "id": "nomu-mashita-96",
     "verbo": "のむ",
-    "contexto": "drink: mizuo nomu → Polite past (–mashita)",
+    "contexto": "drink: mizu o nomu → Polite past (–mashita)",
     "respuesta": "みずをのみました",
-    "pista": "Polite past: stem + ました. Say: mizuo nomimashita.",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "mizu",
+        "mizu o",
         "みず",
         "みずを"
       ],
       [
+        "nomimashita",
         "のみました",
         "飲みました"
       ]
@@ -1587,15 +1846,18 @@
   {
     "id": "nomu-masen_deshita-97",
     "verbo": "のむ",
-    "contexto": "drink: koohiio nomu → Polite past neg. (–masendeshita)",
-    "respuesta": "コーヒーをのみませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: koohiio nomimasendeshita.",
+    "contexto": "drink: mizu o nomu → Polite past neg. (–masendeshita)",
+    "respuesta": "みずをのみませんでした",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
-        "コーヒー",
-        "コーヒーを"
+        "mizu",
+        "mizu o",
+        "みず",
+        "みずを"
       ],
       [
+        "nomimasendeshita",
         "のみませんでした",
         "飲みませんでした"
       ]
@@ -1604,15 +1866,18 @@
   {
     "id": "nomu-masen_deshita-98",
     "verbo": "のむ",
-    "contexto": "drink: ochao nomu → Polite past neg. (–masendeshita)",
-    "respuesta": "おちゃをのみませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: ochao nomimasendeshita.",
+    "contexto": "drink: koohii o nomu → Polite past neg. (–masendeshita)",
+    "respuesta": "コーヒーをのみませんでした",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
-        "おちゃ",
-        "おちゃを"
+        "koohii",
+        "koohii o",
+        "コーヒー",
+        "コーヒーを"
       ],
       [
+        "nomimasendeshita",
         "のみませんでした",
         "飲みませんでした"
       ]
@@ -1621,15 +1886,18 @@
   {
     "id": "nomu-masen_deshita-99",
     "verbo": "のむ",
-    "contexto": "drink: mizuo nomu → Polite past neg. (–masendeshita)",
-    "respuesta": "みずをのみませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: mizuo nomimasendeshita.",
+    "contexto": "drink: ocha o nomu → Polite past neg. (–masendeshita)",
+    "respuesta": "おちゃをのみませんでした",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
-        "みず",
-        "みずを"
+        "ocha",
+        "ocha o",
+        "おちゃ",
+        "おちゃを"
       ],
       [
+        "nomimasendeshita",
         "のみませんでした",
         "飲みませんでした"
       ]
@@ -1638,15 +1906,18 @@
   {
     "id": "nomu-te-100",
     "verbo": "のむ",
-    "contexto": "drink: mizuo nomu → Te-form (–te)",
-    "respuesta": "みずをのんで",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: mizuo nonde.",
+    "contexto": "drink: koohii o nomu → Te-form (–te)",
+    "respuesta": "コーヒーをのんで",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
-        "みず",
-        "みずを"
+        "koohii",
+        "koohii o",
+        "コーヒー",
+        "コーヒーを"
       ],
       [
+        "nonde",
         "のんで",
         "飲んで"
       ]
@@ -1655,15 +1926,18 @@
   {
     "id": "nomu-te-101",
     "verbo": "のむ",
-    "contexto": "drink: koohiio nomu → Te-form (–te)",
-    "respuesta": "コーヒーをのんで",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: koohiio nonde.",
+    "contexto": "drink: ocha o nomu → Te-form (–te)",
+    "respuesta": "おちゃをのんで",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
-        "コーヒー",
-        "コーヒーを"
+        "ocha",
+        "ocha o",
+        "おちゃ",
+        "おちゃを"
       ],
       [
+        "nonde",
         "のんで",
         "飲んで"
       ]
@@ -1672,15 +1946,18 @@
   {
     "id": "nomu-te-102",
     "verbo": "のむ",
-    "contexto": "drink: ochao nomu → Te-form (–te)",
-    "respuesta": "おちゃをのんで",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: ochao nonde.",
+    "contexto": "drink: mizu o nomu → Te-form (–te)",
+    "respuesta": "みずをのんで",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
-        "おちゃ",
-        "おちゃを"
+        "mizu",
+        "mizu o",
+        "みず",
+        "みずを"
       ],
       [
+        "nonde",
         "のんで",
         "飲んで"
       ]
@@ -1689,15 +1966,18 @@
   {
     "id": "nomu-plain-103",
     "verbo": "のむ",
-    "contexto": "drink: koohiio nomu → Plain / dictionary",
+    "contexto": "drink: koohii o nomu → Plain / dictionary",
     "respuesta": "コーヒーをのむ",
-    "pista": "Plain (dictionary) form — casual present/future. Say: koohiio nomu.",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
+        "koohii",
+        "koohii o",
         "コーヒー",
         "コーヒーを"
       ],
       [
+        "nomu",
         "のむ",
         "飲む"
       ]
@@ -1706,15 +1986,18 @@
   {
     "id": "nomu-plain-104",
     "verbo": "のむ",
-    "contexto": "drink: ochao nomu → Plain / dictionary",
+    "contexto": "drink: ocha o nomu → Plain / dictionary",
     "respuesta": "おちゃをのむ",
-    "pista": "Plain (dictionary) form — casual present/future. Say: ochao nomu.",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
+        "ocha",
+        "ocha o",
         "おちゃ",
         "おちゃを"
       ],
       [
+        "nomu",
         "のむ",
         "飲む"
       ]
@@ -1723,15 +2006,18 @@
   {
     "id": "nomu-plain-105",
     "verbo": "のむ",
-    "contexto": "drink: mizuo nomu → Plain / dictionary",
+    "contexto": "drink: mizu o nomu → Plain / dictionary",
     "respuesta": "みずをのむ",
-    "pista": "Plain (dictionary) form — casual present/future. Say: mizuo nomu.",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
+        "mizu",
+        "mizu o",
         "みず",
         "みずを"
       ],
       [
+        "nomu",
         "のむ",
         "飲む"
       ]
@@ -1740,15 +2026,18 @@
   {
     "id": "nomu-nai-106",
     "verbo": "のむ",
-    "contexto": "drink: koohiio nomu → Plain negative (–nai)",
-    "respuesta": "コーヒーをのまない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: koohiio nomanai.",
+    "contexto": "drink: ocha o nomu → Plain negative (–nai)",
+    "respuesta": "おちゃをのまない",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
-        "コーヒー",
-        "コーヒーを"
+        "ocha",
+        "ocha o",
+        "おちゃ",
+        "おちゃを"
       ],
       [
+        "nomanai",
         "のまない",
         "飲まない"
       ]
@@ -1757,15 +2046,18 @@
   {
     "id": "nomu-nai-107",
     "verbo": "のむ",
-    "contexto": "drink: ochao nomu → Plain negative (–nai)",
-    "respuesta": "おちゃをのまない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: ochao nomanai.",
+    "contexto": "drink: koohii o nomu → Plain negative (–nai)",
+    "respuesta": "コーヒーをのまない",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
-        "おちゃ",
-        "おちゃを"
+        "koohii",
+        "koohii o",
+        "コーヒー",
+        "コーヒーを"
       ],
       [
+        "nomanai",
         "のまない",
         "飲まない"
       ]
@@ -1774,15 +2066,18 @@
   {
     "id": "nomu-nai-108",
     "verbo": "のむ",
-    "contexto": "drink: mizuo nomu → Plain negative (–nai)",
+    "contexto": "drink: mizu o nomu → Plain negative (–nai)",
     "respuesta": "みずをのまない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: mizuo nomanai.",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
+        "mizu",
+        "mizu o",
         "みず",
         "みずを"
       ],
       [
+        "nomanai",
         "のまない",
         "飲まない"
       ]
@@ -1791,15 +2086,18 @@
   {
     "id": "nomu-ta-109",
     "verbo": "のむ",
-    "contexto": "drink: ochao nomu → Plain past (–ta)",
+    "contexto": "drink: ocha o nomu → Plain past (–ta)",
     "respuesta": "おちゃをのんだ",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: ochao nonda.",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "ocha",
+        "ocha o",
         "おちゃ",
         "おちゃを"
       ],
       [
+        "nonda",
         "のんだ",
         "飲んだ"
       ]
@@ -1808,15 +2106,18 @@
   {
     "id": "nomu-ta-110",
     "verbo": "のむ",
-    "contexto": "drink: koohiio nomu → Plain past (–ta)",
-    "respuesta": "コーヒーをのんだ",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: koohiio nonda.",
+    "contexto": "drink: mizu o nomu → Plain past (–ta)",
+    "respuesta": "みずをのんだ",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
-        "コーヒー",
-        "コーヒーを"
+        "mizu",
+        "mizu o",
+        "みず",
+        "みずを"
       ],
       [
+        "nonda",
         "のんだ",
         "飲んだ"
       ]
@@ -1825,15 +2126,18 @@
   {
     "id": "nomu-ta-111",
     "verbo": "のむ",
-    "contexto": "drink: mizuo nomu → Plain past (–ta)",
-    "respuesta": "みずをのんだ",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: mizuo nonda.",
+    "contexto": "drink: koohii o nomu → Plain past (–ta)",
+    "respuesta": "コーヒーをのんだ",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
-        "みず",
-        "みずを"
+        "koohii",
+        "koohii o",
+        "コーヒー",
+        "コーヒーを"
       ],
       [
+        "nonda",
         "のんだ",
         "飲んだ"
       ]
@@ -1842,15 +2146,18 @@
   {
     "id": "kaku-masu-112",
     "verbo": "かく",
-    "contexto": "write: meeruo kaku → Polite present (–masu)",
+    "contexto": "write: meeru o kaku → Polite present (–masu)",
     "respuesta": "メールをかきます",
-    "pista": "Polite present/future: stem + ます. Say: meeruo kakimasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "meeru",
+        "meeru o",
         "メール",
         "メールを"
       ],
       [
+        "kakimasu",
         "かきます",
         "書きます"
       ]
@@ -1859,15 +2166,18 @@
   {
     "id": "kaku-masu-113",
     "verbo": "かく",
-    "contexto": "write: namaeo kaku → Polite present (–masu)",
-    "respuesta": "なまえをかきます",
-    "pista": "Polite present/future: stem + ます. Say: namaeo kakimasu.",
+    "contexto": "write: tegami o kaku → Polite present (–masu)",
+    "respuesta": "てがみをかきます",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
-        "なまえ",
-        "なまえを"
+        "tegami",
+        "tegami o",
+        "てがみ",
+        "てがみを"
       ],
       [
+        "kakimasu",
         "かきます",
         "書きます"
       ]
@@ -1876,15 +2186,18 @@
   {
     "id": "kaku-masu-114",
     "verbo": "かく",
-    "contexto": "write: tegamio kaku → Polite present (–masu)",
-    "respuesta": "てがみをかきます",
-    "pista": "Polite present/future: stem + ます. Say: tegamio kakimasu.",
+    "contexto": "write: namae o kaku → Polite present (–masu)",
+    "respuesta": "なまえをかきます",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
-        "てがみ",
-        "てがみを"
+        "namae",
+        "namae o",
+        "なまえ",
+        "なまえを"
       ],
       [
+        "kakimasu",
         "かきます",
         "書きます"
       ]
@@ -1893,15 +2206,18 @@
   {
     "id": "kaku-masen-115",
     "verbo": "かく",
-    "contexto": "write: meeruo kaku → Polite negative (–masen)",
-    "respuesta": "メールをかきません",
-    "pista": "Polite negative: stem + ません. Say: meeruo kakimasen.",
+    "contexto": "write: namae o kaku → Polite negative (–masen)",
+    "respuesta": "なまえをかきません",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
-        "メール",
-        "メールを"
+        "namae",
+        "namae o",
+        "なまえ",
+        "なまえを"
       ],
       [
+        "kakimasen",
         "かきません",
         "書きません"
       ]
@@ -1910,15 +2226,18 @@
   {
     "id": "kaku-masen-116",
     "verbo": "かく",
-    "contexto": "write: tegamio kaku → Polite negative (–masen)",
-    "respuesta": "てがみをかきません",
-    "pista": "Polite negative: stem + ません. Say: tegamio kakimasen.",
+    "contexto": "write: meeru o kaku → Polite negative (–masen)",
+    "respuesta": "メールをかきません",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
-        "てがみ",
-        "てがみを"
+        "meeru",
+        "meeru o",
+        "メール",
+        "メールを"
       ],
       [
+        "kakimasen",
         "かきません",
         "書きません"
       ]
@@ -1927,15 +2246,18 @@
   {
     "id": "kaku-masen-117",
     "verbo": "かく",
-    "contexto": "write: namaeo kaku → Polite negative (–masen)",
-    "respuesta": "なまえをかきません",
-    "pista": "Polite negative: stem + ません. Say: namaeo kakimasen.",
+    "contexto": "write: tegami o kaku → Polite negative (–masen)",
+    "respuesta": "てがみをかきません",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
-        "なまえ",
-        "なまえを"
+        "tegami",
+        "tegami o",
+        "てがみ",
+        "てがみを"
       ],
       [
+        "kakimasen",
         "かきません",
         "書きません"
       ]
@@ -1944,15 +2266,18 @@
   {
     "id": "kaku-mashita-118",
     "verbo": "かく",
-    "contexto": "write: namaeo kaku → Polite past (–mashita)",
-    "respuesta": "なまえをかきました",
-    "pista": "Polite past: stem + ました. Say: namaeo kakimashita.",
+    "contexto": "write: tegami o kaku → Polite past (–mashita)",
+    "respuesta": "てがみをかきました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
-        "なまえ",
-        "なまえを"
+        "tegami",
+        "tegami o",
+        "てがみ",
+        "てがみを"
       ],
       [
+        "kakimashita",
         "かきました",
         "書きました"
       ]
@@ -1961,15 +2286,18 @@
   {
     "id": "kaku-mashita-119",
     "verbo": "かく",
-    "contexto": "write: meeruo kaku → Polite past (–mashita)",
-    "respuesta": "メールをかきました",
-    "pista": "Polite past: stem + ました. Say: meeruo kakimashita.",
+    "contexto": "write: namae o kaku → Polite past (–mashita)",
+    "respuesta": "なまえをかきました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
-        "メール",
-        "メールを"
+        "namae",
+        "namae o",
+        "なまえ",
+        "なまえを"
       ],
       [
+        "kakimashita",
         "かきました",
         "書きました"
       ]
@@ -1978,15 +2306,18 @@
   {
     "id": "kaku-mashita-120",
     "verbo": "かく",
-    "contexto": "write: tegamio kaku → Polite past (–mashita)",
-    "respuesta": "てがみをかきました",
-    "pista": "Polite past: stem + ました. Say: tegamio kakimashita.",
+    "contexto": "write: meeru o kaku → Polite past (–mashita)",
+    "respuesta": "メールをかきました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
-        "てがみ",
-        "てがみを"
+        "meeru",
+        "meeru o",
+        "メール",
+        "メールを"
       ],
       [
+        "kakimashita",
         "かきました",
         "書きました"
       ]
@@ -1995,15 +2326,18 @@
   {
     "id": "kaku-masen_deshita-121",
     "verbo": "かく",
-    "contexto": "write: tegamio kaku → Polite past neg. (–masendeshita)",
-    "respuesta": "てがみをかきませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: tegamio kakimasendeshita.",
+    "contexto": "write: meeru o kaku → Polite past neg. (–masendeshita)",
+    "respuesta": "メールをかきませんでした",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
-        "てがみ",
-        "てがみを"
+        "meeru",
+        "meeru o",
+        "メール",
+        "メールを"
       ],
       [
+        "kakimasendeshita",
         "かきませんでした",
         "書きませんでした"
       ]
@@ -2012,15 +2346,18 @@
   {
     "id": "kaku-masen_deshita-122",
     "verbo": "かく",
-    "contexto": "write: namaeo kaku → Polite past neg. (–masendeshita)",
-    "respuesta": "なまえをかきませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: namaeo kakimasendeshita.",
+    "contexto": "write: tegami o kaku → Polite past neg. (–masendeshita)",
+    "respuesta": "てがみをかきませんでした",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
-        "なまえ",
-        "なまえを"
+        "tegami",
+        "tegami o",
+        "てがみ",
+        "てがみを"
       ],
       [
+        "kakimasendeshita",
         "かきませんでした",
         "書きませんでした"
       ]
@@ -2029,15 +2366,18 @@
   {
     "id": "kaku-masen_deshita-123",
     "verbo": "かく",
-    "contexto": "write: meeruo kaku → Polite past neg. (–masendeshita)",
-    "respuesta": "メールをかきませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: meeruo kakimasendeshita.",
+    "contexto": "write: namae o kaku → Polite past neg. (–masendeshita)",
+    "respuesta": "なまえをかきませんでした",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
-        "メール",
-        "メールを"
+        "namae",
+        "namae o",
+        "なまえ",
+        "なまえを"
       ],
       [
+        "kakimasendeshita",
         "かきませんでした",
         "書きませんでした"
       ]
@@ -2046,15 +2386,18 @@
   {
     "id": "kaku-te-124",
     "verbo": "かく",
-    "contexto": "write: meeruo kaku → Te-form (–te)",
-    "respuesta": "メールをかいて",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: meeruo kaite.",
+    "contexto": "write: tegami o kaku → Te-form (–te)",
+    "respuesta": "てがみをかいて",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
-        "メール",
-        "メールを"
+        "tegami",
+        "tegami o",
+        "てがみ",
+        "てがみを"
       ],
       [
+        "kaite",
         "かいて",
         "書いて"
       ]
@@ -2063,15 +2406,18 @@
   {
     "id": "kaku-te-125",
     "verbo": "かく",
-    "contexto": "write: tegamio kaku → Te-form (–te)",
-    "respuesta": "てがみをかいて",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: tegamio kaite.",
+    "contexto": "write: meeru o kaku → Te-form (–te)",
+    "respuesta": "メールをかいて",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
-        "てがみ",
-        "てがみを"
+        "meeru",
+        "meeru o",
+        "メール",
+        "メールを"
       ],
       [
+        "kaite",
         "かいて",
         "書いて"
       ]
@@ -2080,15 +2426,18 @@
   {
     "id": "kaku-te-126",
     "verbo": "かく",
-    "contexto": "write: namaeo kaku → Te-form (–te)",
+    "contexto": "write: namae o kaku → Te-form (–te)",
     "respuesta": "なまえをかいて",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: namaeo kaite.",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
+        "namae",
+        "namae o",
         "なまえ",
         "なまえを"
       ],
       [
+        "kaite",
         "かいて",
         "書いて"
       ]
@@ -2097,15 +2446,18 @@
   {
     "id": "kaku-plain-127",
     "verbo": "かく",
-    "contexto": "write: tegamio kaku → Plain / dictionary",
-    "respuesta": "てがみをかく",
-    "pista": "Plain (dictionary) form — casual present/future. Say: tegamio kaku.",
+    "contexto": "write: meeru o kaku → Plain / dictionary",
+    "respuesta": "メールをかく",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "てがみ",
-        "てがみを"
+        "meeru",
+        "meeru o",
+        "メール",
+        "メールを"
       ],
       [
+        "kaku",
         "かく",
         "書く"
       ]
@@ -2114,15 +2466,18 @@
   {
     "id": "kaku-plain-128",
     "verbo": "かく",
-    "contexto": "write: meeruo kaku → Plain / dictionary",
-    "respuesta": "メールをかく",
-    "pista": "Plain (dictionary) form — casual present/future. Say: meeruo kaku.",
+    "contexto": "write: namae o kaku → Plain / dictionary",
+    "respuesta": "なまえをかく",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "メール",
-        "メールを"
+        "namae",
+        "namae o",
+        "なまえ",
+        "なまえを"
       ],
       [
+        "kaku",
         "かく",
         "書く"
       ]
@@ -2131,15 +2486,18 @@
   {
     "id": "kaku-plain-129",
     "verbo": "かく",
-    "contexto": "write: namaeo kaku → Plain / dictionary",
-    "respuesta": "なまえをかく",
-    "pista": "Plain (dictionary) form — casual present/future. Say: namaeo kaku.",
+    "contexto": "write: tegami o kaku → Plain / dictionary",
+    "respuesta": "てがみをかく",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "なまえ",
-        "なまえを"
+        "tegami",
+        "tegami o",
+        "てがみ",
+        "てがみを"
       ],
       [
+        "kaku",
         "かく",
         "書く"
       ]
@@ -2148,15 +2506,18 @@
   {
     "id": "kaku-nai-130",
     "verbo": "かく",
-    "contexto": "write: meeruo kaku → Plain negative (–nai)",
+    "contexto": "write: meeru o kaku → Plain negative (–nai)",
     "respuesta": "メールをかかない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: meeruo kakanai.",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
+        "meeru",
+        "meeru o",
         "メール",
         "メールを"
       ],
       [
+        "kakanai",
         "かかない",
         "書かない"
       ]
@@ -2165,15 +2526,18 @@
   {
     "id": "kaku-nai-131",
     "verbo": "かく",
-    "contexto": "write: namaeo kaku → Plain negative (–nai)",
-    "respuesta": "なまえをかかない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: namaeo kakanai.",
+    "contexto": "write: tegami o kaku → Plain negative (–nai)",
+    "respuesta": "てがみをかかない",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
-        "なまえ",
-        "なまえを"
+        "tegami",
+        "tegami o",
+        "てがみ",
+        "てがみを"
       ],
       [
+        "kakanai",
         "かかない",
         "書かない"
       ]
@@ -2182,15 +2546,18 @@
   {
     "id": "kaku-nai-132",
     "verbo": "かく",
-    "contexto": "write: tegamio kaku → Plain negative (–nai)",
-    "respuesta": "てがみをかかない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: tegamio kakanai.",
+    "contexto": "write: namae o kaku → Plain negative (–nai)",
+    "respuesta": "なまえをかかない",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
-        "てがみ",
-        "てがみを"
+        "namae",
+        "namae o",
+        "なまえ",
+        "なまえを"
       ],
       [
+        "kakanai",
         "かかない",
         "書かない"
       ]
@@ -2199,15 +2566,18 @@
   {
     "id": "kaku-ta-133",
     "verbo": "かく",
-    "contexto": "write: meeruo kaku → Plain past (–ta)",
-    "respuesta": "メールをかいた",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: meeruo kaita.",
+    "contexto": "write: tegami o kaku → Plain past (–ta)",
+    "respuesta": "てがみをかいた",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
-        "メール",
-        "メールを"
+        "tegami",
+        "tegami o",
+        "てがみ",
+        "てがみを"
       ],
       [
+        "kaita",
         "かいた",
         "書いた"
       ]
@@ -2216,15 +2586,18 @@
   {
     "id": "kaku-ta-134",
     "verbo": "かく",
-    "contexto": "write: tegamio kaku → Plain past (–ta)",
-    "respuesta": "てがみをかいた",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: tegamio kaita.",
+    "contexto": "write: namae o kaku → Plain past (–ta)",
+    "respuesta": "なまえをかいた",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
-        "てがみ",
-        "てがみを"
+        "namae",
+        "namae o",
+        "なまえ",
+        "なまえを"
       ],
       [
+        "kaita",
         "かいた",
         "書いた"
       ]
@@ -2233,15 +2606,18 @@
   {
     "id": "kaku-ta-135",
     "verbo": "かく",
-    "contexto": "write: namaeo kaku → Plain past (–ta)",
-    "respuesta": "なまえをかいた",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: namaeo kaita.",
+    "contexto": "write: meeru o kaku → Plain past (–ta)",
+    "respuesta": "メールをかいた",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
-        "なまえ",
-        "なまえを"
+        "meeru",
+        "meeru o",
+        "メール",
+        "メールを"
       ],
       [
+        "kaita",
         "かいた",
         "書いた"
       ]
@@ -2250,15 +2626,18 @@
   {
     "id": "hanasu-masu-136",
     "verbo": "はなす",
-    "contexto": "speak / talk: nihongoo hanasu → Polite present (–masu)",
-    "respuesta": "にほんごをはなします",
-    "pista": "Polite present/future: stem + ます. Say: nihongoo hanashimasu.",
+    "contexto": "speak / talk: eigo o hanasu → Polite present (–masu)",
+    "respuesta": "えいごをはなします",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
-        "にほんご",
-        "にほんごを"
+        "eigo",
+        "eigo o",
+        "えいご",
+        "えいごを"
       ],
       [
+        "hanashimasu",
         "はなします",
         "話します"
       ]
@@ -2267,15 +2646,18 @@
   {
     "id": "hanasu-masu-137",
     "verbo": "はなす",
-    "contexto": "speak / talk: eigoo hanasu → Polite present (–masu)",
-    "respuesta": "えいごをはなします",
-    "pista": "Polite present/future: stem + ます. Say: eigoo hanashimasu.",
+    "contexto": "speak / talk: nihongo o hanasu → Polite present (–masu)",
+    "respuesta": "にほんごをはなします",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
-        "えいご",
-        "えいごを"
+        "nihongo",
+        "nihongo o",
+        "にほんご",
+        "にほんごを"
       ],
       [
+        "hanashimasu",
         "はなします",
         "話します"
       ]
@@ -2284,15 +2666,18 @@
   {
     "id": "hanasu-masu-138",
     "verbo": "はなす",
-    "contexto": "speak / talk: nihongoo hanasu → Polite present (–masu)",
-    "respuesta": "にほんごをはなします",
-    "pista": "Polite present/future: stem + ます. Say: nihongoo hanashimasu.",
+    "contexto": "speak / talk: eigo o hanasu → Polite present (–masu)",
+    "respuesta": "えいごをはなします",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
-        "にほんご",
-        "にほんごを"
+        "eigo",
+        "eigo o",
+        "えいご",
+        "えいごを"
       ],
       [
+        "hanashimasu",
         "はなします",
         "話します"
       ]
@@ -2301,15 +2686,18 @@
   {
     "id": "hanasu-masen-139",
     "verbo": "はなす",
-    "contexto": "speak / talk: nihongoo hanasu → Polite negative (–masen)",
+    "contexto": "speak / talk: nihongo o hanasu → Polite negative (–masen)",
     "respuesta": "にほんごをはなしません",
-    "pista": "Polite negative: stem + ません. Say: nihongoo hanashimasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "nihongo",
+        "nihongo o",
         "にほんご",
         "にほんごを"
       ],
       [
+        "hanashimasen",
         "はなしません",
         "話しません"
       ]
@@ -2318,15 +2706,18 @@
   {
     "id": "hanasu-masen-140",
     "verbo": "はなす",
-    "contexto": "speak / talk: eigoo hanasu → Polite negative (–masen)",
+    "contexto": "speak / talk: eigo o hanasu → Polite negative (–masen)",
     "respuesta": "えいごをはなしません",
-    "pista": "Polite negative: stem + ません. Say: eigoo hanashimasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "eigo",
+        "eigo o",
         "えいご",
         "えいごを"
       ],
       [
+        "hanashimasen",
         "はなしません",
         "話しません"
       ]
@@ -2335,15 +2726,18 @@
   {
     "id": "hanasu-masen-141",
     "verbo": "はなす",
-    "contexto": "speak / talk: eigoo hanasu → Polite negative (–masen)",
+    "contexto": "speak / talk: eigo o hanasu → Polite negative (–masen)",
     "respuesta": "えいごをはなしません",
-    "pista": "Polite negative: stem + ません. Say: eigoo hanashimasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "eigo",
+        "eigo o",
         "えいご",
         "えいごを"
       ],
       [
+        "hanashimasen",
         "はなしません",
         "話しません"
       ]
@@ -2352,15 +2746,18 @@
   {
     "id": "hanasu-mashita-142",
     "verbo": "はなす",
-    "contexto": "speak / talk: nihongoo hanasu → Polite past (–mashita)",
-    "respuesta": "にほんごをはなしました",
-    "pista": "Polite past: stem + ました. Say: nihongoo hanashimashita.",
+    "contexto": "speak / talk: eigo o hanasu → Polite past (–mashita)",
+    "respuesta": "えいごをはなしました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
-        "にほんご",
-        "にほんごを"
+        "eigo",
+        "eigo o",
+        "えいご",
+        "えいごを"
       ],
       [
+        "hanashimashita",
         "はなしました",
         "話しました"
       ]
@@ -2369,15 +2766,18 @@
   {
     "id": "hanasu-mashita-143",
     "verbo": "はなす",
-    "contexto": "speak / talk: eigoo hanasu → Polite past (–mashita)",
-    "respuesta": "えいごをはなしました",
-    "pista": "Polite past: stem + ました. Say: eigoo hanashimashita.",
+    "contexto": "speak / talk: nihongo o hanasu → Polite past (–mashita)",
+    "respuesta": "にほんごをはなしました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
-        "えいご",
-        "えいごを"
+        "nihongo",
+        "nihongo o",
+        "にほんご",
+        "にほんごを"
       ],
       [
+        "hanashimashita",
         "はなしました",
         "話しました"
       ]
@@ -2386,15 +2786,18 @@
   {
     "id": "hanasu-mashita-144",
     "verbo": "はなす",
-    "contexto": "speak / talk: eigoo hanasu → Polite past (–mashita)",
+    "contexto": "speak / talk: eigo o hanasu → Polite past (–mashita)",
     "respuesta": "えいごをはなしました",
-    "pista": "Polite past: stem + ました. Say: eigoo hanashimashita.",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "eigo",
+        "eigo o",
         "えいご",
         "えいごを"
       ],
       [
+        "hanashimashita",
         "はなしました",
         "話しました"
       ]
@@ -2403,15 +2806,18 @@
   {
     "id": "hanasu-masen_deshita-145",
     "verbo": "はなす",
-    "contexto": "speak / talk: nihongoo hanasu → Polite past neg. (–masendeshita)",
+    "contexto": "speak / talk: nihongo o hanasu → Polite past neg. (–masendeshita)",
     "respuesta": "にほんごをはなしませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: nihongoo hanashimasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "nihongo",
+        "nihongo o",
         "にほんご",
         "にほんごを"
       ],
       [
+        "hanashimasendeshita",
         "はなしませんでした",
         "話しませんでした"
       ]
@@ -2420,15 +2826,18 @@
   {
     "id": "hanasu-masen_deshita-146",
     "verbo": "はなす",
-    "contexto": "speak / talk: eigoo hanasu → Polite past neg. (–masendeshita)",
+    "contexto": "speak / talk: eigo o hanasu → Polite past neg. (–masendeshita)",
     "respuesta": "えいごをはなしませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: eigoo hanashimasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "eigo",
+        "eigo o",
         "えいご",
         "えいごを"
       ],
       [
+        "hanashimasendeshita",
         "はなしませんでした",
         "話しませんでした"
       ]
@@ -2437,15 +2846,18 @@
   {
     "id": "hanasu-masen_deshita-147",
     "verbo": "はなす",
-    "contexto": "speak / talk: nihongoo hanasu → Polite past neg. (–masendeshita)",
+    "contexto": "speak / talk: nihongo o hanasu → Polite past neg. (–masendeshita)",
     "respuesta": "にほんごをはなしませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: nihongoo hanashimasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "nihongo",
+        "nihongo o",
         "にほんご",
         "にほんごを"
       ],
       [
+        "hanashimasendeshita",
         "はなしませんでした",
         "話しませんでした"
       ]
@@ -2454,15 +2866,18 @@
   {
     "id": "hanasu-te-148",
     "verbo": "はなす",
-    "contexto": "speak / talk: nihongoo hanasu → Te-form (–te)",
+    "contexto": "speak / talk: nihongo o hanasu → Te-form (–te)",
     "respuesta": "にほんごをはなして",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: nihongoo hanashite.",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
+        "nihongo",
+        "nihongo o",
         "にほんご",
         "にほんごを"
       ],
       [
+        "hanashite",
         "はなして",
         "話して"
       ]
@@ -2471,15 +2886,18 @@
   {
     "id": "hanasu-te-149",
     "verbo": "はなす",
-    "contexto": "speak / talk: eigoo hanasu → Te-form (–te)",
+    "contexto": "speak / talk: eigo o hanasu → Te-form (–te)",
     "respuesta": "えいごをはなして",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: eigoo hanashite.",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
+        "eigo",
+        "eigo o",
         "えいご",
         "えいごを"
       ],
       [
+        "hanashite",
         "はなして",
         "話して"
       ]
@@ -2488,15 +2906,18 @@
   {
     "id": "hanasu-te-150",
     "verbo": "はなす",
-    "contexto": "speak / talk: eigoo hanasu → Te-form (–te)",
+    "contexto": "speak / talk: eigo o hanasu → Te-form (–te)",
     "respuesta": "えいごをはなして",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: eigoo hanashite.",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
+        "eigo",
+        "eigo o",
         "えいご",
         "えいごを"
       ],
       [
+        "hanashite",
         "はなして",
         "話して"
       ]
@@ -2505,15 +2926,18 @@
   {
     "id": "hanasu-plain-151",
     "verbo": "はなす",
-    "contexto": "speak / talk: nihongoo hanasu → Plain / dictionary",
-    "respuesta": "にほんごをはなす",
-    "pista": "Plain (dictionary) form — casual present/future. Say: nihongoo hanasu.",
+    "contexto": "speak / talk: eigo o hanasu → Plain / dictionary",
+    "respuesta": "えいごをはなす",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "にほんご",
-        "にほんごを"
+        "eigo",
+        "eigo o",
+        "えいご",
+        "えいごを"
       ],
       [
+        "hanasu",
         "はなす",
         "話す"
       ]
@@ -2522,15 +2946,18 @@
   {
     "id": "hanasu-plain-152",
     "verbo": "はなす",
-    "contexto": "speak / talk: eigoo hanasu → Plain / dictionary",
-    "respuesta": "えいごをはなす",
-    "pista": "Plain (dictionary) form — casual present/future. Say: eigoo hanasu.",
+    "contexto": "speak / talk: nihongo o hanasu → Plain / dictionary",
+    "respuesta": "にほんごをはなす",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "えいご",
-        "えいごを"
+        "nihongo",
+        "nihongo o",
+        "にほんご",
+        "にほんごを"
       ],
       [
+        "hanasu",
         "はなす",
         "話す"
       ]
@@ -2539,15 +2966,18 @@
   {
     "id": "hanasu-plain-153",
     "verbo": "はなす",
-    "contexto": "speak / talk: eigoo hanasu → Plain / dictionary",
-    "respuesta": "えいごをはなす",
-    "pista": "Plain (dictionary) form — casual present/future. Say: eigoo hanasu.",
+    "contexto": "speak / talk: nihongo o hanasu → Plain / dictionary",
+    "respuesta": "にほんごをはなす",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "えいご",
-        "えいごを"
+        "nihongo",
+        "nihongo o",
+        "にほんご",
+        "にほんごを"
       ],
       [
+        "hanasu",
         "はなす",
         "話す"
       ]
@@ -2556,15 +2986,18 @@
   {
     "id": "hanasu-nai-154",
     "verbo": "はなす",
-    "contexto": "speak / talk: nihongoo hanasu → Plain negative (–nai)",
-    "respuesta": "にほんごをはなさない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: nihongoo hanasanai.",
+    "contexto": "speak / talk: eigo o hanasu → Plain negative (–nai)",
+    "respuesta": "えいごをはなさない",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
-        "にほんご",
-        "にほんごを"
+        "eigo",
+        "eigo o",
+        "えいご",
+        "えいごを"
       ],
       [
+        "hanasanai",
         "はなさない",
         "話さない"
       ]
@@ -2573,15 +3006,18 @@
   {
     "id": "hanasu-nai-155",
     "verbo": "はなす",
-    "contexto": "speak / talk: eigoo hanasu → Plain negative (–nai)",
-    "respuesta": "えいごをはなさない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: eigoo hanasanai.",
+    "contexto": "speak / talk: nihongo o hanasu → Plain negative (–nai)",
+    "respuesta": "にほんごをはなさない",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
-        "えいご",
-        "えいごを"
+        "nihongo",
+        "nihongo o",
+        "にほんご",
+        "にほんごを"
       ],
       [
+        "hanasanai",
         "はなさない",
         "話さない"
       ]
@@ -2590,15 +3026,18 @@
   {
     "id": "hanasu-nai-156",
     "verbo": "はなす",
-    "contexto": "speak / talk: nihongoo hanasu → Plain negative (–nai)",
-    "respuesta": "にほんごをはなさない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: nihongoo hanasanai.",
+    "contexto": "speak / talk: eigo o hanasu → Plain negative (–nai)",
+    "respuesta": "えいごをはなさない",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
-        "にほんご",
-        "にほんごを"
+        "eigo",
+        "eigo o",
+        "えいご",
+        "えいごを"
       ],
       [
+        "hanasanai",
         "はなさない",
         "話さない"
       ]
@@ -2607,15 +3046,18 @@
   {
     "id": "hanasu-ta-157",
     "verbo": "はなす",
-    "contexto": "speak / talk: eigoo hanasu → Plain past (–ta)",
-    "respuesta": "えいごをはなした",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: eigoo hanashita.",
+    "contexto": "speak / talk: nihongo o hanasu → Plain past (–ta)",
+    "respuesta": "にほんごをはなした",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
-        "えいご",
-        "えいごを"
+        "nihongo",
+        "nihongo o",
+        "にほんご",
+        "にほんごを"
       ],
       [
+        "hanashita",
         "はなした",
         "話した"
       ]
@@ -2624,15 +3066,18 @@
   {
     "id": "hanasu-ta-158",
     "verbo": "はなす",
-    "contexto": "speak / talk: nihongoo hanasu → Plain past (–ta)",
-    "respuesta": "にほんごをはなした",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: nihongoo hanashita.",
+    "contexto": "speak / talk: eigo o hanasu → Plain past (–ta)",
+    "respuesta": "えいごをはなした",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
-        "にほんご",
-        "にほんごを"
+        "eigo",
+        "eigo o",
+        "えいご",
+        "えいごを"
       ],
       [
+        "hanashita",
         "はなした",
         "話した"
       ]
@@ -2641,15 +3086,18 @@
   {
     "id": "hanasu-ta-159",
     "verbo": "はなす",
-    "contexto": "speak / talk: eigoo hanasu → Plain past (–ta)",
+    "contexto": "speak / talk: eigo o hanasu → Plain past (–ta)",
     "respuesta": "えいごをはなした",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: eigoo hanashita.",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "eigo",
+        "eigo o",
         "えいご",
         "えいごを"
       ],
       [
+        "hanashita",
         "はなした",
         "話した"
       ]
@@ -2658,15 +3106,18 @@
   {
     "id": "kau-masu-160",
     "verbo": "かう",
-    "contexto": "buy: pano kau → Polite present (–masu)",
+    "contexto": "buy: pan o kau → Polite present (–masu)",
     "respuesta": "パンをかいます",
-    "pista": "Polite present/future: stem + ます. Say: pano kaimasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "pan",
+        "pan o",
         "パン",
         "パンを"
       ],
       [
+        "kaimasu",
         "かいます",
         "買います"
       ]
@@ -2675,15 +3126,18 @@
   {
     "id": "kau-masu-161",
     "verbo": "かう",
-    "contexto": "buy: purezentoo kau → Polite present (–masu)",
-    "respuesta": "プレゼントをかいます",
-    "pista": "Polite present/future: stem + ます. Say: purezentoo kaimasu.",
+    "contexto": "buy: hon o kau → Polite present (–masu)",
+    "respuesta": "ほんをかいます",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
-        "プレゼント",
-        "プレゼントを"
+        "hon",
+        "hon o",
+        "ほん",
+        "ほんを"
       ],
       [
+        "kaimasu",
         "かいます",
         "買います"
       ]
@@ -2692,15 +3146,18 @@
   {
     "id": "kau-masu-162",
     "verbo": "かう",
-    "contexto": "buy: hono kau → Polite present (–masu)",
-    "respuesta": "ほんをかいます",
-    "pista": "Polite present/future: stem + ます. Say: hono kaimasu.",
+    "contexto": "buy: purezento o kau → Polite present (–masu)",
+    "respuesta": "プレゼントをかいます",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
-        "ほん",
-        "ほんを"
+        "purezento",
+        "purezento o",
+        "プレゼント",
+        "プレゼントを"
       ],
       [
+        "kaimasu",
         "かいます",
         "買います"
       ]
@@ -2709,15 +3166,18 @@
   {
     "id": "kau-masen-163",
     "verbo": "かう",
-    "contexto": "buy: purezentoo kau → Polite negative (–masen)",
-    "respuesta": "プレゼントをかいません",
-    "pista": "Polite negative: stem + ません. Say: purezentoo kaimasen.",
+    "contexto": "buy: hon o kau → Polite negative (–masen)",
+    "respuesta": "ほんをかいません",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
-        "プレゼント",
-        "プレゼントを"
+        "hon",
+        "hon o",
+        "ほん",
+        "ほんを"
       ],
       [
+        "kaimasen",
         "かいません",
         "買いません"
       ]
@@ -2726,15 +3186,18 @@
   {
     "id": "kau-masen-164",
     "verbo": "かう",
-    "contexto": "buy: hono kau → Polite negative (–masen)",
-    "respuesta": "ほんをかいません",
-    "pista": "Polite negative: stem + ません. Say: hono kaimasen.",
+    "contexto": "buy: pan o kau → Polite negative (–masen)",
+    "respuesta": "パンをかいません",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
-        "ほん",
-        "ほんを"
+        "pan",
+        "pan o",
+        "パン",
+        "パンを"
       ],
       [
+        "kaimasen",
         "かいません",
         "買いません"
       ]
@@ -2743,15 +3206,18 @@
   {
     "id": "kau-masen-165",
     "verbo": "かう",
-    "contexto": "buy: pano kau → Polite negative (–masen)",
-    "respuesta": "パンをかいません",
-    "pista": "Polite negative: stem + ません. Say: pano kaimasen.",
+    "contexto": "buy: purezento o kau → Polite negative (–masen)",
+    "respuesta": "プレゼントをかいません",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
-        "パン",
-        "パンを"
+        "purezento",
+        "purezento o",
+        "プレゼント",
+        "プレゼントを"
       ],
       [
+        "kaimasen",
         "かいません",
         "買いません"
       ]
@@ -2760,15 +3226,18 @@
   {
     "id": "kau-mashita-166",
     "verbo": "かう",
-    "contexto": "buy: pano kau → Polite past (–mashita)",
-    "respuesta": "パンをかいました",
-    "pista": "Polite past: stem + ました. Say: pano kaimashita.",
+    "contexto": "buy: hon o kau → Polite past (–mashita)",
+    "respuesta": "ほんをかいました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
-        "パン",
-        "パンを"
+        "hon",
+        "hon o",
+        "ほん",
+        "ほんを"
       ],
       [
+        "kaimashita",
         "かいました",
         "買いました"
       ]
@@ -2777,15 +3246,18 @@
   {
     "id": "kau-mashita-167",
     "verbo": "かう",
-    "contexto": "buy: purezentoo kau → Polite past (–mashita)",
+    "contexto": "buy: purezento o kau → Polite past (–mashita)",
     "respuesta": "プレゼントをかいました",
-    "pista": "Polite past: stem + ました. Say: purezentoo kaimashita.",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "purezento",
+        "purezento o",
         "プレゼント",
         "プレゼントを"
       ],
       [
+        "kaimashita",
         "かいました",
         "買いました"
       ]
@@ -2794,15 +3266,18 @@
   {
     "id": "kau-mashita-168",
     "verbo": "かう",
-    "contexto": "buy: hono kau → Polite past (–mashita)",
-    "respuesta": "ほんをかいました",
-    "pista": "Polite past: stem + ました. Say: hono kaimashita.",
+    "contexto": "buy: pan o kau → Polite past (–mashita)",
+    "respuesta": "パンをかいました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
-        "ほん",
-        "ほんを"
+        "pan",
+        "pan o",
+        "パン",
+        "パンを"
       ],
       [
+        "kaimashita",
         "かいました",
         "買いました"
       ]
@@ -2811,15 +3286,18 @@
   {
     "id": "kau-masen_deshita-169",
     "verbo": "かう",
-    "contexto": "buy: hono kau → Polite past neg. (–masendeshita)",
-    "respuesta": "ほんをかいませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: hono kaimasendeshita.",
+    "contexto": "buy: pan o kau → Polite past neg. (–masendeshita)",
+    "respuesta": "パンをかいませんでした",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
-        "ほん",
-        "ほんを"
+        "pan",
+        "pan o",
+        "パン",
+        "パンを"
       ],
       [
+        "kaimasendeshita",
         "かいませんでした",
         "買いませんでした"
       ]
@@ -2828,15 +3306,18 @@
   {
     "id": "kau-masen_deshita-170",
     "verbo": "かう",
-    "contexto": "buy: pano kau → Polite past neg. (–masendeshita)",
-    "respuesta": "パンをかいませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: pano kaimasendeshita.",
+    "contexto": "buy: purezento o kau → Polite past neg. (–masendeshita)",
+    "respuesta": "プレゼントをかいませんでした",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
-        "パン",
-        "パンを"
+        "purezento",
+        "purezento o",
+        "プレゼント",
+        "プレゼントを"
       ],
       [
+        "kaimasendeshita",
         "かいませんでした",
         "買いませんでした"
       ]
@@ -2845,15 +3326,18 @@
   {
     "id": "kau-masen_deshita-171",
     "verbo": "かう",
-    "contexto": "buy: purezentoo kau → Polite past neg. (–masendeshita)",
-    "respuesta": "プレゼントをかいませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: purezentoo kaimasendeshita.",
+    "contexto": "buy: hon o kau → Polite past neg. (–masendeshita)",
+    "respuesta": "ほんをかいませんでした",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
-        "プレゼント",
-        "プレゼントを"
+        "hon",
+        "hon o",
+        "ほん",
+        "ほんを"
       ],
       [
+        "kaimasendeshita",
         "かいませんでした",
         "買いませんでした"
       ]
@@ -2862,15 +3346,18 @@
   {
     "id": "kau-te-172",
     "verbo": "かう",
-    "contexto": "buy: hono kau → Te-form (–te)",
-    "respuesta": "ほんをかって",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: hono katte.",
+    "contexto": "buy: purezento o kau → Te-form (–te)",
+    "respuesta": "プレゼントをかって",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
-        "ほん",
-        "ほんを"
+        "purezento",
+        "purezento o",
+        "プレゼント",
+        "プレゼントを"
       ],
       [
+        "katte",
         "かって",
         "買って"
       ]
@@ -2879,15 +3366,18 @@
   {
     "id": "kau-te-173",
     "verbo": "かう",
-    "contexto": "buy: pano kau → Te-form (–te)",
+    "contexto": "buy: pan o kau → Te-form (–te)",
     "respuesta": "パンをかって",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: pano katte.",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
+        "pan",
+        "pan o",
         "パン",
         "パンを"
       ],
       [
+        "katte",
         "かって",
         "買って"
       ]
@@ -2896,15 +3386,18 @@
   {
     "id": "kau-te-174",
     "verbo": "かう",
-    "contexto": "buy: purezentoo kau → Te-form (–te)",
-    "respuesta": "プレゼントをかって",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: purezentoo katte.",
+    "contexto": "buy: hon o kau → Te-form (–te)",
+    "respuesta": "ほんをかって",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
-        "プレゼント",
-        "プレゼントを"
+        "hon",
+        "hon o",
+        "ほん",
+        "ほんを"
       ],
       [
+        "katte",
         "かって",
         "買って"
       ]
@@ -2913,15 +3406,18 @@
   {
     "id": "kau-plain-175",
     "verbo": "かう",
-    "contexto": "buy: hono kau → Plain / dictionary",
-    "respuesta": "ほんをかう",
-    "pista": "Plain (dictionary) form — casual present/future. Say: hono kau.",
+    "contexto": "buy: pan o kau → Plain / dictionary",
+    "respuesta": "パンをかう",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "ほん",
-        "ほんを"
+        "pan",
+        "pan o",
+        "パン",
+        "パンを"
       ],
       [
+        "kau",
         "かう",
         "買う"
       ]
@@ -2930,15 +3426,18 @@
   {
     "id": "kau-plain-176",
     "verbo": "かう",
-    "contexto": "buy: purezentoo kau → Plain / dictionary",
-    "respuesta": "プレゼントをかう",
-    "pista": "Plain (dictionary) form — casual present/future. Say: purezentoo kau.",
+    "contexto": "buy: hon o kau → Plain / dictionary",
+    "respuesta": "ほんをかう",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "プレゼント",
-        "プレゼントを"
+        "hon",
+        "hon o",
+        "ほん",
+        "ほんを"
       ],
       [
+        "kau",
         "かう",
         "買う"
       ]
@@ -2947,15 +3446,18 @@
   {
     "id": "kau-plain-177",
     "verbo": "かう",
-    "contexto": "buy: pano kau → Plain / dictionary",
-    "respuesta": "パンをかう",
-    "pista": "Plain (dictionary) form — casual present/future. Say: pano kau.",
+    "contexto": "buy: purezento o kau → Plain / dictionary",
+    "respuesta": "プレゼントをかう",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "パン",
-        "パンを"
+        "purezento",
+        "purezento o",
+        "プレゼント",
+        "プレゼントを"
       ],
       [
+        "kau",
         "かう",
         "買う"
       ]
@@ -2964,15 +3466,18 @@
   {
     "id": "kau-nai-178",
     "verbo": "かう",
-    "contexto": "buy: pano kau → Plain negative (–nai)",
+    "contexto": "buy: pan o kau → Plain negative (–nai)",
     "respuesta": "パンをかわない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: pano kawanai.",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
+        "pan",
+        "pan o",
         "パン",
         "パンを"
       ],
       [
+        "kawanai",
         "かわない",
         "買わない"
       ]
@@ -2981,15 +3486,18 @@
   {
     "id": "kau-nai-179",
     "verbo": "かう",
-    "contexto": "buy: purezentoo kau → Plain negative (–nai)",
+    "contexto": "buy: purezento o kau → Plain negative (–nai)",
     "respuesta": "プレゼントをかわない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: purezentoo kawanai.",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
+        "purezento",
+        "purezento o",
         "プレゼント",
         "プレゼントを"
       ],
       [
+        "kawanai",
         "かわない",
         "買わない"
       ]
@@ -2998,15 +3506,18 @@
   {
     "id": "kau-nai-180",
     "verbo": "かう",
-    "contexto": "buy: hono kau → Plain negative (–nai)",
+    "contexto": "buy: hon o kau → Plain negative (–nai)",
     "respuesta": "ほんをかわない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: hono kawanai.",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
+        "hon",
+        "hon o",
         "ほん",
         "ほんを"
       ],
       [
+        "kawanai",
         "かわない",
         "買わない"
       ]
@@ -3015,15 +3526,18 @@
   {
     "id": "kau-ta-181",
     "verbo": "かう",
-    "contexto": "buy: purezentoo kau → Plain past (–ta)",
+    "contexto": "buy: purezento o kau → Plain past (–ta)",
     "respuesta": "プレゼントをかった",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: purezentoo katta.",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "purezento",
+        "purezento o",
         "プレゼント",
         "プレゼントを"
       ],
       [
+        "katta",
         "かった",
         "買った"
       ]
@@ -3032,15 +3546,18 @@
   {
     "id": "kau-ta-182",
     "verbo": "かう",
-    "contexto": "buy: pano kau → Plain past (–ta)",
-    "respuesta": "パンをかった",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: pano katta.",
+    "contexto": "buy: hon o kau → Plain past (–ta)",
+    "respuesta": "ほんをかった",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
-        "パン",
-        "パンを"
+        "hon",
+        "hon o",
+        "ほん",
+        "ほんを"
       ],
       [
+        "katta",
         "かった",
         "買った"
       ]
@@ -3049,15 +3566,18 @@
   {
     "id": "kau-ta-183",
     "verbo": "かう",
-    "contexto": "buy: hono kau → Plain past (–ta)",
-    "respuesta": "ほんをかった",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: hono katta.",
+    "contexto": "buy: pan o kau → Plain past (–ta)",
+    "respuesta": "パンをかった",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
-        "ほん",
-        "ほんを"
+        "pan",
+        "pan o",
+        "パン",
+        "パンを"
       ],
       [
+        "katta",
         "かった",
         "買った"
       ]
@@ -3066,15 +3586,18 @@
   {
     "id": "yomu-masu-184",
     "verbo": "よむ",
-    "contexto": "read: hono yomu → Polite present (–masu)",
+    "contexto": "read: hon o yomu → Polite present (–masu)",
     "respuesta": "ほんをよみます",
-    "pista": "Polite present/future: stem + ます. Say: hono yomimasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "hon",
+        "hon o",
         "ほん",
         "ほんを"
       ],
       [
+        "yomimasu",
         "よみます",
         "読みます"
       ]
@@ -3083,15 +3606,18 @@
   {
     "id": "yomu-masu-185",
     "verbo": "よむ",
-    "contexto": "read: shinbuno yomu → Polite present (–masu)",
+    "contexto": "read: shinbun o yomu → Polite present (–masu)",
     "respuesta": "しんぶんをよみます",
-    "pista": "Polite present/future: stem + ます. Say: shinbuno yomimasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "shinbun",
+        "shinbun o",
         "しんぶん",
         "しんぶんを"
       ],
       [
+        "yomimasu",
         "よみます",
         "読みます"
       ]
@@ -3100,15 +3626,18 @@
   {
     "id": "yomu-masu-186",
     "verbo": "よむ",
-    "contexto": "read: meeruo yomu → Polite present (–masu)",
+    "contexto": "read: meeru o yomu → Polite present (–masu)",
     "respuesta": "メールをよみます",
-    "pista": "Polite present/future: stem + ます. Say: meeruo yomimasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "meeru",
+        "meeru o",
         "メール",
         "メールを"
       ],
       [
+        "yomimasu",
         "よみます",
         "読みます"
       ]
@@ -3117,15 +3646,18 @@
   {
     "id": "yomu-masen-187",
     "verbo": "よむ",
-    "contexto": "read: hono yomu → Polite negative (–masen)",
-    "respuesta": "ほんをよみません",
-    "pista": "Polite negative: stem + ません. Say: hono yomimasen.",
+    "contexto": "read: shinbun o yomu → Polite negative (–masen)",
+    "respuesta": "しんぶんをよみません",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
-        "ほん",
-        "ほんを"
+        "shinbun",
+        "shinbun o",
+        "しんぶん",
+        "しんぶんを"
       ],
       [
+        "yomimasen",
         "よみません",
         "読みません"
       ]
@@ -3134,15 +3666,18 @@
   {
     "id": "yomu-masen-188",
     "verbo": "よむ",
-    "contexto": "read: meeruo yomu → Polite negative (–masen)",
+    "contexto": "read: meeru o yomu → Polite negative (–masen)",
     "respuesta": "メールをよみません",
-    "pista": "Polite negative: stem + ません. Say: meeruo yomimasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "meeru",
+        "meeru o",
         "メール",
         "メールを"
       ],
       [
+        "yomimasen",
         "よみません",
         "読みません"
       ]
@@ -3151,15 +3686,18 @@
   {
     "id": "yomu-masen-189",
     "verbo": "よむ",
-    "contexto": "read: shinbuno yomu → Polite negative (–masen)",
-    "respuesta": "しんぶんをよみません",
-    "pista": "Polite negative: stem + ません. Say: shinbuno yomimasen.",
+    "contexto": "read: hon o yomu → Polite negative (–masen)",
+    "respuesta": "ほんをよみません",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
-        "しんぶん",
-        "しんぶんを"
+        "hon",
+        "hon o",
+        "ほん",
+        "ほんを"
       ],
       [
+        "yomimasen",
         "よみません",
         "読みません"
       ]
@@ -3168,15 +3706,18 @@
   {
     "id": "yomu-mashita-190",
     "verbo": "よむ",
-    "contexto": "read: meeruo yomu → Polite past (–mashita)",
-    "respuesta": "メールをよみました",
-    "pista": "Polite past: stem + ました. Say: meeruo yomimashita.",
+    "contexto": "read: shinbun o yomu → Polite past (–mashita)",
+    "respuesta": "しんぶんをよみました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
-        "メール",
-        "メールを"
+        "shinbun",
+        "shinbun o",
+        "しんぶん",
+        "しんぶんを"
       ],
       [
+        "yomimashita",
         "よみました",
         "読みました"
       ]
@@ -3185,15 +3726,18 @@
   {
     "id": "yomu-mashita-191",
     "verbo": "よむ",
-    "contexto": "read: shinbuno yomu → Polite past (–mashita)",
-    "respuesta": "しんぶんをよみました",
-    "pista": "Polite past: stem + ました. Say: shinbuno yomimashita.",
+    "contexto": "read: hon o yomu → Polite past (–mashita)",
+    "respuesta": "ほんをよみました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
-        "しんぶん",
-        "しんぶんを"
+        "hon",
+        "hon o",
+        "ほん",
+        "ほんを"
       ],
       [
+        "yomimashita",
         "よみました",
         "読みました"
       ]
@@ -3202,15 +3746,18 @@
   {
     "id": "yomu-mashita-192",
     "verbo": "よむ",
-    "contexto": "read: hono yomu → Polite past (–mashita)",
-    "respuesta": "ほんをよみました",
-    "pista": "Polite past: stem + ました. Say: hono yomimashita.",
+    "contexto": "read: meeru o yomu → Polite past (–mashita)",
+    "respuesta": "メールをよみました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
-        "ほん",
-        "ほんを"
+        "meeru",
+        "meeru o",
+        "メール",
+        "メールを"
       ],
       [
+        "yomimashita",
         "よみました",
         "読みました"
       ]
@@ -3219,15 +3766,18 @@
   {
     "id": "yomu-masen_deshita-193",
     "verbo": "よむ",
-    "contexto": "read: hono yomu → Polite past neg. (–masendeshita)",
+    "contexto": "read: hon o yomu → Polite past neg. (–masendeshita)",
     "respuesta": "ほんをよみませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: hono yomimasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "hon",
+        "hon o",
         "ほん",
         "ほんを"
       ],
       [
+        "yomimasendeshita",
         "よみませんでした",
         "読みませんでした"
       ]
@@ -3236,15 +3786,18 @@
   {
     "id": "yomu-masen_deshita-194",
     "verbo": "よむ",
-    "contexto": "read: shinbuno yomu → Polite past neg. (–masendeshita)",
+    "contexto": "read: shinbun o yomu → Polite past neg. (–masendeshita)",
     "respuesta": "しんぶんをよみませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: shinbuno yomimasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "shinbun",
+        "shinbun o",
         "しんぶん",
         "しんぶんを"
       ],
       [
+        "yomimasendeshita",
         "よみませんでした",
         "読みませんでした"
       ]
@@ -3253,15 +3806,18 @@
   {
     "id": "yomu-masen_deshita-195",
     "verbo": "よむ",
-    "contexto": "read: meeruo yomu → Polite past neg. (–masendeshita)",
+    "contexto": "read: meeru o yomu → Polite past neg. (–masendeshita)",
     "respuesta": "メールをよみませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: meeruo yomimasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "meeru",
+        "meeru o",
         "メール",
         "メールを"
       ],
       [
+        "yomimasendeshita",
         "よみませんでした",
         "読みませんでした"
       ]
@@ -3270,15 +3826,18 @@
   {
     "id": "yomu-te-196",
     "verbo": "よむ",
-    "contexto": "read: shinbuno yomu → Te-form (–te)",
-    "respuesta": "しんぶんをよんで",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: shinbuno yonde.",
+    "contexto": "read: hon o yomu → Te-form (–te)",
+    "respuesta": "ほんをよんで",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
-        "しんぶん",
-        "しんぶんを"
+        "hon",
+        "hon o",
+        "ほん",
+        "ほんを"
       ],
       [
+        "yonde",
         "よんで",
         "読んで"
       ]
@@ -3287,15 +3846,18 @@
   {
     "id": "yomu-te-197",
     "verbo": "よむ",
-    "contexto": "read: meeruo yomu → Te-form (–te)",
-    "respuesta": "メールをよんで",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: meeruo yonde.",
+    "contexto": "read: shinbun o yomu → Te-form (–te)",
+    "respuesta": "しんぶんをよんで",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
-        "メール",
-        "メールを"
+        "shinbun",
+        "shinbun o",
+        "しんぶん",
+        "しんぶんを"
       ],
       [
+        "yonde",
         "よんで",
         "読んで"
       ]
@@ -3304,15 +3866,18 @@
   {
     "id": "yomu-te-198",
     "verbo": "よむ",
-    "contexto": "read: hono yomu → Te-form (–te)",
-    "respuesta": "ほんをよんで",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: hono yonde.",
+    "contexto": "read: meeru o yomu → Te-form (–te)",
+    "respuesta": "メールをよんで",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
-        "ほん",
-        "ほんを"
+        "meeru",
+        "meeru o",
+        "メール",
+        "メールを"
       ],
       [
+        "yonde",
         "よんで",
         "読んで"
       ]
@@ -3321,15 +3886,18 @@
   {
     "id": "yomu-plain-199",
     "verbo": "よむ",
-    "contexto": "read: shinbuno yomu → Plain / dictionary",
-    "respuesta": "しんぶんをよむ",
-    "pista": "Plain (dictionary) form — casual present/future. Say: shinbuno yomu.",
+    "contexto": "read: meeru o yomu → Plain / dictionary",
+    "respuesta": "メールをよむ",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "しんぶん",
-        "しんぶんを"
+        "meeru",
+        "meeru o",
+        "メール",
+        "メールを"
       ],
       [
+        "yomu",
         "よむ",
         "読む"
       ]
@@ -3338,15 +3906,18 @@
   {
     "id": "yomu-plain-200",
     "verbo": "よむ",
-    "contexto": "read: hono yomu → Plain / dictionary",
-    "respuesta": "ほんをよむ",
-    "pista": "Plain (dictionary) form — casual present/future. Say: hono yomu.",
+    "contexto": "read: shinbun o yomu → Plain / dictionary",
+    "respuesta": "しんぶんをよむ",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "ほん",
-        "ほんを"
+        "shinbun",
+        "shinbun o",
+        "しんぶん",
+        "しんぶんを"
       ],
       [
+        "yomu",
         "よむ",
         "読む"
       ]
@@ -3355,15 +3926,18 @@
   {
     "id": "yomu-plain-201",
     "verbo": "よむ",
-    "contexto": "read: meeruo yomu → Plain / dictionary",
-    "respuesta": "メールをよむ",
-    "pista": "Plain (dictionary) form — casual present/future. Say: meeruo yomu.",
+    "contexto": "read: hon o yomu → Plain / dictionary",
+    "respuesta": "ほんをよむ",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "メール",
-        "メールを"
+        "hon",
+        "hon o",
+        "ほん",
+        "ほんを"
       ],
       [
+        "yomu",
         "よむ",
         "読む"
       ]
@@ -3372,15 +3946,18 @@
   {
     "id": "yomu-nai-202",
     "verbo": "よむ",
-    "contexto": "read: hono yomu → Plain negative (–nai)",
+    "contexto": "read: hon o yomu → Plain negative (–nai)",
     "respuesta": "ほんをよまない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: hono yomanai.",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
+        "hon",
+        "hon o",
         "ほん",
         "ほんを"
       ],
       [
+        "yomanai",
         "よまない",
         "読まない"
       ]
@@ -3389,15 +3966,18 @@
   {
     "id": "yomu-nai-203",
     "verbo": "よむ",
-    "contexto": "read: shinbuno yomu → Plain negative (–nai)",
+    "contexto": "read: shinbun o yomu → Plain negative (–nai)",
     "respuesta": "しんぶんをよまない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: shinbuno yomanai.",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
+        "shinbun",
+        "shinbun o",
         "しんぶん",
         "しんぶんを"
       ],
       [
+        "yomanai",
         "よまない",
         "読まない"
       ]
@@ -3406,15 +3986,18 @@
   {
     "id": "yomu-nai-204",
     "verbo": "よむ",
-    "contexto": "read: meeruo yomu → Plain negative (–nai)",
+    "contexto": "read: meeru o yomu → Plain negative (–nai)",
     "respuesta": "メールをよまない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: meeruo yomanai.",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
+        "meeru",
+        "meeru o",
         "メール",
         "メールを"
       ],
       [
+        "yomanai",
         "よまない",
         "読まない"
       ]
@@ -3423,15 +4006,18 @@
   {
     "id": "yomu-ta-205",
     "verbo": "よむ",
-    "contexto": "read: hono yomu → Plain past (–ta)",
-    "respuesta": "ほんをよんだ",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: hono yonda.",
+    "contexto": "read: shinbun o yomu → Plain past (–ta)",
+    "respuesta": "しんぶんをよんだ",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
-        "ほん",
-        "ほんを"
+        "shinbun",
+        "shinbun o",
+        "しんぶん",
+        "しんぶんを"
       ],
       [
+        "yonda",
         "よんだ",
         "読んだ"
       ]
@@ -3440,15 +4026,18 @@
   {
     "id": "yomu-ta-206",
     "verbo": "よむ",
-    "contexto": "read: shinbuno yomu → Plain past (–ta)",
-    "respuesta": "しんぶんをよんだ",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: shinbuno yonda.",
+    "contexto": "read: hon o yomu → Plain past (–ta)",
+    "respuesta": "ほんをよんだ",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
-        "しんぶん",
-        "しんぶんを"
+        "hon",
+        "hon o",
+        "ほん",
+        "ほんを"
       ],
       [
+        "yonda",
         "よんだ",
         "読んだ"
       ]
@@ -3457,15 +4046,18 @@
   {
     "id": "yomu-ta-207",
     "verbo": "よむ",
-    "contexto": "read: meeruo yomu → Plain past (–ta)",
+    "contexto": "read: meeru o yomu → Plain past (–ta)",
     "respuesta": "メールをよんだ",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: meeruo yonda.",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "meeru",
+        "meeru o",
         "メール",
         "メールを"
       ],
       [
+        "yonda",
         "よんだ",
         "読んだ"
       ]
@@ -3474,15 +4066,18 @@
   {
     "id": "kiku-masu-208",
     "verbo": "きく",
-    "contexto": "listen / hear: rajioo kiku → Polite present (–masu)",
+    "contexto": "listen / hear: rajio o kiku → Polite present (–masu)",
     "respuesta": "ラジオをききます",
-    "pista": "Polite present/future: stem + ます. Say: rajioo kikimasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "rajio",
+        "rajio o",
         "ラジオ",
         "ラジオを"
       ],
       [
+        "kikimasu",
         "ききます",
         "聞きます"
       ]
@@ -3491,15 +4086,18 @@
   {
     "id": "kiku-masu-209",
     "verbo": "きく",
-    "contexto": "listen / hear: ongakuo kiku → Polite present (–masu)",
+    "contexto": "listen / hear: ongaku o kiku → Polite present (–masu)",
     "respuesta": "おんがくをききます",
-    "pista": "Polite present/future: stem + ます. Say: ongakuo kikimasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "ongaku",
+        "ongaku o",
         "おんがく",
         "おんがくを"
       ],
       [
+        "kikimasu",
         "ききます",
         "聞きます"
       ]
@@ -3508,15 +4106,18 @@
   {
     "id": "kiku-masu-210",
     "verbo": "きく",
-    "contexto": "listen / hear: ongakuo kiku → Polite present (–masu)",
-    "respuesta": "おんがくをききます",
-    "pista": "Polite present/future: stem + ます. Say: ongakuo kikimasu.",
+    "contexto": "listen / hear: rajio o kiku → Polite present (–masu)",
+    "respuesta": "ラジオをききます",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
-        "おんがく",
-        "おんがくを"
+        "rajio",
+        "rajio o",
+        "ラジオ",
+        "ラジオを"
       ],
       [
+        "kikimasu",
         "ききます",
         "聞きます"
       ]
@@ -3525,15 +4126,18 @@
   {
     "id": "kiku-masen-211",
     "verbo": "きく",
-    "contexto": "listen / hear: rajioo kiku → Polite negative (–masen)",
+    "contexto": "listen / hear: rajio o kiku → Polite negative (–masen)",
     "respuesta": "ラジオをききません",
-    "pista": "Polite negative: stem + ません. Say: rajioo kikimasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "rajio",
+        "rajio o",
         "ラジオ",
         "ラジオを"
       ],
       [
+        "kikimasen",
         "ききません",
         "聞きません"
       ]
@@ -3542,15 +4146,18 @@
   {
     "id": "kiku-masen-212",
     "verbo": "きく",
-    "contexto": "listen / hear: ongakuo kiku → Polite negative (–masen)",
+    "contexto": "listen / hear: ongaku o kiku → Polite negative (–masen)",
     "respuesta": "おんがくをききません",
-    "pista": "Polite negative: stem + ません. Say: ongakuo kikimasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "ongaku",
+        "ongaku o",
         "おんがく",
         "おんがくを"
       ],
       [
+        "kikimasen",
         "ききません",
         "聞きません"
       ]
@@ -3559,15 +4166,18 @@
   {
     "id": "kiku-masen-213",
     "verbo": "きく",
-    "contexto": "listen / hear: ongakuo kiku → Polite negative (–masen)",
+    "contexto": "listen / hear: ongaku o kiku → Polite negative (–masen)",
     "respuesta": "おんがくをききません",
-    "pista": "Polite negative: stem + ません. Say: ongakuo kikimasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "ongaku",
+        "ongaku o",
         "おんがく",
         "おんがくを"
       ],
       [
+        "kikimasen",
         "ききません",
         "聞きません"
       ]
@@ -3576,15 +4186,18 @@
   {
     "id": "kiku-mashita-214",
     "verbo": "きく",
-    "contexto": "listen / hear: rajioo kiku → Polite past (–mashita)",
+    "contexto": "listen / hear: rajio o kiku → Polite past (–mashita)",
     "respuesta": "ラジオをききました",
-    "pista": "Polite past: stem + ました. Say: rajioo kikimashita.",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "rajio",
+        "rajio o",
         "ラジオ",
         "ラジオを"
       ],
       [
+        "kikimashita",
         "ききました",
         "聞きました"
       ]
@@ -3593,15 +4206,18 @@
   {
     "id": "kiku-mashita-215",
     "verbo": "きく",
-    "contexto": "listen / hear: ongakuo kiku → Polite past (–mashita)",
+    "contexto": "listen / hear: ongaku o kiku → Polite past (–mashita)",
     "respuesta": "おんがくをききました",
-    "pista": "Polite past: stem + ました. Say: ongakuo kikimashita.",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "ongaku",
+        "ongaku o",
         "おんがく",
         "おんがくを"
       ],
       [
+        "kikimashita",
         "ききました",
         "聞きました"
       ]
@@ -3610,15 +4226,18 @@
   {
     "id": "kiku-mashita-216",
     "verbo": "きく",
-    "contexto": "listen / hear: rajioo kiku → Polite past (–mashita)",
-    "respuesta": "ラジオをききました",
-    "pista": "Polite past: stem + ました. Say: rajioo kikimashita.",
+    "contexto": "listen / hear: ongaku o kiku → Polite past (–mashita)",
+    "respuesta": "おんがくをききました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
-        "ラジオ",
-        "ラジオを"
+        "ongaku",
+        "ongaku o",
+        "おんがく",
+        "おんがくを"
       ],
       [
+        "kikimashita",
         "ききました",
         "聞きました"
       ]
@@ -3627,15 +4246,18 @@
   {
     "id": "kiku-masen_deshita-217",
     "verbo": "きく",
-    "contexto": "listen / hear: rajioo kiku → Polite past neg. (–masendeshita)",
-    "respuesta": "ラジオをききませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: rajioo kikimasendeshita.",
+    "contexto": "listen / hear: ongaku o kiku → Polite past neg. (–masendeshita)",
+    "respuesta": "おんがくをききませんでした",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
-        "ラジオ",
-        "ラジオを"
+        "ongaku",
+        "ongaku o",
+        "おんがく",
+        "おんがくを"
       ],
       [
+        "kikimasendeshita",
         "ききませんでした",
         "聞きませんでした"
       ]
@@ -3644,15 +4266,18 @@
   {
     "id": "kiku-masen_deshita-218",
     "verbo": "きく",
-    "contexto": "listen / hear: ongakuo kiku → Polite past neg. (–masendeshita)",
-    "respuesta": "おんがくをききませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: ongakuo kikimasendeshita.",
+    "contexto": "listen / hear: rajio o kiku → Polite past neg. (–masendeshita)",
+    "respuesta": "ラジオをききませんでした",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
-        "おんがく",
-        "おんがくを"
+        "rajio",
+        "rajio o",
+        "ラジオ",
+        "ラジオを"
       ],
       [
+        "kikimasendeshita",
         "ききませんでした",
         "聞きませんでした"
       ]
@@ -3661,15 +4286,18 @@
   {
     "id": "kiku-masen_deshita-219",
     "verbo": "きく",
-    "contexto": "listen / hear: ongakuo kiku → Polite past neg. (–masendeshita)",
-    "respuesta": "おんがくをききませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: ongakuo kikimasendeshita.",
+    "contexto": "listen / hear: rajio o kiku → Polite past neg. (–masendeshita)",
+    "respuesta": "ラジオをききませんでした",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
-        "おんがく",
-        "おんがくを"
+        "rajio",
+        "rajio o",
+        "ラジオ",
+        "ラジオを"
       ],
       [
+        "kikimasendeshita",
         "ききませんでした",
         "聞きませんでした"
       ]
@@ -3678,15 +4306,18 @@
   {
     "id": "kiku-te-220",
     "verbo": "きく",
-    "contexto": "listen / hear: ongakuo kiku → Te-form (–te)",
+    "contexto": "listen / hear: ongaku o kiku → Te-form (–te)",
     "respuesta": "おんがくをきいて",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: ongakuo kiite.",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
+        "ongaku",
+        "ongaku o",
         "おんがく",
         "おんがくを"
       ],
       [
+        "kiite",
         "きいて",
         "聞いて"
       ]
@@ -3695,15 +4326,18 @@
   {
     "id": "kiku-te-221",
     "verbo": "きく",
-    "contexto": "listen / hear: rajioo kiku → Te-form (–te)",
+    "contexto": "listen / hear: rajio o kiku → Te-form (–te)",
     "respuesta": "ラジオをきいて",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: rajioo kiite.",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
+        "rajio",
+        "rajio o",
         "ラジオ",
         "ラジオを"
       ],
       [
+        "kiite",
         "きいて",
         "聞いて"
       ]
@@ -3712,15 +4346,18 @@
   {
     "id": "kiku-te-222",
     "verbo": "きく",
-    "contexto": "listen / hear: ongakuo kiku → Te-form (–te)",
+    "contexto": "listen / hear: ongaku o kiku → Te-form (–te)",
     "respuesta": "おんがくをきいて",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: ongakuo kiite.",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
+        "ongaku",
+        "ongaku o",
         "おんがく",
         "おんがくを"
       ],
       [
+        "kiite",
         "きいて",
         "聞いて"
       ]
@@ -3729,15 +4366,18 @@
   {
     "id": "kiku-plain-223",
     "verbo": "きく",
-    "contexto": "listen / hear: rajioo kiku → Plain / dictionary",
-    "respuesta": "ラジオをきく",
-    "pista": "Plain (dictionary) form — casual present/future. Say: rajioo kiku.",
+    "contexto": "listen / hear: ongaku o kiku → Plain / dictionary",
+    "respuesta": "おんがくをきく",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "ラジオ",
-        "ラジオを"
+        "ongaku",
+        "ongaku o",
+        "おんがく",
+        "おんがくを"
       ],
       [
+        "kiku",
         "きく",
         "聞く"
       ]
@@ -3746,15 +4386,18 @@
   {
     "id": "kiku-plain-224",
     "verbo": "きく",
-    "contexto": "listen / hear: ongakuo kiku → Plain / dictionary",
-    "respuesta": "おんがくをきく",
-    "pista": "Plain (dictionary) form — casual present/future. Say: ongakuo kiku.",
+    "contexto": "listen / hear: rajio o kiku → Plain / dictionary",
+    "respuesta": "ラジオをきく",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "おんがく",
-        "おんがくを"
+        "rajio",
+        "rajio o",
+        "ラジオ",
+        "ラジオを"
       ],
       [
+        "kiku",
         "きく",
         "聞く"
       ]
@@ -3763,15 +4406,18 @@
   {
     "id": "kiku-plain-225",
     "verbo": "きく",
-    "contexto": "listen / hear: rajioo kiku → Plain / dictionary",
-    "respuesta": "ラジオをきく",
-    "pista": "Plain (dictionary) form — casual present/future. Say: rajioo kiku.",
+    "contexto": "listen / hear: ongaku o kiku → Plain / dictionary",
+    "respuesta": "おんがくをきく",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "ラジオ",
-        "ラジオを"
+        "ongaku",
+        "ongaku o",
+        "おんがく",
+        "おんがくを"
       ],
       [
+        "kiku",
         "きく",
         "聞く"
       ]
@@ -3780,15 +4426,18 @@
   {
     "id": "kiku-nai-226",
     "verbo": "きく",
-    "contexto": "listen / hear: rajioo kiku → Plain negative (–nai)",
+    "contexto": "listen / hear: rajio o kiku → Plain negative (–nai)",
     "respuesta": "ラジオをきかない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: rajioo kikanai.",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
+        "rajio",
+        "rajio o",
         "ラジオ",
         "ラジオを"
       ],
       [
+        "kikanai",
         "きかない",
         "聞かない"
       ]
@@ -3797,15 +4446,18 @@
   {
     "id": "kiku-nai-227",
     "verbo": "きく",
-    "contexto": "listen / hear: ongakuo kiku → Plain negative (–nai)",
+    "contexto": "listen / hear: ongaku o kiku → Plain negative (–nai)",
     "respuesta": "おんがくをきかない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: ongakuo kikanai.",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
+        "ongaku",
+        "ongaku o",
         "おんがく",
         "おんがくを"
       ],
       [
+        "kikanai",
         "きかない",
         "聞かない"
       ]
@@ -3814,15 +4466,18 @@
   {
     "id": "kiku-nai-228",
     "verbo": "きく",
-    "contexto": "listen / hear: rajioo kiku → Plain negative (–nai)",
+    "contexto": "listen / hear: rajio o kiku → Plain negative (–nai)",
     "respuesta": "ラジオをきかない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: rajioo kikanai.",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
+        "rajio",
+        "rajio o",
         "ラジオ",
         "ラジオを"
       ],
       [
+        "kikanai",
         "きかない",
         "聞かない"
       ]
@@ -3831,15 +4486,18 @@
   {
     "id": "kiku-ta-229",
     "verbo": "きく",
-    "contexto": "listen / hear: ongakuo kiku → Plain past (–ta)",
+    "contexto": "listen / hear: ongaku o kiku → Plain past (–ta)",
     "respuesta": "おんがくをきいた",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: ongakuo kiita.",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "ongaku",
+        "ongaku o",
         "おんがく",
         "おんがくを"
       ],
       [
+        "kiita",
         "きいた",
         "聞いた"
       ]
@@ -3848,15 +4506,18 @@
   {
     "id": "kiku-ta-230",
     "verbo": "きく",
-    "contexto": "listen / hear: rajioo kiku → Plain past (–ta)",
+    "contexto": "listen / hear: rajio o kiku → Plain past (–ta)",
     "respuesta": "ラジオをきいた",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: rajioo kiita.",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "rajio",
+        "rajio o",
         "ラジオ",
         "ラジオを"
       ],
       [
+        "kiita",
         "きいた",
         "聞いた"
       ]
@@ -3865,15 +4526,18 @@
   {
     "id": "kiku-ta-231",
     "verbo": "きく",
-    "contexto": "listen / hear: rajioo kiku → Plain past (–ta)",
+    "contexto": "listen / hear: rajio o kiku → Plain past (–ta)",
     "respuesta": "ラジオをきいた",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: rajioo kiita.",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "rajio",
+        "rajio o",
         "ラジオ",
         "ラジオを"
       ],
       [
+        "kiita",
         "きいた",
         "聞いた"
       ]
@@ -3882,15 +4546,18 @@
   {
     "id": "matsu-masu-232",
     "verbo": "まつ",
-    "contexto": "wait: basuo matsu → Polite present (–masu)",
+    "contexto": "wait: basu o matsu → Polite present (–masu)",
     "respuesta": "バスをまちます",
-    "pista": "Polite present/future: stem + ます. Say: basuo machimasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "basu",
+        "basu o",
         "バス",
         "バスを"
       ],
       [
+        "machimasu",
         "まちます",
         "待ちます"
       ]
@@ -3899,15 +4566,18 @@
   {
     "id": "matsu-masu-233",
     "verbo": "まつ",
-    "contexto": "wait: tomodachio matsu → Polite present (–masu)",
+    "contexto": "wait: tomodachi o matsu → Polite present (–masu)",
     "respuesta": "ともだちをまちます",
-    "pista": "Polite present/future: stem + ます. Say: tomodachio machimasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "tomodachi",
+        "tomodachi o",
         "ともだち",
         "ともだちを"
       ],
       [
+        "machimasu",
         "まちます",
         "待ちます"
       ]
@@ -3916,15 +4586,18 @@
   {
     "id": "matsu-masu-234",
     "verbo": "まつ",
-    "contexto": "wait: takushiio matsu → Polite present (–masu)",
+    "contexto": "wait: takushii o matsu → Polite present (–masu)",
     "respuesta": "タクシーをまちます",
-    "pista": "Polite present/future: stem + ます. Say: takushiio machimasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "takushii",
+        "takushii o",
         "タクシー",
         "タクシーを"
       ],
       [
+        "machimasu",
         "まちます",
         "待ちます"
       ]
@@ -3933,15 +4606,18 @@
   {
     "id": "matsu-masen-235",
     "verbo": "まつ",
-    "contexto": "wait: takushiio matsu → Polite negative (–masen)",
-    "respuesta": "タクシーをまちません",
-    "pista": "Polite negative: stem + ません. Say: takushiio machimasen.",
+    "contexto": "wait: tomodachi o matsu → Polite negative (–masen)",
+    "respuesta": "ともだちをまちません",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
-        "タクシー",
-        "タクシーを"
+        "tomodachi",
+        "tomodachi o",
+        "ともだち",
+        "ともだちを"
       ],
       [
+        "machimasen",
         "まちません",
         "待ちません"
       ]
@@ -3950,15 +4626,18 @@
   {
     "id": "matsu-masen-236",
     "verbo": "まつ",
-    "contexto": "wait: basuo matsu → Polite negative (–masen)",
+    "contexto": "wait: basu o matsu → Polite negative (–masen)",
     "respuesta": "バスをまちません",
-    "pista": "Polite negative: stem + ません. Say: basuo machimasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "basu",
+        "basu o",
         "バス",
         "バスを"
       ],
       [
+        "machimasen",
         "まちません",
         "待ちません"
       ]
@@ -3967,15 +4646,18 @@
   {
     "id": "matsu-masen-237",
     "verbo": "まつ",
-    "contexto": "wait: tomodachio matsu → Polite negative (–masen)",
-    "respuesta": "ともだちをまちません",
-    "pista": "Polite negative: stem + ません. Say: tomodachio machimasen.",
+    "contexto": "wait: takushii o matsu → Polite negative (–masen)",
+    "respuesta": "タクシーをまちません",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
-        "ともだち",
-        "ともだちを"
+        "takushii",
+        "takushii o",
+        "タクシー",
+        "タクシーを"
       ],
       [
+        "machimasen",
         "まちません",
         "待ちません"
       ]
@@ -3984,15 +4666,18 @@
   {
     "id": "matsu-mashita-238",
     "verbo": "まつ",
-    "contexto": "wait: tomodachio matsu → Polite past (–mashita)",
-    "respuesta": "ともだちをまちました",
-    "pista": "Polite past: stem + ました. Say: tomodachio machimashita.",
+    "contexto": "wait: basu o matsu → Polite past (–mashita)",
+    "respuesta": "バスをまちました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
-        "ともだち",
-        "ともだちを"
+        "basu",
+        "basu o",
+        "バス",
+        "バスを"
       ],
       [
+        "machimashita",
         "まちました",
         "待ちました"
       ]
@@ -4001,15 +4686,18 @@
   {
     "id": "matsu-mashita-239",
     "verbo": "まつ",
-    "contexto": "wait: takushiio matsu → Polite past (–mashita)",
-    "respuesta": "タクシーをまちました",
-    "pista": "Polite past: stem + ました. Say: takushiio machimashita.",
+    "contexto": "wait: tomodachi o matsu → Polite past (–mashita)",
+    "respuesta": "ともだちをまちました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
-        "タクシー",
-        "タクシーを"
+        "tomodachi",
+        "tomodachi o",
+        "ともだち",
+        "ともだちを"
       ],
       [
+        "machimashita",
         "まちました",
         "待ちました"
       ]
@@ -4018,15 +4706,18 @@
   {
     "id": "matsu-mashita-240",
     "verbo": "まつ",
-    "contexto": "wait: basuo matsu → Polite past (–mashita)",
-    "respuesta": "バスをまちました",
-    "pista": "Polite past: stem + ました. Say: basuo machimashita.",
+    "contexto": "wait: takushii o matsu → Polite past (–mashita)",
+    "respuesta": "タクシーをまちました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
-        "バス",
-        "バスを"
+        "takushii",
+        "takushii o",
+        "タクシー",
+        "タクシーを"
       ],
       [
+        "machimashita",
         "まちました",
         "待ちました"
       ]
@@ -4035,15 +4726,18 @@
   {
     "id": "matsu-masen_deshita-241",
     "verbo": "まつ",
-    "contexto": "wait: basuo matsu → Polite past neg. (–masendeshita)",
+    "contexto": "wait: basu o matsu → Polite past neg. (–masendeshita)",
     "respuesta": "バスをまちませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: basuo machimasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "basu",
+        "basu o",
         "バス",
         "バスを"
       ],
       [
+        "machimasendeshita",
         "まちませんでした",
         "待ちませんでした"
       ]
@@ -4052,15 +4746,18 @@
   {
     "id": "matsu-masen_deshita-242",
     "verbo": "まつ",
-    "contexto": "wait: takushiio matsu → Polite past neg. (–masendeshita)",
+    "contexto": "wait: takushii o matsu → Polite past neg. (–masendeshita)",
     "respuesta": "タクシーをまちませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: takushiio machimasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "takushii",
+        "takushii o",
         "タクシー",
         "タクシーを"
       ],
       [
+        "machimasendeshita",
         "まちませんでした",
         "待ちませんでした"
       ]
@@ -4069,15 +4766,18 @@
   {
     "id": "matsu-masen_deshita-243",
     "verbo": "まつ",
-    "contexto": "wait: tomodachio matsu → Polite past neg. (–masendeshita)",
+    "contexto": "wait: tomodachi o matsu → Polite past neg. (–masendeshita)",
     "respuesta": "ともだちをまちませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: tomodachio machimasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "tomodachi",
+        "tomodachi o",
         "ともだち",
         "ともだちを"
       ],
       [
+        "machimasendeshita",
         "まちませんでした",
         "待ちませんでした"
       ]
@@ -4086,15 +4786,18 @@
   {
     "id": "matsu-te-244",
     "verbo": "まつ",
-    "contexto": "wait: tomodachio matsu → Te-form (–te)",
+    "contexto": "wait: tomodachi o matsu → Te-form (–te)",
     "respuesta": "ともだちをまって",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: tomodachio matte.",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
+        "tomodachi",
+        "tomodachi o",
         "ともだち",
         "ともだちを"
       ],
       [
+        "matte",
         "まって",
         "待って"
       ]
@@ -4103,15 +4806,18 @@
   {
     "id": "matsu-te-245",
     "verbo": "まつ",
-    "contexto": "wait: takushiio matsu → Te-form (–te)",
-    "respuesta": "タクシーをまって",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: takushiio matte.",
+    "contexto": "wait: basu o matsu → Te-form (–te)",
+    "respuesta": "バスをまって",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
-        "タクシー",
-        "タクシーを"
+        "basu",
+        "basu o",
+        "バス",
+        "バスを"
       ],
       [
+        "matte",
         "まって",
         "待って"
       ]
@@ -4120,15 +4826,18 @@
   {
     "id": "matsu-te-246",
     "verbo": "まつ",
-    "contexto": "wait: basuo matsu → Te-form (–te)",
-    "respuesta": "バスをまって",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: basuo matte.",
+    "contexto": "wait: takushii o matsu → Te-form (–te)",
+    "respuesta": "タクシーをまって",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
-        "バス",
-        "バスを"
+        "takushii",
+        "takushii o",
+        "タクシー",
+        "タクシーを"
       ],
       [
+        "matte",
         "まって",
         "待って"
       ]
@@ -4137,15 +4846,18 @@
   {
     "id": "matsu-plain-247",
     "verbo": "まつ",
-    "contexto": "wait: takushiio matsu → Plain / dictionary",
-    "respuesta": "タクシーをまつ",
-    "pista": "Plain (dictionary) form — casual present/future. Say: takushiio matsu.",
+    "contexto": "wait: basu o matsu → Plain / dictionary",
+    "respuesta": "バスをまつ",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "タクシー",
-        "タクシーを"
+        "basu",
+        "basu o",
+        "バス",
+        "バスを"
       ],
       [
+        "matsu",
         "まつ",
         "待つ"
       ]
@@ -4154,15 +4866,18 @@
   {
     "id": "matsu-plain-248",
     "verbo": "まつ",
-    "contexto": "wait: basuo matsu → Plain / dictionary",
-    "respuesta": "バスをまつ",
-    "pista": "Plain (dictionary) form — casual present/future. Say: basuo matsu.",
+    "contexto": "wait: takushii o matsu → Plain / dictionary",
+    "respuesta": "タクシーをまつ",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "バス",
-        "バスを"
+        "takushii",
+        "takushii o",
+        "タクシー",
+        "タクシーを"
       ],
       [
+        "matsu",
         "まつ",
         "待つ"
       ]
@@ -4171,15 +4886,18 @@
   {
     "id": "matsu-plain-249",
     "verbo": "まつ",
-    "contexto": "wait: tomodachio matsu → Plain / dictionary",
+    "contexto": "wait: tomodachi o matsu → Plain / dictionary",
     "respuesta": "ともだちをまつ",
-    "pista": "Plain (dictionary) form — casual present/future. Say: tomodachio matsu.",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
+        "tomodachi",
+        "tomodachi o",
         "ともだち",
         "ともだちを"
       ],
       [
+        "matsu",
         "まつ",
         "待つ"
       ]
@@ -4188,15 +4906,18 @@
   {
     "id": "matsu-nai-250",
     "verbo": "まつ",
-    "contexto": "wait: tomodachio matsu → Plain negative (–nai)",
+    "contexto": "wait: tomodachi o matsu → Plain negative (–nai)",
     "respuesta": "ともだちをまたない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: tomodachio matanai.",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
+        "tomodachi",
+        "tomodachi o",
         "ともだち",
         "ともだちを"
       ],
       [
+        "matanai",
         "またない",
         "待たない"
       ]
@@ -4205,15 +4926,18 @@
   {
     "id": "matsu-nai-251",
     "verbo": "まつ",
-    "contexto": "wait: basuo matsu → Plain negative (–nai)",
-    "respuesta": "バスをまたない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: basuo matanai.",
+    "contexto": "wait: takushii o matsu → Plain negative (–nai)",
+    "respuesta": "タクシーをまたない",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
-        "バス",
-        "バスを"
+        "takushii",
+        "takushii o",
+        "タクシー",
+        "タクシーを"
       ],
       [
+        "matanai",
         "またない",
         "待たない"
       ]
@@ -4222,15 +4946,18 @@
   {
     "id": "matsu-nai-252",
     "verbo": "まつ",
-    "contexto": "wait: takushiio matsu → Plain negative (–nai)",
-    "respuesta": "タクシーをまたない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: takushiio matanai.",
+    "contexto": "wait: basu o matsu → Plain negative (–nai)",
+    "respuesta": "バスをまたない",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
-        "タクシー",
-        "タクシーを"
+        "basu",
+        "basu o",
+        "バス",
+        "バスを"
       ],
       [
+        "matanai",
         "またない",
         "待たない"
       ]
@@ -4239,15 +4966,18 @@
   {
     "id": "matsu-ta-253",
     "verbo": "まつ",
-    "contexto": "wait: basuo matsu → Plain past (–ta)",
-    "respuesta": "バスをまった",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: basuo matta.",
+    "contexto": "wait: tomodachi o matsu → Plain past (–ta)",
+    "respuesta": "ともだちをまった",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
-        "バス",
-        "バスを"
+        "tomodachi",
+        "tomodachi o",
+        "ともだち",
+        "ともだちを"
       ],
       [
+        "matta",
         "まった",
         "待った"
       ]
@@ -4256,15 +4986,18 @@
   {
     "id": "matsu-ta-254",
     "verbo": "まつ",
-    "contexto": "wait: takushiio matsu → Plain past (–ta)",
+    "contexto": "wait: takushii o matsu → Plain past (–ta)",
     "respuesta": "タクシーをまった",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: takushiio matta.",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "takushii",
+        "takushii o",
         "タクシー",
         "タクシーを"
       ],
       [
+        "matta",
         "まった",
         "待った"
       ]
@@ -4273,15 +5006,18 @@
   {
     "id": "matsu-ta-255",
     "verbo": "まつ",
-    "contexto": "wait: tomodachio matsu → Plain past (–ta)",
-    "respuesta": "ともだちをまった",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: tomodachio matta.",
+    "contexto": "wait: basu o matsu → Plain past (–ta)",
+    "respuesta": "バスをまった",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
-        "ともだち",
-        "ともだちを"
+        "basu",
+        "basu o",
+        "バス",
+        "バスを"
       ],
       [
+        "matta",
         "まった",
         "待った"
       ]
@@ -4290,11 +5026,12 @@
   {
     "id": "oyogu-masu-256",
     "verbo": "およぐ",
-    "contexto": "swim (ima) → Polite present (–masu)",
-    "respuesta": "いまおよぎます",
-    "pista": "Polite present/future: stem + ます. Say: ima oyogimasu.",
+    "contexto": "swim (mainichi) → Polite present (–masu)",
+    "respuesta": "まいにちおよぎます",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "oyogimasu",
         "およぎます",
         "泳ぎます"
       ]
@@ -4303,11 +5040,12 @@
   {
     "id": "oyogu-masu-257",
     "verbo": "およぐ",
-    "contexto": "swim (kyou) → Polite present (–masu)",
-    "respuesta": "きょうおよぎます",
-    "pista": "Polite present/future: stem + ます. Say: kyou oyogimasu.",
+    "contexto": "swim (ima) → Polite present (–masu)",
+    "respuesta": "いまおよぎます",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "oyogimasu",
         "およぎます",
         "泳ぎます"
       ]
@@ -4316,11 +5054,12 @@
   {
     "id": "oyogu-masen-258",
     "verbo": "およぐ",
-    "contexto": "swim (ashita) → Polite negative (–masen)",
-    "respuesta": "あしたおよぎません",
-    "pista": "Polite negative: stem + ません. Say: ashita oyogimasen.",
+    "contexto": "swim (kyou) → Polite negative (–masen)",
+    "respuesta": "きょうおよぎません",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "oyogimasen",
         "およぎません",
         "泳ぎません"
       ]
@@ -4329,11 +5068,12 @@
   {
     "id": "oyogu-masen-259",
     "verbo": "およぐ",
-    "contexto": "swim (ima) → Polite negative (–masen)",
-    "respuesta": "いまおよぎません",
-    "pista": "Polite negative: stem + ません. Say: ima oyogimasen.",
+    "contexto": "swim (mainichi) → Polite negative (–masen)",
+    "respuesta": "まいにちおよぎません",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "oyogimasen",
         "およぎません",
         "泳ぎません"
       ]
@@ -4342,11 +5082,12 @@
   {
     "id": "oyogu-mashita-260",
     "verbo": "およぐ",
-    "contexto": "swim (ima) → Polite past (–mashita)",
-    "respuesta": "いまおよぎました",
-    "pista": "Polite past: stem + ました. Say: ima oyogimashita.",
+    "contexto": "swim (kinou) → Polite past (–mashita)",
+    "respuesta": "きのうおよぎました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "oyogimashita",
         "およぎました",
         "泳ぎました"
       ]
@@ -4357,9 +5098,10 @@
     "verbo": "およぐ",
     "contexto": "swim (kyou) → Polite past (–mashita)",
     "respuesta": "きょうおよぎました",
-    "pista": "Polite past: stem + ました. Say: kyou oyogimashita.",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "oyogimashita",
         "およぎました",
         "泳ぎました"
       ]
@@ -4368,11 +5110,12 @@
   {
     "id": "oyogu-masen_deshita-262",
     "verbo": "およぐ",
-    "contexto": "swim (kyou) → Polite past neg. (–masendeshita)",
-    "respuesta": "きょうおよぎませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: kyou oyogimasendeshita.",
+    "contexto": "swim (kinou) → Polite past neg. (–masendeshita)",
+    "respuesta": "きのうおよぎませんでした",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "oyogimasendeshita",
         "およぎませんでした",
         "泳ぎませんでした"
       ]
@@ -4381,11 +5124,12 @@
   {
     "id": "oyogu-masen_deshita-263",
     "verbo": "およぐ",
-    "contexto": "swim (ashita) → Polite past neg. (–masendeshita)",
-    "respuesta": "あしたおよぎませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: ashita oyogimasendeshita.",
+    "contexto": "swim (kyou) → Polite past neg. (–masendeshita)",
+    "respuesta": "きょうおよぎませんでした",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "oyogimasendeshita",
         "およぎませんでした",
         "泳ぎませんでした"
       ]
@@ -4394,11 +5138,12 @@
   {
     "id": "oyogu-te-264",
     "verbo": "およぐ",
-    "contexto": "swim (mainichi) → Te-form (–te)",
-    "respuesta": "まいにちおよいで",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: mainichi oyoide.",
+    "contexto": "swim (ima) → Te-form (–te)",
+    "respuesta": "いまおよいで",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
+        "oyoide",
         "およいで",
         "泳いで"
       ]
@@ -4407,11 +5152,12 @@
   {
     "id": "oyogu-te-265",
     "verbo": "およぐ",
-    "contexto": "swim (ashita) → Te-form (–te)",
-    "respuesta": "あしたおよいで",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: ashita oyoide.",
+    "contexto": "swim (kyou) → Te-form (–te)",
+    "respuesta": "きょうおよいで",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
+        "oyoide",
         "およいで",
         "泳いで"
       ]
@@ -4420,11 +5166,12 @@
   {
     "id": "oyogu-plain-266",
     "verbo": "およぐ",
-    "contexto": "swim (mainichi) → Plain / dictionary",
-    "respuesta": "まいにちおよぐ",
-    "pista": "Plain (dictionary) form — casual present/future. Say: mainichi oyogu.",
+    "contexto": "swim (ashita) → Plain / dictionary",
+    "respuesta": "あしたおよぐ",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
+        "oyogu",
         "およぐ",
         "泳ぐ"
       ]
@@ -4435,9 +5182,10 @@
     "verbo": "およぐ",
     "contexto": "swim (kyou) → Plain / dictionary",
     "respuesta": "きょうおよぐ",
-    "pista": "Plain (dictionary) form — casual present/future. Say: kyou oyogu.",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
+        "oyogu",
         "およぐ",
         "泳ぐ"
       ]
@@ -4446,11 +5194,12 @@
   {
     "id": "oyogu-nai-268",
     "verbo": "およぐ",
-    "contexto": "swim (kinou) → Plain negative (–nai)",
-    "respuesta": "きのうおよがない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: kinou oyoganai.",
+    "contexto": "swim (mainichi) → Plain negative (–nai)",
+    "respuesta": "まいにちおよがない",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
+        "oyoganai",
         "およがない",
         "泳がない"
       ]
@@ -4459,11 +5208,12 @@
   {
     "id": "oyogu-nai-269",
     "verbo": "およぐ",
-    "contexto": "swim (ashita) → Plain negative (–nai)",
-    "respuesta": "あしたおよがない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: ashita oyoganai.",
+    "contexto": "swim (kyou) → Plain negative (–nai)",
+    "respuesta": "きょうおよがない",
+    "pista": "Plain negative: a-row + ない (godan う→わ).",
     "grupos": [
       [
+        "oyoganai",
         "およがない",
         "泳がない"
       ]
@@ -4472,11 +5222,12 @@
   {
     "id": "oyogu-ta-270",
     "verbo": "およぐ",
-    "contexto": "swim (kinou) → Plain past (–ta)",
-    "respuesta": "きのうおよいだ",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: kinou oyoida.",
+    "contexto": "swim (kyou) → Plain past (–ta)",
+    "respuesta": "きょうおよいだ",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "oyoida",
         "およいだ",
         "泳いだ"
       ]
@@ -4485,11 +5236,12 @@
   {
     "id": "oyogu-ta-271",
     "verbo": "およぐ",
-    "contexto": "swim (mainichi) → Plain past (–ta)",
-    "respuesta": "まいにちおよいだ",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: mainichi oyoida.",
+    "contexto": "swim (kinou) → Plain past (–ta)",
+    "respuesta": "きのうおよいだ",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "oyoida",
         "およいだ",
         "泳いだ"
       ]
@@ -4498,15 +5250,18 @@
   {
     "id": "suru-masu-272",
     "verbo": "する",
-    "contexto": "do: shigotoo suru → Polite present (–masu)",
-    "respuesta": "しごとをします",
-    "pista": "Polite present/future: stem + ます. Say: shigotoo shimasu.",
+    "contexto": "do: tenisu o suru → Polite present (–masu)",
+    "respuesta": "テニスをします",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
-        "しごと",
-        "しごとを"
+        "tenisu",
+        "tenisu o",
+        "テニス",
+        "テニスを"
       ],
       [
+        "shimasu",
         "します"
       ]
     ]
@@ -4514,15 +5269,18 @@
   {
     "id": "suru-masu-273",
     "verbo": "する",
-    "contexto": "do: benkyouo suru → Polite present (–masu)",
+    "contexto": "do: benkyou o suru → Polite present (–masu)",
     "respuesta": "べんきょうをします",
-    "pista": "Polite present/future: stem + ます. Say: benkyouo shimasu.",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "benkyou",
+        "benkyou o",
         "べんきょう",
         "べんきょうを"
       ],
       [
+        "shimasu",
         "します"
       ]
     ]
@@ -4530,15 +5288,18 @@
   {
     "id": "suru-masu-274",
     "verbo": "する",
-    "contexto": "do: tenisuo suru → Polite present (–masu)",
-    "respuesta": "テニスをします",
-    "pista": "Polite present/future: stem + ます. Say: tenisuo shimasu.",
+    "contexto": "do: shigoto o suru → Polite present (–masu)",
+    "respuesta": "しごとをします",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
-        "テニス",
-        "テニスを"
+        "shigoto",
+        "shigoto o",
+        "しごと",
+        "しごとを"
       ],
       [
+        "shimasu",
         "します"
       ]
     ]
@@ -4546,15 +5307,18 @@
   {
     "id": "suru-masen-275",
     "verbo": "する",
-    "contexto": "do: tenisuo suru → Polite negative (–masen)",
+    "contexto": "do: tenisu o suru → Polite negative (–masen)",
     "respuesta": "テニスをしません",
-    "pista": "Polite negative: stem + ません. Say: tenisuo shimasen.",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "tenisu",
+        "tenisu o",
         "テニス",
         "テニスを"
       ],
       [
+        "shimasen",
         "しません"
       ]
     ]
@@ -4562,15 +5326,18 @@
   {
     "id": "suru-masen-276",
     "verbo": "する",
-    "contexto": "do: benkyouo suru → Polite negative (–masen)",
-    "respuesta": "べんきょうをしません",
-    "pista": "Polite negative: stem + ません. Say: benkyouo shimasen.",
+    "contexto": "do: shigoto o suru → Polite negative (–masen)",
+    "respuesta": "しごとをしません",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
-        "べんきょう",
-        "べんきょうを"
+        "shigoto",
+        "shigoto o",
+        "しごと",
+        "しごとを"
       ],
       [
+        "shimasen",
         "しません"
       ]
     ]
@@ -4578,15 +5345,18 @@
   {
     "id": "suru-masen-277",
     "verbo": "する",
-    "contexto": "do: shigotoo suru → Polite negative (–masen)",
-    "respuesta": "しごとをしません",
-    "pista": "Polite negative: stem + ません. Say: shigotoo shimasen.",
+    "contexto": "do: benkyou o suru → Polite negative (–masen)",
+    "respuesta": "べんきょうをしません",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
-        "しごと",
-        "しごとを"
+        "benkyou",
+        "benkyou o",
+        "べんきょう",
+        "べんきょうを"
       ],
       [
+        "shimasen",
         "しません"
       ]
     ]
@@ -4594,15 +5364,18 @@
   {
     "id": "suru-mashita-278",
     "verbo": "する",
-    "contexto": "do: benkyouo suru → Polite past (–mashita)",
-    "respuesta": "べんきょうをしました",
-    "pista": "Polite past: stem + ました. Say: benkyouo shimashita.",
+    "contexto": "do: tenisu o suru → Polite past (–mashita)",
+    "respuesta": "テニスをしました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
-        "べんきょう",
-        "べんきょうを"
+        "tenisu",
+        "tenisu o",
+        "テニス",
+        "テニスを"
       ],
       [
+        "shimashita",
         "しました"
       ]
     ]
@@ -4610,15 +5383,18 @@
   {
     "id": "suru-mashita-279",
     "verbo": "する",
-    "contexto": "do: tenisuo suru → Polite past (–mashita)",
-    "respuesta": "テニスをしました",
-    "pista": "Polite past: stem + ました. Say: tenisuo shimashita.",
+    "contexto": "do: benkyou o suru → Polite past (–mashita)",
+    "respuesta": "べんきょうをしました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
-        "テニス",
-        "テニスを"
+        "benkyou",
+        "benkyou o",
+        "べんきょう",
+        "べんきょうを"
       ],
       [
+        "shimashita",
         "しました"
       ]
     ]
@@ -4626,15 +5402,18 @@
   {
     "id": "suru-mashita-280",
     "verbo": "する",
-    "contexto": "do: benkyouo suru → Polite past (–mashita)",
-    "respuesta": "べんきょうをしました",
-    "pista": "Polite past: stem + ました. Say: benkyouo shimashita.",
+    "contexto": "do: shigoto o suru → Polite past (–mashita)",
+    "respuesta": "しごとをしました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
-        "べんきょう",
-        "べんきょうを"
+        "shigoto",
+        "shigoto o",
+        "しごと",
+        "しごとを"
       ],
       [
+        "shimashita",
         "しました"
       ]
     ]
@@ -4642,15 +5421,18 @@
   {
     "id": "suru-masen_deshita-281",
     "verbo": "する",
-    "contexto": "do: shigotoo suru → Polite past neg. (–masendeshita)",
-    "respuesta": "しごとをしませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: shigotoo shimasendeshita.",
+    "contexto": "do: benkyou o suru → Polite past neg. (–masendeshita)",
+    "respuesta": "べんきょうをしませんでした",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
-        "しごと",
-        "しごとを"
+        "benkyou",
+        "benkyou o",
+        "べんきょう",
+        "べんきょうを"
       ],
       [
+        "shimasendeshita",
         "しませんでした"
       ]
     ]
@@ -4658,15 +5440,18 @@
   {
     "id": "suru-masen_deshita-282",
     "verbo": "する",
-    "contexto": "do: tenisuo suru → Polite past neg. (–masendeshita)",
+    "contexto": "do: tenisu o suru → Polite past neg. (–masendeshita)",
     "respuesta": "テニスをしませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: tenisuo shimasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "tenisu",
+        "tenisu o",
         "テニス",
         "テニスを"
       ],
       [
+        "shimasendeshita",
         "しませんでした"
       ]
     ]
@@ -4674,15 +5459,18 @@
   {
     "id": "suru-masen_deshita-283",
     "verbo": "する",
-    "contexto": "do: benkyouo suru → Polite past neg. (–masendeshita)",
-    "respuesta": "べんきょうをしませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: benkyouo shimasendeshita.",
+    "contexto": "do: shigoto o suru → Polite past neg. (–masendeshita)",
+    "respuesta": "しごとをしませんでした",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
-        "べんきょう",
-        "べんきょうを"
+        "shigoto",
+        "shigoto o",
+        "しごと",
+        "しごとを"
       ],
       [
+        "shimasendeshita",
         "しませんでした"
       ]
     ]
@@ -4690,15 +5478,18 @@
   {
     "id": "suru-te-284",
     "verbo": "する",
-    "contexto": "do: tenisuo suru → Te-form (–te)",
+    "contexto": "do: tenisu o suru → Te-form (–te)",
     "respuesta": "テニスをして",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: tenisuo shite.",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
+        "tenisu",
+        "tenisu o",
         "テニス",
         "テニスを"
       ],
       [
+        "shite",
         "して"
       ]
     ]
@@ -4706,15 +5497,18 @@
   {
     "id": "suru-te-285",
     "verbo": "する",
-    "contexto": "do: benkyouo suru → Te-form (–te)",
-    "respuesta": "べんきょうをして",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: benkyouo shite.",
+    "contexto": "do: shigoto o suru → Te-form (–te)",
+    "respuesta": "しごとをして",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
-        "べんきょう",
-        "べんきょうを"
+        "shigoto",
+        "shigoto o",
+        "しごと",
+        "しごとを"
       ],
       [
+        "shite",
         "して"
       ]
     ]
@@ -4722,15 +5516,18 @@
   {
     "id": "suru-te-286",
     "verbo": "する",
-    "contexto": "do: shigotoo suru → Te-form (–te)",
-    "respuesta": "しごとをして",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: shigotoo shite.",
+    "contexto": "do: benkyou o suru → Te-form (–te)",
+    "respuesta": "べんきょうをして",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
-        "しごと",
-        "しごとを"
+        "benkyou",
+        "benkyou o",
+        "べんきょう",
+        "べんきょうを"
       ],
       [
+        "shite",
         "して"
       ]
     ]
@@ -4738,15 +5535,18 @@
   {
     "id": "suru-plain-287",
     "verbo": "する",
-    "contexto": "do: tenisuo suru → Plain / dictionary",
-    "respuesta": "テニスをする",
-    "pista": "Plain (dictionary) form — casual present/future. Say: tenisuo suru.",
+    "contexto": "do: benkyou o suru → Plain / dictionary",
+    "respuesta": "べんきょうをする",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "テニス",
-        "テニスを"
+        "benkyou",
+        "benkyou o",
+        "べんきょう",
+        "べんきょうを"
       ],
       [
+        "suru",
         "する"
       ]
     ]
@@ -4754,15 +5554,18 @@
   {
     "id": "suru-plain-288",
     "verbo": "する",
-    "contexto": "do: shigotoo suru → Plain / dictionary",
-    "respuesta": "しごとをする",
-    "pista": "Plain (dictionary) form — casual present/future. Say: shigotoo suru.",
+    "contexto": "do: tenisu o suru → Plain / dictionary",
+    "respuesta": "テニスをする",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "しごと",
-        "しごとを"
+        "tenisu",
+        "tenisu o",
+        "テニス",
+        "テニスを"
       ],
       [
+        "suru",
         "する"
       ]
     ]
@@ -4770,15 +5573,18 @@
   {
     "id": "suru-plain-289",
     "verbo": "する",
-    "contexto": "do: benkyouo suru → Plain / dictionary",
-    "respuesta": "べんきょうをする",
-    "pista": "Plain (dictionary) form — casual present/future. Say: benkyouo suru.",
+    "contexto": "do: shigoto o suru → Plain / dictionary",
+    "respuesta": "しごとをする",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
-        "べんきょう",
-        "べんきょうを"
+        "shigoto",
+        "shigoto o",
+        "しごと",
+        "しごとを"
       ],
       [
+        "suru",
         "する"
       ]
     ]
@@ -4786,15 +5592,18 @@
   {
     "id": "suru-nai-290",
     "verbo": "する",
-    "contexto": "do: tenisuo suru → Plain negative (–nai)",
+    "contexto": "do: tenisu o suru → Plain negative (–nai)",
     "respuesta": "テニスをしない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: tenisuo shinai.",
+    "pista": "Plain negative: する → しない.",
     "grupos": [
       [
+        "tenisu",
+        "tenisu o",
         "テニス",
         "テニスを"
       ],
       [
+        "shinai",
         "しない"
       ]
     ]
@@ -4802,15 +5611,18 @@
   {
     "id": "suru-nai-291",
     "verbo": "する",
-    "contexto": "do: benkyouo suru → Plain negative (–nai)",
+    "contexto": "do: benkyou o suru → Plain negative (–nai)",
     "respuesta": "べんきょうをしない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: benkyouo shinai.",
+    "pista": "Plain negative: する → しない.",
     "grupos": [
       [
+        "benkyou",
+        "benkyou o",
         "べんきょう",
         "べんきょうを"
       ],
       [
+        "shinai",
         "しない"
       ]
     ]
@@ -4818,15 +5630,18 @@
   {
     "id": "suru-nai-292",
     "verbo": "する",
-    "contexto": "do: shigotoo suru → Plain negative (–nai)",
+    "contexto": "do: shigoto o suru → Plain negative (–nai)",
     "respuesta": "しごとをしない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: shigotoo shinai.",
+    "pista": "Plain negative: する → しない.",
     "grupos": [
       [
+        "shigoto",
+        "shigoto o",
         "しごと",
         "しごとを"
       ],
       [
+        "shinai",
         "しない"
       ]
     ]
@@ -4834,15 +5649,18 @@
   {
     "id": "suru-ta-293",
     "verbo": "する",
-    "contexto": "do: benkyouo suru → Plain past (–ta)",
-    "respuesta": "べんきょうをした",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: benkyouo shita.",
+    "contexto": "do: tenisu o suru → Plain past (–ta)",
+    "respuesta": "テニスをした",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
-        "べんきょう",
-        "べんきょうを"
+        "tenisu",
+        "tenisu o",
+        "テニス",
+        "テニスを"
       ],
       [
+        "shita",
         "した"
       ]
     ]
@@ -4850,15 +5668,18 @@
   {
     "id": "suru-ta-294",
     "verbo": "する",
-    "contexto": "do: tenisuo suru → Plain past (–ta)",
-    "respuesta": "テニスをした",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: tenisuo shita.",
+    "contexto": "do: shigoto o suru → Plain past (–ta)",
+    "respuesta": "しごとをした",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
-        "テニス",
-        "テニスを"
+        "shigoto",
+        "shigoto o",
+        "しごと",
+        "しごとを"
       ],
       [
+        "shita",
         "した"
       ]
     ]
@@ -4866,15 +5687,18 @@
   {
     "id": "suru-ta-295",
     "verbo": "する",
-    "contexto": "do: shigotoo suru → Plain past (–ta)",
-    "respuesta": "しごとをした",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: shigotoo shita.",
+    "contexto": "do: benkyou o suru → Plain past (–ta)",
+    "respuesta": "べんきょうをした",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
-        "しごと",
-        "しごとを"
+        "benkyou",
+        "benkyou o",
+        "べんきょう",
+        "べんきょうを"
       ],
       [
+        "shita",
         "した"
       ]
     ]
@@ -4882,11 +5706,12 @@
   {
     "id": "kuru-masu-296",
     "verbo": "くる",
-    "contexto": "come (ima) → Polite present (–masu)",
-    "respuesta": "いまきます",
-    "pista": "Polite present/future: stem + ます. Say: ima kimasu.",
+    "contexto": "come (ashita) → Polite present (–masu)",
+    "respuesta": "あしたきます",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "kimasu",
         "きます",
         "来ます"
       ]
@@ -4895,11 +5720,12 @@
   {
     "id": "kuru-masu-297",
     "verbo": "くる",
-    "contexto": "come (ashita) → Polite present (–masu)",
-    "respuesta": "あしたきます",
-    "pista": "Polite present/future: stem + ます. Say: ashita kimasu.",
+    "contexto": "come (kyou) → Polite present (–masu)",
+    "respuesta": "きょうきます",
+    "pista": "Polite present/future: stem + ます.",
     "grupos": [
       [
+        "kimasu",
         "きます",
         "来ます"
       ]
@@ -4908,11 +5734,12 @@
   {
     "id": "kuru-masen-298",
     "verbo": "くる",
-    "contexto": "come (ashita) → Polite negative (–masen)",
-    "respuesta": "あしたきません",
-    "pista": "Polite negative: stem + ません. Say: ashita kimasen.",
+    "contexto": "come (mainichi) → Polite negative (–masen)",
+    "respuesta": "まいにちきません",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "kimasen",
         "きません",
         "来ません"
       ]
@@ -4921,11 +5748,12 @@
   {
     "id": "kuru-masen-299",
     "verbo": "くる",
-    "contexto": "come (mainichi) → Polite negative (–masen)",
-    "respuesta": "まいにちきません",
-    "pista": "Polite negative: stem + ません. Say: mainichi kimasen.",
+    "contexto": "come (kyou) → Polite negative (–masen)",
+    "respuesta": "きょうきません",
+    "pista": "Polite negative: stem + ません.",
     "grupos": [
       [
+        "kimasen",
         "きません",
         "来ません"
       ]
@@ -4934,11 +5762,12 @@
   {
     "id": "kuru-mashita-300",
     "verbo": "くる",
-    "contexto": "come (kyou) → Polite past (–mashita)",
-    "respuesta": "きょうきました",
-    "pista": "Polite past: stem + ました. Say: kyou kimashita.",
+    "contexto": "come (kinou) → Polite past (–mashita)",
+    "respuesta": "きのうきました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "kimashita",
         "きました",
         "来ました"
       ]
@@ -4947,11 +5776,12 @@
   {
     "id": "kuru-mashita-301",
     "verbo": "くる",
-    "contexto": "come (ima) → Polite past (–mashita)",
-    "respuesta": "いまきました",
-    "pista": "Polite past: stem + ました. Say: ima kimashita.",
+    "contexto": "come (kyou) → Polite past (–mashita)",
+    "respuesta": "きょうきました",
+    "pista": "Polite past: stem + ました.",
     "grupos": [
       [
+        "kimashita",
         "きました",
         "来ました"
       ]
@@ -4960,11 +5790,12 @@
   {
     "id": "kuru-masen_deshita-302",
     "verbo": "くる",
-    "contexto": "come (mainichi) → Polite past neg. (–masendeshita)",
-    "respuesta": "まいにちきませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: mainichi kimasendeshita.",
+    "contexto": "come (kinou) → Polite past neg. (–masendeshita)",
+    "respuesta": "きのうきませんでした",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "kimasendeshita",
         "きませんでした",
         "来ませんでした"
       ]
@@ -4975,9 +5806,10 @@
     "verbo": "くる",
     "contexto": "come (kyou) → Polite past neg. (–masendeshita)",
     "respuesta": "きょうきませんでした",
-    "pista": "Polite past negative: stem + ませんでした. Say: kyou kimasendeshita.",
+    "pista": "Polite past negative: stem + ませんでした.",
     "grupos": [
       [
+        "kimasendeshita",
         "きませんでした",
         "来ませんでした"
       ]
@@ -4986,11 +5818,12 @@
   {
     "id": "kuru-te-304",
     "verbo": "くる",
-    "contexto": "come (kinou) → Te-form (–te)",
-    "respuesta": "きのうきて",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: kinou kite.",
+    "contexto": "come (ima) → Te-form (–te)",
+    "respuesta": "いまきて",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
+        "kite",
         "きて",
         "来て"
       ]
@@ -4999,11 +5832,12 @@
   {
     "id": "kuru-te-305",
     "verbo": "くる",
-    "contexto": "come (ima) → Te-form (–te)",
-    "respuesta": "いまきて",
-    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて). Say: ima kite.",
+    "contexto": "come (kyou) → Te-form (–te)",
+    "respuesta": "きょうきて",
+    "pista": "Te-form: connective / requests. Godan verbs take onbin (って/んで/いて).",
     "grupos": [
       [
+        "kite",
         "きて",
         "来て"
       ]
@@ -5014,9 +5848,10 @@
     "verbo": "くる",
     "contexto": "come (kyou) → Plain / dictionary",
     "respuesta": "きょうくる",
-    "pista": "Plain (dictionary) form — casual present/future. Say: kyou kuru.",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
+        "kuru",
         "くる",
         "来る"
       ]
@@ -5025,11 +5860,12 @@
   {
     "id": "kuru-plain-307",
     "verbo": "くる",
-    "contexto": "come (ima) → Plain / dictionary",
-    "respuesta": "いまくる",
-    "pista": "Plain (dictionary) form — casual present/future. Say: ima kuru.",
+    "contexto": "come (mainichi) → Plain / dictionary",
+    "respuesta": "まいにちくる",
+    "pista": "Plain (dictionary) form — casual present/future.",
     "grupos": [
       [
+        "kuru",
         "くる",
         "来る"
       ]
@@ -5038,11 +5874,12 @@
   {
     "id": "kuru-nai-308",
     "verbo": "くる",
-    "contexto": "come (kyou) → Plain negative (–nai)",
-    "respuesta": "きょうこない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: kyou konai.",
+    "contexto": "come (mainichi) → Plain negative (–nai)",
+    "respuesta": "まいにちこない",
+    "pista": "Plain negative: くる → こない.",
     "grupos": [
       [
+        "konai",
         "こない",
         "来ない"
       ]
@@ -5051,11 +5888,12 @@
   {
     "id": "kuru-nai-309",
     "verbo": "くる",
-    "contexto": "come (kinou) → Plain negative (–nai)",
-    "respuesta": "きのうこない",
-    "pista": "Plain negative: a-row + ない (godan う→わ). Say: kinou konai.",
+    "contexto": "come (kyou) → Plain negative (–nai)",
+    "respuesta": "きょうこない",
+    "pista": "Plain negative: くる → こない.",
     "grupos": [
       [
+        "konai",
         "こない",
         "来ない"
       ]
@@ -5064,11 +5902,12 @@
   {
     "id": "kuru-ta-310",
     "verbo": "くる",
-    "contexto": "come (ima) → Plain past (–ta)",
-    "respuesta": "いまきた",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: ima kita.",
+    "contexto": "come (kinou) → Plain past (–ta)",
+    "respuesta": "きのうきた",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "kita",
         "きた",
         "来た"
       ]
@@ -5077,11 +5916,12 @@
   {
     "id": "kuru-ta-311",
     "verbo": "くる",
-    "contexto": "come (ashita) → Plain past (–ta)",
-    "respuesta": "あしたきた",
-    "pista": "Plain past: te-form with て→た / で→だ. Say: ashita kita.",
+    "contexto": "come (kyou) → Plain past (–ta)",
+    "respuesta": "きょうきた",
+    "pista": "Plain past: te-form with て→た / で→だ.",
     "grupos": [
       [
+        "kita",
         "きた",
         "来た"
       ]

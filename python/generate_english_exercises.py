@@ -203,7 +203,8 @@ def build_grupos(subject, verb_phrase, complement, time_adverb):
     # Split multi-word verb phrases into one group
     groups.append([verb_phrase.lower()])
     groups.append([complement.lower()])
-    groups.append([time_adverb.lower()])
+    if time_adverb and time_adverb.strip():
+        groups.append([time_adverb.lower()])
     return groups
 
 
@@ -250,12 +251,19 @@ def generate_exercises():
                     parts = verb_phrase.split(" ", 1)
                     sentence = f"{subject} {parts[0]} {adverb} {parts[1]} {complement}."
                     grupos = build_grupos(subject, verb_phrase, complement, adverb)
+                    # Accept both the split model phrase and the contiguous verb phrase.
+                    if len(grupos) > 1 and " " in verb_phrase:
+                        aux, rest = verb_phrase.split(" ", 1)
+                        grupos[1] = [verb_phrase.lower(), f"{aux} {adverb} {rest}".lower()]
                 elif tense == "used_to":
                     sentence = f"{subject} {verb_phrase} {complement} {adverb}."
                     grupos = build_grupos(subject, verb_phrase, complement, adverb)
                 else:
                     sentence = f"{subject} {verb_phrase} {complement} {adverb}."
                     grupos = build_grupos(subject, verb_phrase, complement, adverb)
+
+                if sentence:
+                    sentence = sentence[0].upper() + sentence[1:]
 
                 # Build context prompt (fragments for the user)
                 context = f"{subject.lower()}, {adverb}, {complement}"

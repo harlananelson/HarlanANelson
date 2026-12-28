@@ -29,6 +29,22 @@ FORMS = {
     "nai":           ("Plain negative (–nai)",         "Plain negative: a-row + ない (godan う→わ)."),
     "ta":            ("Plain past (–ta)",              "Plain past: te-form with て→た / で→だ."),
 }
+NAI_HINT = {
+    "ichidan": "Plain negative: drop る and add ない (食べる→食べない).",
+    "godan": "Plain negative: a-row + ない (godan う→わ).",
+    "suru": "Plain negative: する → しない.",
+    "kuru": "Plain negative: くる → こない.",
+}
+TIME_FOR = {
+    "masu": ["きょう", "まいにち", "あした", "いま"],
+    "masen": ["きょう", "まいにち", "あした"],
+    "mashita": ["きょう", "きのう"],
+    "masen_deshita": ["きょう", "きのう"],
+    "te": ["きょう", "いま"],
+    "plain": ["きょう", "まいにち", "あした"],
+    "nai": ["きょう", "まいにち"],
+    "ta": ["きょう", "きのう"],
+}
 ALL_FORMS = list(FORMS.keys())
 
 # ── Verbs. group: ichidan | godan | suru | kuru ─────────────────────────────
@@ -232,30 +248,36 @@ def generate():
             n_variants = 3 if transitive else 2
             for _ in range(n_variants):
                 obj = random.choice(v["objects"]) if transitive else ""
-                time = random.choice(TIME) if not transitive else ""
+                time_pool = TIME_FOR.get(form, TIME)
+                time = random.choice(time_pool) if not transitive else ""
                 key = (obj, time)
                 tries = 0
                 while key in seen and tries < 10:
                     obj = random.choice(v["objects"]) if transitive else ""
-                    time = random.choice(TIME) if not transitive else ""
+                    time = random.choice(time_pool) if not transitive else ""
                     key = (obj, time); tries += 1
                 seen.add(key)
 
+                roma_verb = romaji_reading(kana_v)
+                verb_group = sorted({kana_v, kanji_v, roma_verb})
                 if transitive:
                     sentence = f"{obj}{kana_v}"
-                    obj_group = sorted({obj, strip_particle(obj)})
+                    obj_roma = romaji_reading(strip_particle(obj))
+                    obj_group = sorted({obj, strip_particle(obj), obj_roma, f"{obj_roma} o"})
                     grupos = [obj_group, verb_group]
-                    ctx = f"{v['gloss']}: {romaji_reading(obj)} {v['romaji']} → {FORMS[form][0]}"
-                    say = f"{romaji_reading(obj)} {romaji_reading(kana_v)}"
+                    ctx = f"{v['gloss']}: {romaji_reading(strip_particle(obj))} o {v['romaji']} → {FORMS[form][0]}"
                 else:
                     sentence = f"{time}{kana_v}" if time else kana_v
                     grupos = [verb_group]
                     ctx = f"{v['gloss']} ({romaji_reading(time)}) → {FORMS[form][0]}" if time \
                         else f"{v['gloss']} → {FORMS[form][0]}"
-                    say = f"{romaji_reading(time)} {romaji_reading(kana_v)}".strip() if time \
-                        else romaji_reading(kana_v)
 
-                pista = f"{FORMS[form][1]} Say: {say}."
+                if form == "nai":
+                    pista = NAI_HINT[v["group"]]
+                elif form == "te" and v["group"] == "ichidan":
+                    pista = "Te-form: connective / requests. Ichidan verbs drop る and add て."
+                else:
+                    pista = FORMS[form][1]
                 exercises.append({
                     "id": f"{v['romaji']}-{form}-{counter}",
                     "verbo": v["kana"],

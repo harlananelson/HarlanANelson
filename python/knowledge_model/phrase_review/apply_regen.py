@@ -99,7 +99,7 @@ def main():
             print(f"!! unparseable {p.name}: {e}")
     print(f"regenerated items loaded: {len(regen)}")
 
-    src = (SITE / "spanish-speech-drill.html").read_text(encoding="utf-8")
+    src = (SITE / "spanish-drill-data.js").read_text(encoding="utf-8")
     marker = "const actividades = "
     a = src.index(marker + "[")
     b = src.index("];", a) + 1
@@ -138,7 +138,7 @@ def main():
 
     if not args.dry_run and applied:
         blob = json.dumps(arr, ensure_ascii=False, indent=2)
-        (SITE / "spanish-speech-drill.html").write_text(
+        (SITE / "spanish-drill-data.js").write_text(
             src[:a + len(marker)] + blob + src[b:], encoding="utf-8")
         print("drill updated")
 
