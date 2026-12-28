@@ -16,7 +16,7 @@
      Custom Settings URLs outside this allowlist will be blocked by the browser.
      (Permissions-Policy is header-only — do not put it in a meta tag; a wrong
      microphone=(self) header would break Music's cross-origin mic iframe.) -->
-<meta http-equiv="Content-Security-Policy" content="frame-src 'self' https://harlan-b550-aorus-pro-ac.taila21a91.ts.net https://harlan-b550-aorus-pro-ac.taila21a91.ts.net:8443 https://harlan-b550-aorus-pro-ac.taila21a91.ts.net:8444 https://harlan-b550-aorus-pro-ac.taila21a91.ts.net:9443;">
+<meta http-equiv="Content-Security-Policy" content="frame-src 'self' https://*.ts.net https://*.ts.net:*;">
 <!-- PWA: name Maat, standalone, feather icon -->
 <link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjoiTWFhdCIsInNob3J0X25hbWUiOiJNYWF0IiwiZGVzY3JpcHRpb24iOiJSaWdodCBvcmRlciBmb3IgYSB3aG9sZSBkaWdpdGFsIGxpZmUuIE9uZSBhcHAgdW5kZXIgeW91ciBjb250cm9sLiIsInN0YXJ0X3VybCI6Ii4vbWFhdC5odG1sIiwic2NvcGUiOiIuLyIsImRpc3BsYXkiOiJzdGFuZGFsb25lIiwib3JpZW50YXRpb24iOiJhbnkiLCJiYWNrZ3JvdW5kX2NvbG9yIjoiIzBmMTQxOSIsInRoZW1lX2NvbG9yIjoiIzBmMTQxOSIsImljb25zIjpbeyJzcmMiOiJkYXRhOmltYWdlL3N2Zyt4bWw7YmFzZTY0LFBITjJaeUI0Yld4dWN6MGlhSFIwY0RvdkwzZDNkeTUzTXk1dmNtY3ZNakF3TUM5emRtY2lJSFpwWlhkQ2IzZzlJakFnTUNBMU1USWdOVEV5SWo0OGNtVmpkQ0IzYVdSMGFEMGlOVEV5SWlCb1pXbG5hSFE5SWpVeE1pSWdjbmc5SWpFeE1pSWdabWxzYkQwaUl6Qm1NVFF4T1NJdlBqeHdZWFJvSUdROUlrMHlOVFlnT1RaakxUSTBJREF0TkRRZ01qQXRORFFnTkRSMk1UYzJZekFnTmpBZ05EZ2dNVEE0SURFd09DQXhNRGdnTWpRZ01DQTBOQzB5TUNBME5DMDBOSE10TWpBdE5EUXRORFF0TkRSakxUSTBJREF0TkRRdE1qQXRORFF0TkRSV01UUXdZekF0TWpRdE1qQXRORFF0TkRRdE5EUjZJaUJtYVd4c1BTSWpZemhoTXpaaklpOCtQSEJoZEdnZ1pEMGlUVEl5TUNBek9EQm9OekoyTXpKb0xUY3llaUlnWm1sc2JEMGlJMk00WVRNMll5SXZQanh3WVhSb0lHUTlJazB4T1RJZ05ESTBhREV5T0hZeU5FZ3hPVEo2SWlCbWFXeHNQU0lqWXpoaE16WmpJaUJ2Y0dGamFYUjVQU0l1TnlJdlBqd3ZjM1puUGc9PSIsInNpemVzIjoiYW55IiwidHlwZSI6ImltYWdlL3N2Zyt4bWwiLCJwdXJwb3NlIjoiYW55IG1hc2thYmxlIn1dfQ=="
 <link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0iIzBmMTQxOSIvPjxwYXRoIGQ9Ik0yNTYgOTZjLTI0IDAtNDQgMjAtNDQgNDR2MTc2YzAgNjAgNDggMTA4IDEwOCAxMDggMjQgMCA0NC0yMCA0NC00NHMtMjAtNDQtNDQtNDRjLTI0IDAtNDQtMjAtNDQtNDRWMTQwYzAtMjQtMjAtNDQtNDQtNDR6IiBmaWxsPSIjYzhhMzZjIi8+PHBhdGggZD0iTTIyMCAzODBoNzJ2MzJoLTcyeiIgZmlsbD0iI2M4YTM2YyIvPjxwYXRoIGQ9Ik0xOTIgNDI0aDEyOHYyNEgxOTJ6IiBmaWxsPSIjYzhhMzZjIiBvcGFjaXR5PSIuNyIvPjwvc3ZnPg==">
@@ -27,6 +27,9 @@
      backend change. Listen + Converse + Tools need Tailscale where noted.
      Practice embeds public languages.html (shareable; no Tailscale). */
   * { box-sizing: border-box; margin: 0; padding: 0; }
+  .skip-link { position: absolute; left: 0.75rem; top: -3rem; z-index: 1000; padding: 0.5rem 0.75rem; background: #c8a36c; color: #0f1419; text-decoration: none; }
+  .skip-link:focus { top: 0; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
   /* 100dvh so the shell fills the phone; #views (flex:1 + min-height:0) then
      leaves a real iframe height *above* the tab bar. */
   html, body { height: 100%; height: 100dvh; max-height: 100dvh; }
@@ -90,7 +93,7 @@
     overflow-y: auto; gap: 6px;
   }
   #settings.open { display: flex; }
-  #settings h1 { font-size: 22px; margin-bottom: 6px; color: #e8e6e1; }
+  #settings h2 { font-size: 22px; margin-bottom: 6px; color: #e8e6e1; }
   #settings p.note { font-size: 14px; color: #8a939e; line-height: 1.5; margin-bottom: 10px; }
   #settings label { display: block; font-size: 14px; color: #9aa3ad; margin: 14px 0 5px; }
   #settings input, #settings select {
@@ -167,6 +170,8 @@
 </style>
 </head>
 <body>
+<a class="skip-link" href="#views">Skip to content</a>
+<h1 class="visually-hidden">Maat</h1>
 
 <div id="banner"></div>
 <div id="views"></div>
@@ -180,7 +185,7 @@
 </div>
 
 <div id="settings">
-  <h1>Maat</h1>
+  <h2>Maat</h2>
   <div id="aboutPanel" class="note" style="margin-bottom:14px"></div>
   <p class="note">URL overrides (this browser only). Listen, Converse, and Tools need
     Tailscale home backends. Practice is public. Blank a URL to show an empty
@@ -488,7 +493,7 @@
       id: "sermon",
       label: "Listen",
       icon: "🌐",
-      url: "./live-translator.html?v=27",
+      url: "./live-translator.html?v=28",
       kind: "iframe",
       hint: "Listen to a service, a meeting, a podcast or an appointment: transcription, translation when the profile calls for it, and analysis (sermon, meeting, or podcast fact/science/legal). Pick a profile inside. On iPad prefer the tailnet page if WebSocket fails."
     },

@@ -1,5 +1,20 @@
 /* Harlan A Nelson - Personal Site Styles */
 
+.skip-link {
+  position: absolute;
+  left: 0.75rem;
+  top: -3rem;
+  z-index: 1000;
+  padding: 0.5rem 0.75rem;
+  background: #2c3e50;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 0 0 4px 4px;
+}
+.skip-link:focus {
+  top: 0;
+}
+
 /* Hero section on landing page */
 .hero-section {
   padding: 2rem 0 3rem 0;
@@ -7,9 +22,11 @@
   border-bottom: 2px solid #e9ecef;
 }
 
-.hero-section h1 {
+.hero-section h1,
+.hero-section .hero-name {
   font-size: 2.5rem;
   margin-bottom: 0.5rem;
+  font-weight: 500;
 }
 
 .hero-section .lead {

@@ -11,7 +11,20 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+          cache: npm
+      - name: Install Node dependencies
+        run: npm ci
       - name: Syntax-check scripts and functions
         run: shopt -s nullglob; for f in *.js netlify/functions/*.js netlify/functions/*.mjs netlify/lib/*.js; do node --check "$f"; done
       - name: Unit tests (function guard)
-        run: node --test netlify/
+        run: node --test netlify/lib/guard.test.js
+      - name: Unit tests (Maat pages)
+        run: node --test tests/*.test.js
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Quarto site
+        run: bash build.sh
+      - name: Check published SEO files
+        run: test -f _site/index.html && test -f _site/robots.txt && test -f _site/sitemap.xml && test -f _site/favicon.svg

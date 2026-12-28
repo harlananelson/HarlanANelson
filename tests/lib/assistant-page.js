@@ -15,7 +15,8 @@ exports.load = function (opts) {
   var listeners = {};
   function el() {
     return new Proxy({ style: {}, classList: { add: function () {}, remove: function () {}, toggle: function () {} },
-      appendChild: function () {}, addEventListener: function () {}, children: [], options: [], dataset: {} }, {
+      appendChild: function () {}, addEventListener: function () {}, setAttribute: function () {},
+      getAttribute: function () { return null; }, children: [], options: [], dataset: {} }, {
       get: function (t, k) { return k in t ? t[k] : undefined; },
       set: function (t, k, v) { t[k] = v; return true; }
     });
