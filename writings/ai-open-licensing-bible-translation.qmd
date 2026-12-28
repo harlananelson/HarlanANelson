@@ -1,0 +1,336 @@
+---
+title: "AI, Open Licensing, and Mathematical Frontiers in Bible Translation"
+description: "Open-licensed Bibles, the AI drafting pipelines already in use, and the mathematical ideas -- calibrated uncertainty, active learning, constrained decoding -- that could tighten the draft-and-check loop without replacing mother-tongue translators."
+node-type: writing
+topic: bible-translation
+audience: general
+date: 2026-12-28
+categories: [bible-translation, ai, open-licensing, knowledge-article]
+---
+
+Three things are changing Bible translation at the same time. Open
+licenses are making Scripture text reusable by developers, educators, and
+ministries. Machine drafting is already in daily use inside translation
+organizations. And a set of mathematical tools that are routine in other
+fields have barely touched translation pipelines.
+
+This article separates two kinds of claims. **Sections 1 through 4 report
+documented facts** from the projects and papers linked in the
+[Sources](#sources) section. **Section 5 is my own analytical synthesis**:
+ideas grounded in those findings, not results anyone has demonstrated for
+Bible translation. Section 6 states where I think the boundary of all this
+sits.
+
+::: {.callout-note}
+## How to read this article
+Project facts are cited to a source. Anything framed as "could", "would",
+or "an opportunity" in Section 5 is a proposal, not a finding. Project
+status was checked as of December 2026 and will drift.
+:::
+
+## 1. The licensing problem
+
+Most widely used modern English Bibles -- the NIV, ESV, and NLT among
+them -- are under commercial copyright. For a developer building a study
+app, a teacher preparing materials, or a ministry that wants to print and
+adapt a text, that means permission requests, quotation limits, and
+royalty or licensing negotiations. The friction is not a side issue; it
+shapes which tools get built and who can build them.
+
+That friction has produced two responses: new open-licensed translations
+drafted with AI from the original languages, and a closer look at
+open-licensed human translations that already exist. Both are covered
+below.
+
+## 2. AI-assisted open translation: Open Word Bible
+
+[Open Word Bible](https://openwordbible.org/about/) (OWB; [code and data on
+GitHub](https://github.com/jdegreef/open-word-bible)) was started in
+October 2026 by James Peter DeGreef of Victoria, BC.
+
+**What it is.**
+
+- AI-drafted translations of all 66 books in 21+ modern languages,
+  including English and Spanish.
+- Translated directly from pinned original-language texts rather than from
+  an existing English Bible. For the Old Testament: the Westminster
+  Leningrad Codex (public domain), with MACULA Hebrew and the Open
+  Scriptures Hebrew Bible (both CC BY 4.0). For the New Testament: the SBL
+  Greek New Testament v1.2 (CC BY 4.0) with MACULA Greek.
+- Every sentence is published at three levels: Literal (`OWB-L`),
+  Balanced (`OWB-B`), and Readable (`OWB-R`).
+- Every sentence carries a structured **reasoning record**: the original
+  tokens, a literal gloss, shared meaning decisions, per-language
+  rendering decisions, alternatives that were set aside, and uncertainty
+  flags.
+
+**Licensing and formats.** The translation, reasoning records, and
+alignments are CC0 1.0 (public domain). The code is MIT. Data is exported
+as USFM and JSON. The underlying SBLGNT and MACULA word-data extracts keep
+their own CC BY 4.0 licenses.
+
+**The key caveat.** The project's own article on [AI-assisted translation
+and human
+review](https://openwordbible.org/articles/ai-assisted-translation-and-human-review/)
+is direct about status: as of December 2026, **zero sentences have been
+human-reviewed**. Every verse is still marked `ai_draft` while reviewer
+tools are being built. The same article documents failure modes of AI
+drafting:
+
+- models drifting into familiar phrasing from copyrighted Bibles;
+- models misremembering manuscript or apparatus evidence, which the
+  project cross-checks by script against the SBLGNT apparatus and CNTR
+  transcriptions; and
+- unnatural phrasing in non-English languages that needs native speakers
+  to catch.
+
+The right way to read OWB today is as an open, inspectable *draft corpus*
+with unusually transparent reasoning records -- not as a finished,
+reviewed translation.
+
+## 3. Open-licensed human translations already exist
+
+Before reaching for AI, it is worth noting how much human-made,
+reusable text is already available.
+
+**Berean Standard Bible (BSB).** A [modern English
+translation](https://berean.bible/index.html) produced by a committee of
+evangelical scholars from critical Hebrew and Greek texts. It was
+dedicated to the public domain (CC0) on April 30, 2023, which makes it
+free for any use, including commercial apps and print. USFM, USX,
+plain-text, and PDF downloads are provided.
+
+**World English Bible (WEB).** Public domain; a modernized American
+Standard Version.
+
+**NET Bible (New English Translation).** Often assumed to be public
+domain, it is not. Per its [copyright
+page](https://netbible.com/copyright/), it has been copyrighted by
+Biblical Studies Press, L.L.C. since 1996. It is nonetheless notable for
+two things:
+
+- a generous "Ministry First" non-commercial license, with free full
+  downloads and non-commercial quotation with attribution; and
+- a "show your work" model: more than 58,500 scholar-written translators'
+  notes that expose the reasoning behind rendering choices.
+
+Commercial use requires licensing, handled through HarperCollins
+Christian Publishing, and the notes carry stricter terms than the verse
+text.
+
+The NET's translators' notes and OWB's reasoning records are two
+generations of the same idea: a translation is more useful, and more
+checkable, when the decisions behind it are published alongside it.
+
+## 4. Two "meta-language" approaches already in use
+
+Translation societies such as Wycliffe and SIL, and groups such as Clear
+Bible, already work with an intermediate representation that sits between
+the source text and a target language. There are two quite different
+versions of that idea.
+
+### 4.1 Explicit symbolic meta-language: TBTA
+
+The Bible Translator's Assistant (TBTA), developed by Tod Allman with SIL
+and Wycliffe partners, is described in a [2023 Bible Translation
+Conference
+paper](https://btconference.org/2023-proceedings/tbta-a-natural-language-generator-based-on-linguistic-universals-typologies-and-primitives)
+and in an [SIL archive
+record](https://www.sil.org/resources/archives/43013).
+
+- Biblical books are encoded into universal semantic templates grounded in
+  Natural Semantic Metalanguage theory and linguistic universals.
+- Pairing a template with a target language's lexicon and grammar
+  generates a grammatical first draft.
+- In tests, this reduced project time and cost by roughly 35%.
+- The cost is up-front labor: authoring templates took about 1,000
+  person-hours for the Gospel of Mark. The reason is that every
+  distinction *any* target language might require -- inclusive versus
+  exclusive "we", honorifics, implicit actors -- has to be made explicit
+  in the template.
+
+The trade is clear: heavy symbolic investment once, then reusable and
+auditable drafts for many languages.
+
+### 4.2 Learned neural "meta-language" from parallel Bibles
+
+The other approach lets models learn the shared structure from very large
+numbers of Bible translations. The Bible is unusually well suited to this
+because the same content exists in hundreds of languages, verse-aligned.
+
+- **SIL's eBible Corpus** ([overview](https://ai.sil.org/datasets/ebible);
+  [Hugging Face
+  dataset](https://huggingface.co/datasets/DavidCBaines/ebible_corpus)):
+  1,253 translations across 997 languages.
+- **taggedPBC** ([GitHub](https://github.com/lingdoc/taggedPBC)): an
+  academic parallel-Bible corpus covering over 1,900 languages.
+- **MACULA** from Clear Bible ([Hebrew on
+  GitHub](https://github.com/Clear-Bible/macula-hebrew)): syntax- and
+  sense-annotated original-language texts, which are also inputs to Open
+  Word Bible.
+
+### 4.3 In production
+
+SIL's open-source **Serval** model, used in **Scripture Forge**, and SIL's
+**Slingshot** trainer (built with XRI Global) are in use in roughly
+400-500 active Bible translation projects, per [Wycliffe's
+report](https://wycliffe.net/2025/05/20/thats-what-good-tools-do/) and
+[Etenlab's
+update](https://www.etenlab.org/post/an-update-on-ai-and-assisted-translation-technology-in-bible-translation).
+A common pattern is to start from a completed New Testament, or from
+about 8,000 curated starter sentences, and draft the Old Testament for
+mother-tongue translators and consultants to check.
+
+The important point for what follows: in production, the model drafts and
+people check. Everything in Section 5 is about making that checking
+cheaper and better aimed.
+
+## 5. Mathematical and AI ideas still underused (analytical synthesis)
+
+::: {.callout-warning}
+## This section is my synthesis, not a set of published results
+Each idea below is motivated by a cited finding, but I am not aware of a
+demonstration of these methods in a Bible translation production pipeline
+as described here. Treat them as hypotheses worth testing.
+:::
+
+### 5.1 Calibrated uncertainty and conformal prediction
+
+**Cited motivation.** SIL's 2025 Bible Translation Conference summary
+([Justin Goldberg's
+summary page](https://sites.google.com/sil.org/siltranslationservices/home/ai-and-translation/justin-goldberg))
+flags a practical pain point: translators cannot tell whether an
+AI-drafted phrase reflects an established pattern or a guess.
+
+**Proposal.** Treat that as an uncertainty-quantification problem.
+Token-level uncertainty, disagreement across an ensemble of models, and
+conformal prediction -- which wraps a model's outputs in sets with a
+chosen coverage guarantee -- could be combined to triage human checking
+onto the riskiest phrases. A reviewer would see "this clause is
+high-confidence and matches an attested pattern" versus "the models
+disagree here", rather than a uniformly plausible-looking draft. Open Word
+Bible's per-sentence uncertainty flags are a natural place to compare
+model-generated flags against calibrated ones.
+
+### 5.2 Active learning for elicitation
+
+**Cited motivation.** A January 2026 study on Dhao
+([arXiv:2601.09982](https://arxiv.org/html/2601.09982v1)) found that
+moving from New Testament training data to the Old Testament raised the
+out-of-vocabulary rate threefold, to 25.9%, and that a hybrid pipeline of
+neural machine translation, an LLM, and retrieval-augmented generation
+recovered +8.10 chrF++.
+
+**Proposal.** A fixed list of starter sentences is a blunt instrument.
+Information-theoretic active learning would instead choose the *next*
+sentence to elicit from translators by expected reduction in
+morphological and lexical uncertainty, favoring sentences that cover the
+vocabulary and constructions the Old Testament will need but the New
+Testament never exercised. The domain shift that the Dhao result
+quantifies is exactly what such a selection rule would target.
+
+### 5.3 Neuro-symbolic constrained decoding
+
+**Cited motivation.** TBTA shows that explicit semantic structure is
+valuable; MACULA supplies syntax and word-sense identifiers; LLMs produce
+fluent text. Research combining linguistic structure with LLM generation
+is only beginning to appear -- for example, a February 2026 paper on
+typologically informed candidate reranking
+([arXiv:2602.01162](https://arxiv.org/abs/2602.01162)).
+
+**Proposal.** Use formal semantic graphs (TBTA-style templates or MACULA
+syntax and sense IDs, plus a typological profile of the target language)
+to *constrain or verify* LLM drafts. Examples of checks: does the draft
+mark inclusive versus exclusive "we" where the target language requires
+it; does it preserve every participant in the source clause; does it
+respect the language's required agreement. This keeps the fluency of a
+neural drafter while recovering part of TBTA's auditability.
+
+### 5.4 Hierarchical and phylogenetic transfer
+
+**Proposal.** Language families are not random. A hierarchical Bayesian or
+graph-based model over a family tree, plus an areal contact graph, could
+let a low-resource language borrow morphology and theological vocabulary
+from closely related sister languages, with the borrowing weighted by
+linguistic distance and with uncertainty widening as the distance grows.
+The goal is principled borrowing, rather than the implicit, uncontrolled
+borrowing that a large multilingual model does anyway.
+
+### 5.5 Canon-wide discourse and quotation constraints
+
+**Proposal.** Sentence-by-sentence drafting loses structure that Scripture
+depends on. Graph-constrained, long-context models could track and
+preserve: Hebrew poetic parallelism; participants and themes across
+multi-chapter narrative; and Old Testament passages quoted in the New
+Testament, so that a quotation is rendered consistently with its Hebrew
+source in the target language. Making those links explicit constraints,
+rather than hoping a model reproduces them, is the point of the proposal.
+
+## 6. The human boundary
+
+None of these methods changes who is ultimately accountable for a
+translation. Their realistic effect is to **compress the draft-and-check
+loop**: better first drafts, checking aimed at the places most likely to
+be wrong, and fewer rounds before a text reaches a church.
+
+What remains human:
+
+- **Cultural metaphor.** Whether an image lands, offends, or means
+  something unintended is a judgment made by people who live inside the
+  culture.
+- **Theological judgment.** Choices among defensible renderings --
+  including the alternatives that OWB's reasoning records and the NET's
+  notes set out -- are exegetical decisions that need consultants.
+- **Local church trust and ownership.** A translation that a community
+  did not make, or does not trust, will not function as Scripture for
+  them. The Open Word Bible's own status -- drafted, published, and still
+  awaiting its first human review -- illustrates the point: a draft with
+  excellent reasoning records is an input to a community's work, not a
+  substitute for it.
+
+The open-licensing thread and the mathematics thread reinforce each other.
+Open reasoning records and open aligned data are exactly the substrate on
+which calibrated uncertainty, active learning, and constrained decoding
+could be evaluated in public. The more of the pipeline that is inspectable,
+the easier it is for mother-tongue translators and consultants to see
+where to spend their limited attention.
+
+## Sources {#sources}
+
+**Open Word Bible**
+
+- [About Open Word Bible](https://openwordbible.org/about/)
+- [Open Word Bible on GitHub](https://github.com/jdegreef/open-word-bible)
+- [AI-assisted translation and human
+  review](https://openwordbible.org/articles/ai-assisted-translation-and-human-review/)
+
+**Open-licensed human translations**
+
+- [Berean Standard Bible](https://berean.bible/index.html)
+- [NET Bible copyright and licensing](https://netbible.com/copyright/)
+
+**Symbolic and learned meta-language approaches**
+
+- [TBTA: a natural language generator based on linguistic universals,
+  typologies, and
+  primitives](https://btconference.org/2023-proceedings/tbta-a-natural-language-generator-based-on-linguistic-universals-typologies-and-primitives)
+  (Bible Translation Conference 2023 proceedings)
+- [SIL archive record for
+  TBTA](https://www.sil.org/resources/archives/43013)
+- [SIL eBible Corpus](https://ai.sil.org/datasets/ebible) and its [Hugging
+  Face dataset](https://huggingface.co/datasets/DavidCBaines/ebible_corpus)
+- [taggedPBC](https://github.com/lingdoc/taggedPBC)
+- [MACULA Hebrew (Clear Bible)](https://github.com/Clear-Bible/macula-hebrew)
+- [Wycliffe: "That's what good tools
+  do"](https://wycliffe.net/2025/05/20/thats-what-good-tools-do/) (May
+  2025)
+- [Etenlab: an update on AI and assisted translation technology in Bible
+  translation](https://www.etenlab.org/post/an-update-on-ai-and-assisted-translation-technology-in-bible-translation)
+
+**Research cited in Section 5**
+
+- [SIL Translation Services: AI and translation, 2025 Bible Translation
+  Conference summary (Justin Goldberg)](https://sites.google.com/sil.org/siltranslationservices/home/ai-and-translation/justin-goldberg)
+- [Dhao study, January 2026 (arXiv:2601.09982)](https://arxiv.org/html/2601.09982v1)
+- [Typologically informed candidate reranking, February 2026
+  (arXiv:2602.01162)](https://arxiv.org/abs/2602.01162)
