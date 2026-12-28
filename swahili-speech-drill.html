@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="sw" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -88,9 +88,9 @@
     </div>
 
     <!-- ElevenLabs settings modal -->
-    <div id="settingsModal" style="display:none; position:fixed; inset:0; z-index:999; background:rgba(0,0,0,.45); place-items:center;">
+    <div id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle" style="display:none; position:fixed; inset:0; z-index:999; background:rgba(0,0,0,.45); place-items:center;">
       <div style="background:var(--color-surface); border:1px solid var(--color-border); border-radius:var(--radius-lg); padding:var(--space-6); max-width:480px; width:90%; box-shadow:var(--shadow-md);">
-        <h2>Voice Settings</h2>
+        <h2 id="settingsTitle">Voice Settings</h2>
         <p class="sub" style="margin:.5rem 0 1rem;">For high-quality voice, enter your ElevenLabs key. Stored only in your browser (localStorage).</p>
         <label style="display:block; margin-bottom:var(--space-3);">
           <span style="font-size:var(--text-sm); font-weight:600;">ElevenLabs API Key</span>
@@ -98,8 +98,8 @@
         </label>
         <label style="display:block; margin-bottom:var(--space-3);">
           <span style="font-size:var(--text-sm); font-weight:600;">Voice ID</span>
-          <input id="elVoiceIdInput" type="text" placeholder="dmEkARJxJEqd5ADSYy8D" style="display:block; width:100%; margin-top:.25rem; padding:.6rem .75rem; border:1px solid var(--color-border); border-radius:var(--radius-md); font:var(--text-sm) var(--font-body); background:var(--color-bg); color:var(--color-text);">
-          <span style="font-size:.75rem; color:var(--color-text-muted);">Find a multilingual voice at elevenlabs.io/voices</span>
+          <input id="elVoiceIdInput" type="text" placeholder="optional Swahili or multilingual voice id" style="display:block; width:100%; margin-top:.25rem; padding:.6rem .75rem; border:1px solid var(--color-border); border-radius:var(--radius-md); font:var(--text-sm) var(--font-body); background:var(--color-bg); color:var(--color-text);">
+          <span style="font-size:.75rem; color:var(--color-text-muted);">Leave blank to use the browser Swahili voice. Or paste a Swahili / multilingual ElevenLabs voice id.</span>
         </label>
         <label style="display:flex; align-items:center; gap:var(--space-2); margin-bottom:var(--space-4); cursor:pointer;">
           <input id="elEnabledCheck" type="checkbox">
@@ -161,7 +161,7 @@
           <div class="live" id="transcripcionBox">No response yet.</div>
         </div>
 
-        <div class="feedback" id="feedbackBox">Press "Listen & respond". The app will read the prompt and then activate the mic.</div>
+        <div class="feedback" id="feedbackBox" role="status" aria-live="polite" aria-atomic="true">Press "Say answer" when you are ready to speak, or type your answer.</div>
         <div class="stats">
           <div class="stat"><span>Correct</span><strong id="correctCount">0</strong></div>
           <div class="stat"><span>To review</span><strong id="wrongCount">0</strong></div>
@@ -8976,49 +8976,8 @@ if (SpeechRecognition) {
   };
 }
 
-function expandContractions(t){
-  return t
-    .replace(/\bi'm\b/gi, 'i am')
-    .replace(/\bhe's\b/gi, 'he is')
-    .replace(/\bshe's\b/gi, 'she is')
-    .replace(/\bit's\b/gi, 'it is')
-    .replace(/\bwe're\b/gi, 'we are')
-    .replace(/\bthey're\b/gi, 'they are')
-    .replace(/\byou're\b/gi, 'you are')
-    .replace(/\bdon't\b/gi, 'do not')
-    .replace(/\bdoesn't\b/gi, 'does not')
-    .replace(/\bdidn't\b/gi, 'did not')
-    .replace(/\bwon't\b/gi, 'will not')
-    .replace(/\bcan't\b/gi, 'cannot')
-    .replace(/\bcouldn't\b/gi, 'could not')
-    .replace(/\bwouldn't\b/gi, 'would not')
-    .replace(/\bshouldn't\b/gi, 'should not')
-    .replace(/\bhaven't\b/gi, 'have not')
-    .replace(/\bhasn't\b/gi, 'has not')
-    .replace(/\bhadn't\b/gi, 'had not')
-    .replace(/\bisn't\b/gi, 'is not')
-    .replace(/\baren't\b/gi, 'are not')
-    .replace(/\bwasn't\b/gi, 'was not')
-    .replace(/\bweren't\b/gi, 'were not')
-    .replace(/\bi've\b/gi, 'i have')
-    .replace(/\bwe've\b/gi, 'we have')
-    .replace(/\bthey've\b/gi, 'they have')
-    .replace(/\byou've\b/gi, 'you have')
-    .replace(/\bi'd\b/gi, 'i would')
-    .replace(/\bhe'd\b/gi, 'he would')
-    .replace(/\bshe'd\b/gi, 'she would')
-    .replace(/\bwe'd\b/gi, 'we would')
-    .replace(/\bthey'd\b/gi, 'they would')
-    .replace(/\bi'll\b/gi, 'i will')
-    .replace(/\bhe'll\b/gi, 'he will')
-    .replace(/\bshe'll\b/gi, 'she will')
-    .replace(/\bwe'll\b/gi, 'we will')
-    .replace(/\bthey'll\b/gi, 'they will')
-    .replace(/\byou'll\b/gi, 'you will');
-}
-
 function normalizar(t){
-  return expandContractions(
+  return (
     t.toLowerCase()
       .normalize('NFD')
       .replace(/[\u0300-\u036f]/g,'')
@@ -9115,12 +9074,12 @@ function elegir(){
   $('pistaLine').textContent = `Hint: ${actual.pista}`;
   $('transcripcionBox').textContent = 'No response yet.';
   ultimaTranscripcion = '';
-  $('feedbackBox').textContent = 'Press “Listen & respond”. The app will read the prompt and then activate the mic.';
+  $('feedbackBox').textContent = 'Press “Say answer” when you are ready to speak, or type your answer.';
 }
 
 // ==================== ELEVENLABS TTS ====================
 let elApiKey = localStorage.getItem('el_api_key') || '';
-let elVoiceId = localStorage.getItem('el_voice_id') || 'dmEkARJxJEqd5ADSYy8D';
+let elVoiceId = localStorage.getItem('el_voice_id_sw') || '';
 let elEnabled = localStorage.getItem('el_enabled') !== 'false';
 let elSlow = localStorage.getItem('el_slow') === 'true';
 let audioQueue = [];
@@ -9189,6 +9148,7 @@ function playNext(){
   .catch(err => {
     if (gen !== audioGen) { return; } // cancelled mid-flight; stay silent
     console.error('ElevenLabs TTS failed:', err);
+    $('vozPill').textContent = 'Voice: browser';
     hablarNativo(current.text, current.callback);
     playNext();
   });
@@ -9241,10 +9201,10 @@ $('settingsSaveBtn').addEventListener('click', () => {
   elVoiceId = $('elVoiceIdInput').value.trim();
   elEnabled = $('elEnabledCheck').checked;
   localStorage.setItem('el_api_key', elApiKey);
-  localStorage.setItem('el_voice_id', elVoiceId);
+  localStorage.setItem('el_voice_id_sw', elVoiceId);
   localStorage.setItem('el_enabled', elEnabled);
   $('settingsModal').style.display = 'none';
-  $('vozPill').textContent = elEnabled ? 'Voice: ElevenLabs' : 'Voice: browser';
+  $('vozPill').textContent = (elEnabled && elVoiceId) ? 'Voice: ElevenLabs' : 'Voice: browser';
 });
 
 function detenerReconocimiento(){
@@ -9440,7 +9400,9 @@ document.querySelectorAll('#tenseFilter .tense-pill').forEach(pill => {
     if (tense === 'all') {
       filtroTiempos.clear();
       document.querySelectorAll('#tenseFilter .tense-pill').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('#tenseFilter .tense-pill').forEach(p => p.setAttribute('aria-pressed', p.classList.contains('active') ? 'true' : 'false'));
       pill.classList.add('active');
+        pill.setAttribute('aria-pressed', 'true');
     } else {
       // Remove "todos" active state
       document.querySelector('#tenseFilter .tense-pill[data-tense="all"]').classList.remove('active');
@@ -9448,9 +9410,11 @@ document.querySelectorAll('#tenseFilter .tense-pill').forEach(pill => {
       if (filtroTiempos.has(tense)) {
         filtroTiempos.delete(tense);
         pill.classList.remove('active');
+        pill.setAttribute('aria-pressed', 'false');
       } else {
         filtroTiempos.add(tense);
         pill.classList.add('active');
+        pill.setAttribute('aria-pressed', 'true');
       }
       // If nothing selected, revert to "todos"
       if (filtroTiempos.size === 0) {
@@ -9464,9 +9428,11 @@ document.querySelectorAll('#tenseFilter .tense-pill').forEach(pill => {
 loadProgress(); // restore score, schedule, and history from a previous session
 elegir();
 actualizar();
-$('vozPill').textContent = elEnabled ? 'Voice: ElevenLabs' : 'Voice: browser';
+$('vozPill').textContent = (elEnabled && elVoiceId) ? 'Voice: ElevenLabs' : 'Voice: browser';
 </script>
   <script src="drill-recognition-engines.js"></script>
+  <script src="drill-recognition-engines-core.js"></script>
+  <script src="drill-practice-ui.js"></script>
   <script src="drill-tracking.js"></script>
 </body>
 </html>

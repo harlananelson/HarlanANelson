@@ -31,7 +31,7 @@ HERE = Path(__file__).parent
 SITE = HERE.parents[2]
 
 DRILLS = {
-    "spanish": ("spanish-speech-drill.html", "const actividades = "),
+    "spanish": ("spanish-drill-data.js", "const actividades = "),
     "english": ("english-speech-drill.html", "const exercises = "),
     "japanese": ("japanese-speech-drill.html", "const exercises = "),
     "swahili": ("swahili-speech-drill.html", "const exercises = "),

@@ -26,7 +26,7 @@ VERBS = [
     "escribir", "escuchar", "esperar", "estar", "estudiar", "evitar", "existir",
     "explicar", "formar", "funcionar", "ganar", "golpear", "gritar", "guardar",
     "gustar", "haber", "hablar", "hacer", "hallar", "huir", "imaginar", "importar",
-    "incluir", "informar", "intentar", "interesar", "invitar", "ir", "joder", "jugar",
+    "incluir", "informar", "intentar", "interesar", "invitar", "ir", "jugar",
     "jurar", "leer", "levantar", "llamar", "llegar", "llevar", "llorar", "lograr",
     "luchar", "mandar", "manejar", "mantener", "marchar", "matar", "mencionar",
     "mentir", "merecer", "meter", "mirar", "molestar", "morir", "mostrar", "mover",
@@ -354,9 +354,6 @@ IRREGULAR_SUBJ = {
     # leer - regular
     "leer": {"yo": "lea", "tú": "leas", "él": "lea", "ella": "lea", "usted": "lea",
              "nosotros": "leamos", "ellos": "lean", "ellas": "lean", "ustedes": "lean"},
-    # joder - regular
-    "joder": {"yo": "joda", "tú": "jodas", "él": "joda", "ella": "joda", "usted": "joda",
-              "nosotros": "jodamos", "ellos": "jodan", "ellas": "jodan", "ustedes": "jodan"},
     # aforar - regular -ar
     "aforar": {"yo": "afore", "tú": "afores", "él": "afore", "ella": "afore", "usted": "afore",
                "nosotros": "aforemos", "ellos": "aforen", "ellas": "aforen", "ustedes": "aforen"},

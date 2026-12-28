@@ -42,7 +42,7 @@ VERBS = [
     "estudiar","evitar","existir","explicar","formar","funcionar","ganar","golpear",
     "gritar","guardar","gustar","haber","hablar","hacer","hallar","huir",
     "imaginar","importar","incluir","informar","intentar","interesar","invitar","ir",
-    "joder","jugar","jurar","leer","levantar","llamar","llegar","llevar",
+    "jugar","jurar","leer","levantar","llamar","llegar","llevar",
     "llorar","lograr","luchar","mandar","manejar","mantener","marchar","matar",
     "mencionar","mentir","merecer","meter","mirar","molestar","morir","mostrar",
     "mover","nacer","necesitar","negar","observar","obtener","ocupar","ocurrir",

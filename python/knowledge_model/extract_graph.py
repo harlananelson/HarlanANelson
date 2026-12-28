@@ -58,7 +58,9 @@ def strip_accents(s):
 
 
 def load_exercises(html_path):
-    src = Path(html_path).read_text(encoding="utf-8")
+    path = Path(html_path)
+    data_path = path.with_name("spanish-drill-data.js")
+    src = data_path.read_text(encoding="utf-8") if data_path.exists() else path.read_text(encoding="utf-8")
     i = src.index("const actividades = [")
     j = src.index("];", i)
     return json.loads(src[i + len("const actividades = "):j + 1])

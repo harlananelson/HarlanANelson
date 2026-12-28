@@ -54,7 +54,7 @@
 </head>
 <body>
 
-<nav id="tabs" aria-label="Language"></nav>
+<nav id="tabs" role="tablist" aria-label="Language"></nav>
 <div id="hint">Your last language is remembered on this device.</div>
 <div id="views"></div>
 
@@ -86,6 +86,8 @@
     LANGS.forEach(function (L) {
       var f = document.createElement("iframe");
       f.className = "view"; f.id = "view-" + L.id;
+      f.setAttribute("role", "tabpanel");
+      f.setAttribute("aria-labelledby", "tab-" + L.id);
       f.setAttribute("allow", "microphone; autoplay; clipboard-write");
       f.setAttribute("title", L.label + " speech drill");
       f.dataset.src = L.url;
@@ -94,6 +96,8 @@
       var t = document.createElement("button");
       t.type = "button";
       t.id = "tab-" + L.id;
+      t.setAttribute("role", "tab");
+      t.setAttribute("aria-controls", "view-" + L.id);
       t.innerHTML = '<span>' + L.label + '</span><span class="code">' + L.code + '</span>';
       t.onclick = function () { show(L.id); };
       tabs.appendChild(t);
@@ -134,7 +138,10 @@
         }
         v.classList.toggle("active", on);
       }
-      if (t) t.classList.toggle("sel", on);
+      if (t) {
+        t.classList.toggle("sel", on);
+        t.setAttribute("aria-selected", on ? "true" : "false");
+      }
     });
   }
 

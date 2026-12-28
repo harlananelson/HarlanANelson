@@ -14,4 +14,6 @@ jobs:
       - name: Syntax-check scripts and functions
         run: shopt -s nullglob; for f in *.js netlify/functions/*.js netlify/functions/*.mjs netlify/lib/*.js; do node --check "$f"; done
       - name: Unit tests (function guard)
-        run: node --test netlify/
+        run: node --test netlify/lib/guard.test.js
+      - name: Language drill tests
+        run: node --test tests/*.test.js
