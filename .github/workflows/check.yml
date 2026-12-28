@@ -11,9 +11,25 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+          cache: npm
+      - name: Install Node dependencies
+        run: npm ci
       - name: Syntax-check scripts and functions
         run: shopt -s nullglob; for f in *.js netlify/functions/*.js netlify/functions/*.mjs netlify/lib/*.js; do node --check "$f"; done
       - name: Unit tests (function guard)
         run: node --test netlify/lib/guard.test.js
-      - name: Language drill tests
+      - name: Unit tests (Maat pages)
         run: node --test tests/*.test.js
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Quarto site
+        run: bash build.sh
+      - name: Check published SEO files
+        run: |
+          test -f _site/index.html && test -f _site/robots.txt && test -f _site/sitemap.xml && test -f _site/favicon.svg
+          ! grep -E '^Disallow:' _site/robots.txt
+          for f in maat.html languages.html live-translator.html assistant.html tesla-assistant.html apps.html wedding-gallery.html spanish-speech-drill.html english-speech-drill.html japanese-speech-drill.html swahili-speech-drill.html fiec/index.html fiec/l13/index.html; do
+            grep -q 'name="robots" content="noindex' "_site/$f"
+          done

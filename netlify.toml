@@ -5,11 +5,63 @@
 [functions]
   directory = "netlify/functions"
 
+# Production alias only. Deploy previews use a different host
+# (deploy-preview-N--neon-melba-851f2a.netlify.app) and are not redirected.
+# Netlify serves /.netlify/functions before redirects, so function calls
+# on this host keep working.
+[[redirects]]
+  from = "https://neon-melba-851f2a.netlify.app/*"
+  to = "https://harlananelson.com/:splat"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/maat.html"
   [headers.values]
     Cache-Control = "no-cache, no-store, must-revalidate"
+    X-Robots-Tag = "noindex, nofollow"
 [[headers]]
   for = "/assistant.html"
   [headers.values]
     Cache-Control = "no-cache, no-store, must-revalidate"
+    X-Robots-Tag = "noindex, nofollow"
+[[headers]]
+  for = "/languages.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+[[headers]]
+  for = "/live-translator.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+[[headers]]
+  for = "/tesla-assistant.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+[[headers]]
+  for = "/apps.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+[[headers]]
+  for = "/wedding-gallery.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+[[headers]]
+  for = "/spanish-speech-drill.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+[[headers]]
+  for = "/english-speech-drill.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+[[headers]]
+  for = "/japanese-speech-drill.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+[[headers]]
+  for = "/swahili-speech-drill.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+[[headers]]
+  for = "/fiec/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
