@@ -7,13 +7,8 @@
 
 # Production alias only. Deploy previews use a different host
 # (deploy-preview-N--neon-melba-851f2a.netlify.app) and are not redirected.
-# Function paths stay on this host so POSTs are not rewritten.
-[[redirects]]
-  from = "https://neon-melba-851f2a.netlify.app/.netlify/functions/*"
-  to = "/.netlify/functions/:splat"
-  status = 200
-  force = true
-
+# Netlify serves /.netlify/functions before redirects, so function calls
+# on this host keep working.
 [[redirects]]
   from = "https://neon-melba-851f2a.netlify.app/*"
   to = "https://harlananelson.com/:splat"
