@@ -15,6 +15,31 @@
   top: 0;
 }
 
+/* Keep the Quarto header on screen. Headroom hides it after a few pixels of
+   scroll, which on a phone looks like the top bar is missing. */
+header#quarto-header,
+header#quarto-header.headroom--unpinned,
+header#quarto-header.headroom--pinned {
+  transform: none !important;
+}
+
+/* Collapsed phone menu: keep every item reachable, including Apps. */
+@media (max-width: 991.98px) {
+  #quarto-header .navbar-collapse {
+    max-height: calc(100dvh - 4.5rem);
+    overflow-y: auto;
+  }
+
+  #quarto-header .navbar-nav .dropdown-menu {
+    position: static;
+    float: none;
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+    padding-left: 0.75rem;
+  }
+}
+
 /* Hero section on landing page */
 .hero-section {
   padding: 2rem 0 3rem 0;

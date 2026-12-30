@@ -47,6 +47,7 @@ website:
   open-graph: true
   twitter-card: true
   navbar:
+    pinned: true
     left:
       - href: index.qmd
         text: Home
@@ -64,6 +65,14 @@ website:
         text: Writings
       - href: ontology/index.qmd
         text: Ontology
+      - text: Apps
+        menu:
+          - href: maat.html
+            text: Maat
+          - href: languages.html
+            text: Languages
+          - href: maat.html?mode=sermon
+            text: Listen
     right:
       - icon: linkedin
         href: https://www.linkedin.com/in/harlananelson/
