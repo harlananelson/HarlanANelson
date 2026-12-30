@@ -1,4 +1,4 @@
-// Shared abuse guard for the Netlify functions (tts, stt, track).
+// Shared abuse guard for the Netlify functions (tts, stt, track, ai).
 //
 // The functions spend money (ElevenLabs) or storage (Blobs) on behalf of
 // whoever calls them, so each request must pass two checks:
@@ -65,6 +65,7 @@ function limitsFor(bucket, env = process.env) {
     tts:   { perIpHourly: 120, globalDaily: 20000 }, // characters/day
     stt:   { perIpHourly: 120, globalDaily: 300 },   // requests/day
     track: { perIpHourly: 240, globalDaily: 5000 },  // requests/day
+    ai:    { perIpHourly: 60,  globalDaily: 400 },   // requests/day; spend cap is separate
   }[bucket];
   if (!defaults) throw new Error(`unknown bucket ${bucket}`);
   const B = bucket.toUpperCase();

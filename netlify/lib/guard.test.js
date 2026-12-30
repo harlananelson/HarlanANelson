@@ -33,6 +33,7 @@ test('cors echoes only allowed origins', () => {
 
 test('limits read env overrides', () => {
   assert.deepEqual(limitsFor('tts', {}), { perIpHourly: 120, globalDaily: 20000 });
+  assert.deepEqual(limitsFor('ai', {}), { perIpHourly: 60, globalDaily: 400 });
   assert.deepEqual(limitsFor('stt', { STT_GLOBAL_DAILY: '5', STT_PER_IP_HOURLY: 'x' }), { perIpHourly: 120, globalDaily: 5 });
   assert.throws(() => limitsFor('nope', {}));
 });
