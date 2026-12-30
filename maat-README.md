@@ -21,7 +21,7 @@
 
 ### Site navbar
 
-Public site nav points at **Maat**, **Languages**, and **Listen** (`maat.html?mode=sermon`) — not four separate drill links. Individual `*-speech-drill.html` URLs remain bookmarkable.
+Public site nav has an **Apps** menu for **Maat**, **Languages**, and **Listen** (`maat.html?mode=sermon`) — not four separate drill links. Individual `*-speech-drill.html` URLs remain bookmarkable.
 
 ### Deep links
 
@@ -50,7 +50,7 @@ Unknown `mode` / `lang` / `input` / `tool` values are ignored (allowlists).
 4. Public PWA origin + Tailscale up: Converse/Tools load with **no** false connect banner
 5. Services truly down: Tools/Listen/Converse banner after iframe timeout; Practice still loads
 6. Settings Converse URL on a tailnet host survives `#converse?input=mic` (host kept, `mode=mic` added)
-7. Site navbar: no per-language Drill entries; Languages + Maat + Listen remain
+7. Site navbar: no per-language Drill entries; Apps holds Maat, Languages, and Listen
 8. Deep links and legacy aliases still work
 
 ## Related
