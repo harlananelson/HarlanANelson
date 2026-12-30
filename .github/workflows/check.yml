@@ -18,7 +18,7 @@ jobs:
         run: shopt -s nullglob; for f in *.js netlify/functions/*.js netlify/functions/*.mjs netlify/lib/*.js; do node --check "$f"; done
       - name: Unit tests (function guard)
         run: node --test netlify/lib/guard.test.js
-      - name: Unit tests (Maat pages)
+      - name: Unit tests (Maat pages and drill AI)
         run: node --test tests/*.test.js
   site:
     runs-on: ubuntu-latest
